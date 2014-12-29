@@ -1,0 +1,47 @@
+A bunch of information about programming the Propeller.
+----
+==Developer Info:== 
+* [[http://mycooldesktop.com|PinDefs.spin]] standard (under development)
+* [[Propeller Font]]
+* [[Dev Board Differences|Development Board Differences]]- Xtals and pins
+* An answer to the question "[[Colors|How many colors can the Hydra produce?]]"
+* [[Books References Tutorials|Books, References and Tutorials]]
+* [[Packaging Propeller Software]], about how to distribute the software you have written.
+* [[Copyright and Licensing|I've found some Propeller Code]] and want to use / incorporate it into my project, what do I need to do?
+* [[Programming in C]]
+* [[Programming in C - Catalina]]
+* [[Programming in Java]]
+* [[Programming in Pascal]]
+* [[Programming in Forth]]
+* [[Download Protocol]]
+* [[Converting Text Output Display Type]] from VGA_text to TV_text and vice versa.
+* [[Managing Concurrency]] (inter COG communications)
+* [[Large Memory Model]]
+
+==Spin:== 
+* [[BYTE]], [[LONG]], [[WORD]]
+* [[Strings]]
+* [[Cracking Open the Propeller Chip]] - Decoding the Spin Interpreter
+* [[Reset Sequence]] - What the Propeller does on power-on or reset
+* [[integer_navigation|Integer only GPS navigation]]
+
+==Spin Bytecode:== 
+* [[Spin Byte Code]]
+* [[Method Calls]]
+* [[Referencing Globals]]
+
+==Assembler:== 
+* [[Assembly Programming]]
+* [[http://forums.parallax.com/forums/default.aspx?f=25&m=187621|Assembly, step by step]]
+* How to load a spin-variable into assembly-code (load SPIN-variable from hub to cog within assembly using par and rdlong
+* How to store assembly-data into hub ram using wrlong
+* [[http://www.cliff.biffle.org/software/propeller/propasm/|propasm]] - An open source alternative assembler for the Propeller.
+* [[Common Assembler Bugs|My Assembler Routine Is Doing Something Weird! What's Wrong?]]
+* [[http://forums.parallax.com/showpost.php?p=864343|Things you never wanted to know but were forced to find out]]
+* [[LONG vs RES|How is RES different from LONG?]]
+* [[Large Memory Model]]
+* [[http://mikronauts.com/software-products/las-largos-lmm-assembler/|LAS]] - Largos Assembler, supports standard PASM and LMM with assembler extensions for easy LMM programming
+* [[BYTE]], [[LONG]], [[WORD]]
+* [[MATH]] (binary, BCD, integer, fixed and floating point) on the propeller
+* [[http://academic.evergreen.edu/projects/biophysics/technotes/program/2s_comp.htm#calculate|2's complement create it calculate with it]]
+* [[FFT]] in propeller assembler

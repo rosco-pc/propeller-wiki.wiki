@@ -1,0 +1,18 @@
+=Playable Games= 
+These are mostly games for the Hydra. Many are adaptable for other Propeller boards.
+|| ===Game=== || ===Picture=== 
+(Use external image where possible to save space) || ===Description=== || ===By=== || ===Location=== ||
+|| Aliens Invaders || [[image:http://upload.wikimedia.org/wikipedia/en/2/21/Hydra_a_invader.gif align="center"]] || A vertically scrolling shoot 'em up || Remi Veilleux || On [[Game Programming for the Propeller Powered Hydra|Hydra Book]] CD ||
+|| Ball Buster || [[image:ballbuster.gif align="center"]] || A [[http://en.wikipedia.org/wiki/Breakout|Breakout]] clone || JT Cook || On [[Game Programming for the Propeller Powered Hydra|Hydra Book]] CD ||
+|| Defender || [[image:defender.gif align="center"]] || A [[http://en.wikipedia.org/wiki/Defender_%28arcade_game%29|Defender]] Clone || Game by Steve Waddicor
+Sound by Eric Moyer || [[http://forums.parallax.com/forums/default.aspx?f=33&m=226995|Parallax forums]] ||
+|| Dodgy Kong || [[image:http://upload.wikimedia.org/wikipedia/en/9/95/Dkong.gif align="center"]] || A [[http://en.wikipedia.org/wiki/Donkey_Kong_%28video_game%29|Donkey Kong]] Clone || Game by Steve Waddicor
+Sound by Eric Moyer || [[http://forums.parallax.com/forums/attach.aspx?a=14566|Dodgy Kong]] zip ||
+|| Dr Hydra || [[image:http://upload.wikimedia.org/wikipedia/en/8/85/Dr_hydra_game.gif align="center"]] || A [[http://en.wikipedia.org/wiki/Dr_Mario|Dr Mario]] Clone || Remi Veilleux || On [[Game Programming for the Propeller Powered Hydra|Hydra Book]] CD ||
+|| HYDRA Lock n Chase ||   || A remake of the classic "[[http://en.wikipedia.org/wiki/Lock_%27n%27_Chase|Lock 'n' Chase]]" || Remi Veilleux || On [[Game Programming for the Propeller Powered Hydra|Hydra Book]] CD ||
+|| Hydra Repeat || [[image:repeat.GIF align="center"]] || [[http://en.wikipedia.org/wiki/Simon_%28game%29|Simon clone]] || Spork Frog || Located in [[http://forums.parallax.com/forums/default.aspx?f=33&m=223936|Parallax forums]] ||
+|| Manic Miner || [[image:http://www.propgfx.co.uk/Baggers/Games/ManicMinerScreen.jpg align="center"]] || A [[http://en.wikipedia.org/wiki/Manic_Miner|Manic Miner]] clone || Jim Bagley || [[http://www.jimbagley.co.uk/ManicMiner002.zip|Manic Miner]] zip ||
+|| Planetary Defense || [[image:planet.GIF align="center"]] || Defend your planet from missiles and aliens by shooting them down || Mpark || Located in [[http://forums.parallax.com/forums/default.aspx?f=33&m=212449|Parallax forums]] ||
+|| SpaceWar! || [[image:ss_spacewar_action.GIF align="center"]] || A [[http://en.wikipedia.org/wiki/Spacewar%21|Spacewar!]] clone || Eric Moyer || First post in the [[http://forums.parallax.com/forums/default.aspx?f=33&m=187691|SpaceWar! thread]] ||
+|| Spintris || [[image:spintris.GIF align="center"]] || A 1 or 2 player [[http://en.wikipedia.org/wiki/Tetris|Tetris]] clone. NTSC and PAL || JT Cook || Located in [[http://forums.parallax.com/forums/default.aspx?f=33&m=228502|Parallax forums]] ||
+|| X-Racer || [[image:http://upload.wikimedia.org/wikipedia/en/5/50/Xracer.gif align="center"]] || A car racing game in the style of [[http://en.wikipedia.org/wiki/Pole_Position_%28arcade_game%29|Pole Position]] || JT Cook || On [[Game Programming for the Propeller Powered Hydra|Hydra Book]] CD ||

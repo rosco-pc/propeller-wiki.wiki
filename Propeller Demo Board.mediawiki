@@ -1,0 +1,32 @@
+=Propeller Demo Board= 
+I'm going to assume you have the entire [[http://www.parallax.com/Store/Microcontrollers/PropellerProgrammingKits/tabid/144/CategoryID/20/List/0/SortField/0/Level/a/ProductID/382/Default.aspx|Propeller Starter Kit]] which includes the propeller demo board.
+(It's possible to get the [[http://www.parallax.com/Store/Microcontrollers/PropellerDevelopmentBoards/tabid/514/CategoryID/73/List/0/Level/a/ProductID/340/Default.aspx?SortField=ProductName%2cProductName|Propeller Demo Board by itself]]).
+
+Quick Start installation (is there a better step-by-step tutorial anywhere else?):
+* Put the CD in your computer. (It's vaguely titled "Software, documentation, product briefs, catalogs, and image files.")
+* choose "Software".
+* Open the "Propeller" folder, and choose "Propeller Tool". Hit the "Install" button.
+* Hit "next" a bunch of times to install.
+* A "Propeller Tool" icon should show up on your desktop.
+* ... //(There's no need to Hit the "back" button, and choose "Documentation", because the above installation already installed the "Propeller Manual" and the "Propeller Demo Board Schematic".)//
+* ... //Is there something else I'm supposed to install from the CD?// ....
+* ... //Are there any updates/patches I'm supposed to download from the web site?// ...
+* Now click on the "Propeller Tool" icon, and choose "Yes".
+* Connect the Propeller Demo Board to the "wall wart" power supply that came in the Started Kit and turn the power on. (The LEDs should blink in an interesting pattern).
+* You can now connect your VGA monitor, TV and speakers to see and hear the demo program in the EEPROM.
+* Connect the Propeller Demo Board to your PC using the USB cable that came in the Starter Kit.
+* Start the Propeller Tool software on the PC, and press F7 (or select from the top menu "Run" | "Identify Hardware". You should see a "Information" dialog box pop up with a "Propeller ... found" message.
+
+Now you are all set up for
+* [[http://forums.parallax.com/forums/default.aspx?f=25&m=204210|Propeller Programming Tutorials]]
+* [[http://forums.parallax.com/forums/default.aspx?f=25&m=211608|more tutorials]].
+* [[http://ucontroller.com/|yet more tutorials]]
+
+The kit includes the Propeller Manual. You probably also want to download the [[http://www.parallax.com/dl/docs/prod/prop/PMv1.0Supplement-v1.1.pdf|Supplement and Errata for Propeller Manual]].
+* English language [[http://forums.parallax.com/forums/default.aspx?f=25|Propeller chip forum]]
+* English language [[http://forums.parallax.com/forums/default.aspx?f=33|HYDRA Game Development Kit forum]]
+* Sprechen Sie Deutsch?
+** [[http://propellerforum.sps-welt.de/index.php|Das deutsche Forum zum Parallax Propeller]] existiert leider schon eine Weile nicht mehr.
+** Zum auf 3 Propeller-Chips basierenden Hive-Computer-Projekt gibt es eine [[@http://hive-project.de/|Webpräsenz]] mit [[@http://hive-project.de/board/|Forum]] und dort dreht sich die Welt auch mehr um den Hub als um den Hive, so hivespezifisch wie es der Name suggeriert geht es dort nicht zu. Jeder Propeller-Interessierte ist willkommen.
+>> An english [[@http://hive-project.de/board/viewforum.php?f=18|sub-forum]] exists aswell.
+* Habla Espanol? Esta lista de discusión está orientada a usuarios [[http://espanol.groups.yahoo.com/group/ParallaxenEspanol/|de productos Parallax]].
