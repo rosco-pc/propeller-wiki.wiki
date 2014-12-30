@@ -1,5 +1,5 @@
 =Propeller= 
-This site is dedicated to documenting interesting stuff related to the [[http://www.parallax.com/propeller/|Parallax]] [[http://en.wikipedia.org/wiki/Parallax_Propeller|Propeller]] microcontroller.
+This site is dedicated to documenting interesting stuff related to the [http://www.parallax.com/propeller/ Parallax] [http://en.wikipedia.org/wiki/Parallax_Propeller Propeller] microcontroller.
 ----
 ==[[Software]]== 
 A bunch of information about programming the Propeller.
