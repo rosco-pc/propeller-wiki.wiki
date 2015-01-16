@@ -33,7 +33,7 @@ A Virtual Machine allows a processor to execute an instruction set which is not 
 The ROM-based Spin Interpreter and LMM handling COG programs are Virtual Machines.
 
 ==What is a WAITVID?== 
-"'''WAIT''' for '''**VID'''eo generator to be ready to accept pixel data." It's an assembly instruction, often used in plain English to describe the task of feeding pixels to the hardware. eg: "My driver delivers 4 pixels per WAITVID."
+"'''WAIT''' for '''VID'''eo generator to be ready to accept pixel data." It's an assembly instruction, often used in plain English to describe the task of feeding pixels to the hardware. eg: "My driver delivers 4 pixels per WAITVID."
 
 ==What is a Register?== 
 On the Propeller, there are two distinct memory spaces, one being HUB memory, the other being COG memory.
@@ -50,6 +50,6 @@ Essentially, if you plan on executing the contents of a given COG memory locatio
 
 ==What is PropJavelin?== 
 
-PropJavelin is a project to implement the functionality of the Parallax [[http://www.parallax.com/tabid/255/Default.aspx|Javelin Stamp]] on the Propeller Chip. This is the implementation of a JVM which runs on the Propeller to allow Java(TM) programming of the Propeller. Java program development is undertaken using a modified version of the Javelin Stamp IDE.
+PropJavelin is a project to implement the functionality of the Parallax [http://www.parallax.com/tabid/255/Default.aspx Javelin Stamp] on the Propeller Chip. This is the implementation of a JVM which runs on the Propeller to allow Java(TM) programming of the Propeller. Java program development is undertaken using a modified version of the Javelin Stamp IDE.
 
 More information on PropJavelin and programming the Propeller with Java can be found [[Programming in Java|here]]
