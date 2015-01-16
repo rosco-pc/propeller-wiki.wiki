@@ -17,4 +17,4 @@ Parallax brought together 9 experienced authors to write 12 chapters on the many
 * The HVAC Green House Model - Vern Graner
 * Synthesizing Speech with the Propeller - Chip Gracey
 
-[[http://www.parallax.com/product/32316|Parallax Shop]]
+[http://www.parallax.com/product/32316 Parallax Shop]

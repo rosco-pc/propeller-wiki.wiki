@@ -3,7 +3,7 @@ The following is based on the booter.spin file released by Chip Gracey of Parall
 
 Though there is no explicit copyright in the message or the attached source code, this Wiki editor believes U.S. copyright law interprets that as copyrighted with all rights reserved. However, this Wiki editor is not a lawyer.
 
-In the Parallax Propeller forum thread titled "Standalone, cross-platform Propeller assembler", Chip Gracey of Parallax also [[http://forums.parallax.com/showpost.php?p=613143&postcount=25|posted a message]] with the attachments: source for a download program written in Delphi Pascal, and a text explanation of the download protocol.
+In the Parallax Propeller forum thread titled "Standalone, cross-platform Propeller assembler", Chip Gracey of Parallax also [http://forums.parallax.com/showpost.php?p=613143&postcount=25 posted a message] with the attachments: source for a download program written in Delphi Pascal, and a text explanation of the download protocol.
 
 Also posted by Chip Gracey of Parallax is a SPIN object for loading a Propeller from a Propeller, in the thread titled [[http://forums.parallax.com/showpost.php?p=591445&postcount=1|"Propeller Loader"]]
 
@@ -18,11 +18,11 @@ Since the Propeller boots using its internal RC clock (RCFAST), which can vary i
 
 ==3BP Meets 8N1== 
 Assume that 3BP(X) and 8N1(X) map data X into a unique symbol that can be signaled on a serial line, then:
-> ===**3BP Symbols**=== 
+> ===3BP Symbols=== 
 > 3BP(idle): 1
 > 3BP(0): Two bit times low which is 001 transmitted least significant bit first.
 > 3BP(1): One bit time low, which is 101 transmitted least significant bit first.
-> ===**8N1 Symbols**=== 
+> ===8N1 Symbols=== 
 > 8N1(idle): 1
 > 8N1(8 data bits): start bit (0) + 8 data bits, least significant first + stop bit (1)
 
@@ -33,7 +33,7 @@ Transmitting one 3BP symbol per 8N1 symbol is simplest, but very inefficient:
 It is possible to pack one or more 3BP symbols into a traditional ten bit time 8N1 serial symbol!
 
 Fixed length 3BP-to-8N1 symbol packing looks like this:
-||~ **8N1 Symbol** ||~ **Line State** ||~ **3BP Symbol** ||
+||~ '''8N1 Symbol''' ||~ '''Line State''' ||~ '''3BP Symbol''' ||
 ||= Idle or Stop ||= 1 ||= Idle ||
 ||= Start ||= 0 ||= T1 ||
 ||= Bit 0 ||= Data Bit 0 ||= T2 or Idle ||
@@ -53,7 +53,7 @@ All communication with the Propeller is done using 3BP.
 
 There is a timeout on completion of the entire handshake sequence of 375,000 cycles (150 ms at 20 MHz). There is a reset delay of 50 ms, and then COG 0 is loaded, which takes 512 longs * 16 cycles per hub access = 8,192 cycles.
 
-**Important**: With a 150 ms limit for the handshake, which requires 251 8N1 symbols to be transmitted (2510 bits), the closest standard minimal bitrate required is 19200 BPS. With a more conservative 100 ms for the handshake, 38400 BPS is recommended as a minimum bitrate. For lower bit-rates or if handshaking fails, send multiple 3BP symbols per 8N1 symbol using the encoding table above. Combining the initial timing (2 bits), TX handshake (250), timing bytes (500), and version (16) bits gives 256 3BP bytes to send over 8N1.
+'''Important''': With a 150 ms limit for the handshake, which requires 251 8N1 symbols to be transmitted (2510 bits), the closest standard minimal bitrate required is 19200 BPS. With a more conservative 100 ms for the handshake, 38400 BPS is recommended as a minimum bitrate. For lower bit-rates or if handshaking fails, send multiple 3BP symbols per 8N1 symbol using the encoding table above. Combining the initial timing (2 bits), TX handshake (250), timing bytes (500), and version (16) bits gives 256 3BP bytes to send over 8N1.
 # Transmit on RXD: 3BP(idle).
 # Reset the Propeller (on Parallax development boards: set DTR low, wait at least 10 ms, set DTR high).
 # Wait 100 ms. This leaves roughly 100 ms to complete the handshake.
@@ -157,10 +157,10 @@ All communication with the Propeller is done using 3BP sent as 32 bit longs, lea
 * Windows computers may have a problem accessing high COM port values. Remove unused COM ports from the device manager to fix this.
 * The same code may work correctly on one machine but not another despite having identical operating systems. Sending multiple 3BP bits per byte during the handshake sequence may fix this problem. One way to diagnose this on Windows is to compare BST vs. BSTL: If BST works correctly but BSTL fails, then you need to send multiple bits per byte.
 ==Implementations== 
-* [[http://forums.parallax.com/showthread.php/86311-Propeller-Loader|Spin]] by Chip Gracey
-* [[https://code.google.com/p/propgcc/source/browse/loader/src/PLoadLib.c|C]] in the propeller-load tool of [[https://code.google.com/p/propgcc/|propgcc]]
+* [http://forums.parallax.com/showthread.php/86311-Propeller-Loader Spin] by Chip Gracey
+* [https://code.google.com/p/propgcc/source/browse/loader/src/PLoadLib.c C] in the propeller-load tool of [https://code.google.com/p/propgcc/ propgcc]
 * [[http://forums.parallax.com/showthread.php/89141-Standalone-cross-platform-Propeller-assembler/page3|C#]] (Search for Roadster)
-* [[http://forums.parallax.com/showthread.php/89141-Standalone-cross-platform-Propeller-assembler/page3|Visual Basic]] by Filip S
+* [http://forums.parallax.com/showthread.php/89141-Standalone-cross-platform-Propeller-assembler/page3 Visual Basic] by Filip S
 * [[http://forums.parallax.com/showthread.php/96822-serial-boot-loader?highlight=propeller+download+protocol+c%23|Visual Basic 6]] by Hippy
 ----
 DeSilva has prepared a quite readable article about self-clocking data streams and the "Three-Bit-Protocol" [[http://forums.parallax.com/showthread.php/97913-The-3-Bit-Protocol|here (Propeller Forum)]] some time ago...

@@ -7,18 +7,18 @@
 
 ==References== 
 == == 
-* [[http://forums.parallax.com/showthread.php/84031-Propeller-Tricks-amp-Traps-(Last-update-21-June-2007)|Propeller Tricks and Traps]] - Clever programming tricks, traps to avoid
+* [http://forums.parallax.com/showthread.php/84031-Propeller-Tricks-amp-Traps-(Last-update-21-June-2007) Propeller Tricks and Traps] - Clever programming tricks, traps to avoid
 
 == == 
 ==Tutorials== 
 == == 
-* [[http://forums.parallaxinc.com/forums/default.aspx?f=25&m=206357|Propeller Cookbook]] - Beginners hardware tutorial
-* [[http://forums.parallax.com/showthread.php/96594-Machine-Language-Tutorial!|Programming the Parallax Propeller using Machine Language]]
+* [http://forums.parallaxinc.com/forums/default.aspx?f=25&m=206357 Propeller Cookbook] - Beginners hardware tutorial
+* [http://forums.parallax.com/showthread.php/96594-Machine-Language-Tutorial! Programming the Parallax Propeller using Machine Language]
 
-==**Collections**== 
+==Collections== 
 * [[http://ucontroller.com/indextutorials.html|uController.com - Tutorials section]] - a collection of tutorials and quick reference sheets
 
-==**Books People Organization**== 
+==Books People Organization== 
 * [[@http://www.1300bpo.com.au/|bookkeeping services]] - bookkeeping service by QUALIFIED ACCOUNTANTS removes your anxieties and maintains your accounts at a fraction of what it normally costs
-* [[@http://www.freespirit.com.au/services/visa-migration-services/Permanent-Residency-Employee-Nominated-Sponsor-Visas.htm|migration services]] - Business Sponsorship, [[http://www.freespirit.com.au/services/working-holiday/Australian-Working-Holiday-Visa.htm|Working Holiday Visa]] & **Permanent Residency** (PR) and Employee Nominated Sponsor (ENS) Visas
+* [[@http://www.freespirit.com.au/services/visa-migration-services/Permanent-Residency-Employee-Nominated-Sponsor-Visas.htm|migration services]] - Business Sponsorship, [http://www.freespirit.com.au/services/working-holiday/Australian-Working-Holiday-Visa.htm Working Holiday Visa] & '''Permanent Residency''' (PR) and Employee Nominated Sponsor (ENS) Visas
 === === 

@@ -1,4 +1,4 @@
-**Working sub- titles:** (will publish existence of each in forum when more content for each is ready)
+'''Working sub- titles:''' (will publish existence of each in forum when more content for each is ready)
 
 - C multi-tasking - go beyond 8 cogs without thread headaches
 

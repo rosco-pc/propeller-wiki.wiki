@@ -1,5 +1,5 @@
 =Object Reference= 
-These objects are organized in the same format as [[http://obex.parallax.com|OBEX]], but are not limited to those found in the Object Exchange.
+These objects are organized in the same format as [http://obex.parallax.com OBEX], but are not limited to those found in the Object Exchange.
 ==Data Storage== 
 * Basic I2C Driver
 * Fat16 routines with secure digital card layer
@@ -10,8 +10,8 @@ These objects are organized in the same format as [[http://obex.parallax.com|OBE
 * [[AiGeneric]] Video Driver (40x24 composite 16 color text)
 ==Protocol== 
 * PropTCP
-** [[PropTCP_SocketsLayer|Sockets Layer]]
-** HTTP Server
+''' [[PropTCP_SocketsLayer|Sockets Layer]]
+''' HTTP Server
 * [[Full Duplex Serial]]
 ==Signal Generation== 
 ==Fun== 

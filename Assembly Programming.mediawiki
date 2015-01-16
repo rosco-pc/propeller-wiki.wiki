@@ -88,7 +88,7 @@ on_time              long    80_000*500             ' on time in clock cycles, 5
 off_time             long    80_000*500             ' off time, also 500 milliseconds
 pinmask              long    0                      ' pinmask can be changed when the program is in HUB RAM
 
-'**** ATTENTION, all res variables MUST come after other variables ************
+''''''' ATTENTION, all res variables MUST come after other variables ''''''''''''''''''
 
 ' Uninitialized data
 

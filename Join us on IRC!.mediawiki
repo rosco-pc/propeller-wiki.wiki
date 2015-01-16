@@ -1,6 +1,6 @@
 You can chat with other Propeller users, in real time, using the Internet Relay Chat system. (IRC) All that is needed is a quick and free client download and the server and channel name, provided below. See you on #propeller @ irc.freenode.net!
 
-Xchat for win32 can be downloaded [[http://www.silverex.org/download/|here]].
+Xchat for win32 can be downloaded [http://www.silverex.org/download/ here].
 A web-based client connected directly to #propeller can be accessed from [[http://embed.mibbit.com/?server=irc.freenode.net&channel=%23propeller|here]].
 
 Once you install it, run the software and it will display a list of servers and ask you for nickname choices. Choose freenode. It will then prompt you to choose a channel. Enter "propeller" after the pound sign, and you are connected!

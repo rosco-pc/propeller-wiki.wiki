@@ -46,7 +46,7 @@ X-field: The 5-bit X-field determines the operation to be executed.
 ==Spin Byte Code Instruction List== 
 
 The following table is extracted from asterick's [[GEAR]] source code, and gives a list of the byte codes.
-||~   ||~ Byte Code ||~ Operand Type || **Opcode class** ||
+||~   ||~ Byte Code ||~ Operand Type || '''Opcode class''' ||
 ||~ $00 || FRAME_CALL_RETURN || OP_NONE || LOWER ||
 ||~ $01 || FRAME_CALL_NORETURN || OP_NONE || LOWER ||
 ||~ $02 || FRAME_CALL_ABORT || OP_NONE || LOWER ||

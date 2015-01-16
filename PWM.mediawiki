@@ -33,15 +33,15 @@ So the information transported consists of a series of values (the "duty cycles"
 * as (P)AM ("<span style="color: black; font-family: "Arial","sans-serif"; font-size: 10.0pt; line-height: 115%; mso-ansi-language: EN-US; mso-bidi-language: AR-SA; mso-fareast-font-family: "Times New Roman"; mso-fareast-language: EN-US;">amplitude </span>modulation"): The value of the signal voltage is modified - this is what we are accustomed to.
 * as (P)FM ("frequency modulation"): The number of on/off signals within the time slot (the "frequency") is modified - old-fashioned //modems// worked that way.
 * as PPM ("phase modulation"): The exact location of a small spike within the time slot is modified - this is very related to PWM, a <span style="color: black; font-family: "Arial","sans-serif"; font-size: 10.0pt; line-height: 115%; mso-ansi-language: EN-US; mso-bidi-language: AR-SA; mso-fareast-font-family: "Times New Roman"; mso-fareast-language: EN-US;">differentiated </span>PWM signal as it were.
-* as PDM ("density modulation"): A certain number of **fixed length** pulses ( "spikes" again!) is arranged within the time slot (=period). This is quite similar to PWM (where all those pulses are assembled at one side of the period, so to speak) but not exactly the same. It is the way we used the DUTY-mode of the Propeller timer/counter in the first example above.
+* as PDM ("density modulation"): A certain number of '''fixed length''' pulses ( "spikes" again!) is arranged within the time slot (=period). This is quite similar to PWM (where all those pulses are assembled at one side of the period, so to speak) but not exactly the same. It is the way we used the DUTY-mode of the Propeller timer/counter in the first example above.
 > A PDM signal is generally interpreted as a Bitstream of "ones" and "zeroes"; the decoded value being the (moving) average.
 
 Each of those modulations has its pros and its cons wrt to noise immunity, ease of transmission ("encoding"), ease of receiving ("decoding"), cost,....
 
 In "microcontrolling" we use PWM (and also PDM) mainly for three reasons.
-# To control a **servo** (period: 20ms, pulse width: 1 .. 2ms)
-# To control the average current transported to an **inert device** (light bulb, motor, the system LED/human eye,... )
-# **DAC**: To generate a duty cycle proportional **voltage**, utilizing an appropriate low-pass filter (period < R*C, pulse width: 0.. period)
+# To control a '''servo''' (period: 20ms, pulse width: 1 .. 2ms)
+# To control the average current transported to an '''inert device''' (light bulb, motor, the system LED/human eye,... )
+# '''DAC''': To generate a duty cycle proportional '''voltage''', utilizing an appropriate low-pass filter (period < R*C, pulse width: 0.. period)
 
 
 ----
@@ -52,7 +52,7 @@ So "hands-on"! An LED is such a <span style="color: black; font-family: "Arial",
 
 We can easily construct a Current-DAC by - say - connecting the LED with three Propeller pins, each with a different resistor, as 220 Ohms, 470 Ohms, 1k, e.g. So we can <span style="color: black; font-family: "Arial","sans-serif"; font-size: 10.0pt; line-height: 115%; mso-ansi-language: EN-US; mso-bidi-font-size: 11.0pt; mso-bidi-language: AR-SA; mso-fareast-font-family: "Times New Roman"; mso-fareast-language: EN-US;">readily </span>provide different currents (20 mA ... 2mA), but at the cost of three pins.
 
-The more common solution however is to **pulse** the LED, e.g. 50 ms off, 50 ms on, using the full output of one single I/O pin. The signal will look exactly as the middle situation in the above sketch. The LED will now shine with half its intensity. So we hope.
+The more common solution however is to '''pulse''' the LED, e.g. 50 ms off, 50 ms on, using the full output of one single I/O pin. The signal will look exactly as the middle situation in the above sketch. The LED will now shine with half its intensity. So we hope.
 
 [[code format="pascal"]]
 DIRA[0] := 1
@@ -129,9 +129,9 @@ PUB dim_try2(ledPin, dutyCycleAddr) | onePercentTicks, deadline, dutyCycle
 Now, onto the last part of this section. Isn't it a shame that we have to constrain <span style="color: black; font-family: "Arial","sans-serif"; font-size: 10.0pt; line-height: 115%; mso-ansi-language: EN-US; mso-bidi-font-size: 11.0pt; mso-bidi-language: AR-SA; mso-fareast-font-family: "Times New Roman"; mso-fareast-language: EN-US;">ourselves </span>to pulses of at most 10 µs within a period of 1 ms? The main issue will most likely be not the period, but the accuracy of the pulse length. Having 100 choices only would mean an angular accuracy of 3.6° for a servo.
 Do we really need assembly language to overcome that?
 
-Not at all! There is something much better in every COG: a **timer** (even two A and B - see next <span style="color: black; font-family: "Arial","sans-serif"; font-size: 10.0pt; line-height: 115%; mso-ansi-language: EN-US; mso-bidi-font-size: 11.0pt; mso-bidi-language: AR-SA; mso-fareast-font-family: "Times New Roman"; mso-fareast-language: EN-US;">section</span>).
+Not at all! There is something much better in every COG: a '''timer''' (even two A and B - see next <span style="color: black; font-family: "Arial","sans-serif"; font-size: 10.0pt; line-height: 115%; mso-ansi-language: EN-US; mso-bidi-font-size: 11.0pt; mso-bidi-language: AR-SA; mso-fareast-font-family: "Times New Roman"; mso-fareast-language: EN-US;">section</span>).
 The working of the timers is thoroughly explained in Parallax AN001 (and most likely somewhere here in the wiki soon...link?)
-It's simplicity itself: In their **NCO mode**
+It's simplicity itself: In their '''NCO mode'''
 * A timer keeps adding the FREQ <span style="color: black; font-family: "Arial","sans-serif"; font-size: 10.0pt; line-height: 115%; mso-ansi-language: EN-US; mso-bidi-language: AR-SA; mso-fareast-font-family: "Times New Roman"; mso-fareast-language: EN-US;">register </span>to the PHS register each and every tick.
 * The MSB (bit 31) of the PHS becomes connected to one of the I/O pins.
 Thats all, really! Think some time what different things you can do with this!
@@ -170,7 +170,7 @@ PUB dim_try3(ledPin, dutyCycleAddr) | onePercentTicks, deadline, dutyCycle
 ----
 
 (...coming soon)
-In the meantime have a look at Martin Hebels **BS2 functions**. This is exactly what we did in the intro example
+In the meantime have a look at Martin Hebels '''BS2 functions'''. This is exactly what we did in the intro example
 
 
 ----

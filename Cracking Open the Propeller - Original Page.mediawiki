@@ -8,7 +8,7 @@ Harley Shanko : Did I just hear a challenge?
 
 Chip : Yep! Maybe it hasn't been pursued, out of consideration to Parallax, but if someone posts the correct binary, I'll post the original source code.
 
-Original thread : [[http://forums.parallax.com/showthread.php?p=709423|here]]
+Original thread : [http://forums.parallax.com/showthread.php?p=709423 here]
 
 ==Overview== 
 
@@ -16,13 +16,13 @@ The Spin Interpreter along with the bootloader is stored in ROM, according to th
 
 "The booter is at $F800 and the interpreter is at $F004. You will not be able to disassemble these programs, though, since the data is scrambled and only gets unscrambled by the HUB during launching. This is the only 'code protection' that the chip has and it's designed to slow down others from making me-too Propeller-like chip products".
 
-Original thread : [[http://forums.parallax.com/showthread.php?p=593557|here]]
+Original thread : [http://forums.parallax.com/showthread.php?p=593557 here]
 
 ==Encryption Mechanism== 
 
 The encryption method used is not known but the Propeller chip does contain an LFSR which is used during program download and it very possible that an LFSR is used as apart of the decryption process. The LFSR taps used are documented.
 
-A reversible LFSR is also used to randomise Spin variables. Although this is most likely implemented as code within the interpreter itself ( there are no LFSR related Cog opcodes ) there may be similarities between that and any LFSR used for ROM decryption. The randomisation algorithm can be found [[http://forums.parallax.com/showthread.php?p=624986|here]]
+A reversible LFSR is also used to randomise Spin variables. Although this is most likely implemented as code within the interpreter itself ( there are no LFSR related Cog opcodes ) there may be similarities between that and any LFSR used for ROM decryption. The randomisation algorithm can be found [http://forums.parallax.com/showthread.php?p=624986 here]
 
 Chip has referred to the ROM image as "scrambled" rather than "encrypted" so the mechanism used could be quite simple, even if not easy to determine. Obvious "scrambling" mechanisms would be simple XORing, bit rotation, bit reversal and address bit re-ordering ( PASM code stored non-sequentially ). Any number of these methods, plus LFSR could be applied together, along with decryption being accumulative, the previously decoded value affecting the decoding of the next.
 
@@ -38,7 +38,7 @@ The best approach would appear to be to dump the ROM between $F000 and $FFFF and
 
 ==Spin Interpreter ROM Image== 
 
-An extracted Spin Interpreter ROM Image ( in its encrypted form ) is available [[http://forums.parallax.com/showthread.php?p=676627|here]] as SPIN.ZIP ( in both a .BIN and a .HEX form ) from
+An extracted Spin Interpreter ROM Image ( in its encrypted form ) is available [http://forums.parallax.com/showthread.php?p=676627 here] as SPIN.ZIP ( in both a .BIN and a .HEX form ) from
 Peter Jakacki and a program to extract a ROM image is provided by dartof.
 
 
@@ -48,7 +48,7 @@ A - COG RAM - (view of the ISDR Word Line drivers)
 B - HUB RAM - (view of the Column Address Decoder)
 C - HUB ROM - (view of the 4-16 Decoder driver)
 
-[[http://forums.parallax.com/showthread.php?p=672115|Here]]
+[http://forums.parallax.com/showthread.php?p=672115 Here]
 
 ==Possible Helpers== 
 

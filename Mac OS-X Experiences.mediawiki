@@ -10,7 +10,7 @@ The [[Mac%20and%20Linux%20native%20development|BST]] tool is a third party clone
 
 It is possible to use all of the Propeller tools with Mac OS-x Tiger and Leopard utilizing the Parallels V3 software. At first there were some minor problems with USB ports but that has been fixed by Parallels. 
 You can share files, software and clipboards.
-[[http://www.mac-how.net/|Mac How]]
+[http://www.mac-how.net/ Mac How]
 
 ==Boot Camp== 
 

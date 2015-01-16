@@ -1,6 +1,6 @@
-=**Specification for a Large Memory Model with access up to 512 klongs of code and 512kbytes of data.**= 
+='''Specification for a Large Memory Model with access up to 512 klongs of code and 512kbytes of data.'''= 
 
-**LMM Kernel Specification v1.0 - pacito version**
+'''LMM Kernel Specification v1.0 - pacito version'''
 
 The purpose of this specification is to serve as basis for a large memory model (LMM) for the Parallax Propeller. This would extend the usable memory area beyond the 2kbytes of COG's memory. This specification requiers the following hardware support:
 
@@ -9,7 +9,7 @@ The purpose of this specification is to serve as basis for a large memory model 
 
 Note: Instruction names refer to the COG native instruction set. When a reference to a new instruction is made, its functionality is implied. The program refers to the un-preprocessed source with a mixture of native and no native instructions. The compiled (or compiled program) refers to the above mention program after preprocessing and compilation. It only contains COG machine code.
 
-**Scope**
+'''Scope'''
 
 The COG can execute very fast machine code, so It makes sense to use this built-in language instead of creating a second level language. If some instructions are worked around limitations to memory access can be bypassed.
 
@@ -42,7 +42,7 @@ A new instruction to load long immediates from program memory is provided, too.
 Some of these instructions will be subroutine calls to kernel functions, and some will require arguments. Extra arguments will be either a long constant after the instruction (jumps and loads/stores from memory) or a mov instruction before the call to a special kernel register in the case of small arguments. Thise will create multi-long pseudo instructions. As the program will be divided in 32 longs chunks, special care is taken to not have a double long instruction on the last long of a chunk. A nop will be added in these case.
 
 
-**Memory management**
+'''Memory management'''
 
 As memory inside the cog is limited to 496 instructions, the only way to extend it is to use caching techniques. The cog's memory will act as a Level 1 cache and the HUB memory can act as a secondary cache if desired when external memory is used, in the case that only HUB memory is used, this feature can be left out.
 
@@ -52,7 +52,7 @@ The cache line contains two extra fields, a memory pointer to its absolute addre
 
 Data memory and stack are accessed outside the scheme. Self-modifying code is not possible at this time.
 
-**Control transfer instructions**
+'''Control transfer instructions'''
 
 The program shall have only rcall, rret and rjmp instructions, these instructions support transfer of control to the whole memory space beyond cogs's memory limitation using the techniques described in the caching section.
 
@@ -74,24 +74,24 @@ The case of jumps is a bit more complicated. If jmp were to be used, the line wo
 
 A special rjmp could be used if the jump would occur inside the cache line, but memory constraints, i.e. no place to implement it, can limit its availability.
 
-**Memory load/store**
+'''Memory load/store'''
 
 The special instructions ldb, ldw, ldd, stb, stw and std are used to access data in the data section. They are plus the DP used to address up to 512 kbytes of data.Read and write to memory occurs without caching.
 
-**Stack load/store**
+'''Stack load/store'''
 
 The stack has its own group of instructions for stack manipulations. These lay also in a 512 kbyte area.
 
-**Program termination**
+'''Program termination'''
 
 The program terminates when the instruction term is executed, this instruction is replaced by a call to the kernel routine krnl_term.
 
-**Syscall and interaction with the hardware**
+'''Syscall and interaction with the hardware'''
 
 The syscall mechanism is going to be handled over to another COG, for that purpose, an area of HUB memory will be used. This points need working.
 
-**Additional hardware**
+'''Additional hardware'''
 
 To use more than 32 kbytes of code/data, an external memory is needed. Two possible connection methods have been envisioned, (but more exist). A SRAM or DRAM connected directly to the Propeller executing the LMM kernel, or a SRAM/DRAM connected to a helping circuit, a CPLD or a second propeller. This second approach is being tested as of now. This helping circuit is responsable for obtaining the data to fill the cache lines at a rate of one long every 5 or 6 instructions, generate the lower addresses and to interface with the memory device.
 
-*** End of the proposed specification ***
+'''* End of the proposed specification '''*

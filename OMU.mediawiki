@@ -1,11 +1,11 @@
 =One man Unix on the pPropQL and pPropQL020= 
 
-**Note**: The original source of OMU can be found [[http://tallyho.bc.nu/%7Esteve/omu.html|here]]. Thanks Steve !
-**Note**: This is a work in progress, so the code may change without notice.
+'''Note''': The original source of OMU can be found [[http://tallyho.bc.nu/%7Esteve/omu.html|here]]. Thanks Steve !
+'''Note''': This is a work in progress, so the code may change without notice.
 
 OMU was developed (it seems) on some kind of Codata board using a version of Unix with the tools and libc available at the time. Porting means using another compiler, another hardware, a new libc, executable format and filesystem.
 
-A discussion about this project can be found at Parallax' boards [[http://forums.parallax.com/forums/default.aspx?f=25&m=349951|here]]
+A discussion about this project can be found at Parallax' boards [http://forums.parallax.com/forums/default.aspx?f=25&m=349951 here]
 ==Tasks== 
 
 ===Getting a usable compiler=== 
@@ -99,7 +99,7 @@ On the propeller side and depending on the number of peripherals one or more COG
 
 Let's see some examples.
 
-**ROM emulator**
+'''ROM emulator'''
 
 The propeller can act as a ROM. For this it only needs to serve a byte of data for every address. Using the multiplexed BUS employed in the mentioned boards, a simple routine that listens to the state of a read strobe can be used:
 
@@ -137,9 +137,9 @@ c0_v_addrh              long    0
 c0_v_data               long    0
 [[code]]
 
-The address is sent low byte first high byte next 2 M68K cycles apart. The program waits for the strobe signal to go high before disabling the output. **OUTA** can be used as destination register because no other output PIN is been used by this COG.
+The address is sent low byte first high byte next 2 M68K cycles apart. The program waits for the strobe signal to go high before disabling the output. '''OUTA''' can be used as destination register because no other output PIN is been used by this COG.
 
-**Video Memory**
+'''Video Memory'''
 
 Using a propeller as a video generator is one of the most easy to implement functions. The propeller has special circuitry designed to generate video signals freeing the COGs for this time consuming task.
 
@@ -176,10 +176,10 @@ c2_v_data               long    0
 c2_c_MSKADDR            long    $00000f00   ' only 4 kbytes !!!!
 [[code]]
 
-A extra COG generates the corresponding video signal and produces the image according to the data in this buffer (pointed by **PAR**). Graphic memory can also be used in the same manner, but probably a bigger buffer could be needed.
+A extra COG generates the corresponding video signal and produces the image according to the data in this buffer (pointed by '''PAR'''). Graphic memory can also be used in the same manner, but probably a bigger buffer could be needed.
 
 
-**Other IO**
+'''Other IO'''
 
 Connection of keyboard, serial interface, RTC, SD/MMC card reader, Timers and so on can be accomplished in a similar manner to the one described above. One COG listens to reads and a second one to writes. As 2 or 3 HUB accesses need to be done a cycle time of about 1 microsecond is needed. This can be wasteful in some cases but adds simplicity in circuit design. More performance can be obtained using an AVR32, ARM or ColdFire processor instead.
 One possible method is for every peripheral to listen to the read or write strobes directly. That can cause some problems and missed reads/writes. A better method is to dedicate 2 COGs to interface and the rest are free to interface with the mentioned devices.

@@ -10,7 +10,7 @@
 
 ===Editing the Magazine=== 
 
-Anyone can edit the Magazine; simply select the latest issue then click on the **Edit Page** link at the top.
+Anyone can edit the Magazine; simply select the latest issue then click on the '''Edit Page''' link at the top.
 
 To create a new section use {{``==``}} before and after the section title, for example ... {{``==Advertisements==``}}
 

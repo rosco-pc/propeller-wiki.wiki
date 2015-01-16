@@ -1,4 +1,4 @@
-**This is the PinDefs.spin standard.** //Proposed PinDefs.spin 1.0 Standard.//
+'''This is the PinDefs.spin standard.''' //Proposed PinDefs.spin 1.0 Standard.//
 At this point it is uncommitted, and all are invited to make suggestions to how byte configuration should be identified.
 
 [[code]]

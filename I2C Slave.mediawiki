@@ -2,9 +2,9 @@
 
 AiChip Industries has released code which allows a Propeller to be used as a simple I2C Slave device.
 
-Original Parallax Propeller Forum thread : [[http://forums.parallax.com/forums/default.aspx?f=25&m=263375|here]]
+Original Parallax Propeller Forum thread : [http://forums.parallax.com/forums/default.aspx?f=25&m=263375 here]
 
-Vetson 005 ( 2008-04-13 ) source code can be downloaded from the Parallax Forum : [[http://forums.parallax.com/forums/attach.aspx?a=21664|here]] - It is recommended to check the [[http://forums.parallax.com/forums/default.aspx?f=25&m=263375|forum thread]] for later versions.
+Vetson 005 ( 2008-04-13 ) source code can be downloaded from the Parallax Forum : [http://forums.parallax.com/forums/attach.aspx?a=21664 here] - It is recommended to check the [http://forums.parallax.com/forums/default.aspx?f=25&m=263375 forum thread] for later versions.
 
 A selection of source code is provided -
 * I2cSlave_Demo : Test code to proves it all works

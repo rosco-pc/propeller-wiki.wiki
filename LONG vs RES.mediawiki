@@ -6,7 +6,7 @@ This is very difficult to explain, but understanding this is one of those Eureka
 # The Cog RAM pointer. This is set by the ORG directive, and is then incremented as assembler instructions and LONG, WORD and BYTE statements are assembled. It represents the eventual Cog address where code and data will live once it have been copied into a cog by a COGNEW or COGINIT. It measures memory as longs.
 
 LONG defines an item of data. It increments the Cog RAM pointer by 1 and the Hub RAM pointer by 4.
-RES **res**erves what will eventually be a space in Cog RAM with undefined content. It just increments the Cog RAM pointer by 1. It leaves the Hub RAM pointer alone.
+RES '''res'''erves what will eventually be a space in Cog RAM with undefined content. It just increments the Cog RAM pointer by 1. It leaves the Hub RAM pointer alone.
 That is the difference.
 
 ==Why?== 
@@ -18,7 +18,7 @@ When you have a long that has initialised data, then it must occupy a long in Hu
 * If you really don't understand what all this means, just always use LONG and leave RES alone.
 
 ==Another explanation== 
-Here's what [[http://forums.parallax.com/forums/default.aspx?f=25&m=114128|Propeller Tricks and Traps]] has to say on this issue:
+Here's what [http://forums.parallax.com/forums/default.aspx?f=25&m=114128 Propeller Tricks and Traps] has to say on this issue:
 //Be sure to place RES statements at the end of any ORG segment that uses them. The following example does it wrong://
 [[code]]
                 //MOV     Time,CTR

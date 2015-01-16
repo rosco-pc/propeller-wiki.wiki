@@ -35,12 +35,12 @@ A bunch of information about programming the Propeller.
 * [[http://forums.parallax.com/forums/default.aspx?f=25&m=187621|Assembly, step by step]]
 * How to load a spin-variable into assembly-code (load SPIN-variable from hub to cog within assembly using par and rdlong
 * How to store assembly-data into hub ram using wrlong
-* [[http://www.cliff.biffle.org/software/propeller/propasm/|propasm]] - An open source alternative assembler for the Propeller.
+* [http://www.cliff.biffle.org/software/propeller/propasm/ propasm] - An open source alternative assembler for the Propeller.
 * [[Common Assembler Bugs|My Assembler Routine Is Doing Something Weird! What's Wrong?]]
-* [[http://forums.parallax.com/showpost.php?p=864343|Things you never wanted to know but were forced to find out]]
+* [http://forums.parallax.com/showpost.php?p=864343 Things you never wanted to know but were forced to find out]
 * [[LONG vs RES|How is RES different from LONG?]]
 * [[Large Memory Model]]
-* [[http://mikronauts.com/software-products/las-largos-lmm-assembler/|LAS]] - Largos Assembler, supports standard PASM and LMM with assembler extensions for easy LMM programming
+* [http://mikronauts.com/software-products/las-largos-lmm-assembler/ LAS] - Largos Assembler, supports standard PASM and LMM with assembler extensions for easy LMM programming
 * [[BYTE]], [[LONG]], [[WORD]]
 * [[MATH]] (binary, BCD, integer, fixed and floating point) on the propeller
 * [[http://academic.evergreen.edu/projects/biophysics/technotes/program/2s_comp.htm#calculate|2's complement create it calculate with it]]

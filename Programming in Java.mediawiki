@@ -2,7 +2,7 @@
 
 ==Fast-Track== 
 
-PropJavelin is a project to implement the functionality of the Parallax [[http://www.parallax.com/tabid/255/Default.aspx|Javelin Stamp]] on the Propeller Chip. This is the implementation of a JVM which runs on the Propeller to allow Java(TM) programming of the Propeller. Java program development is undertaken using a modified version of the Javelin Stamp IDE.
+PropJavelin is a project to implement the functionality of the Parallax [http://www.parallax.com/tabid/255/Default.aspx Javelin Stamp] on the Propeller Chip. This is the implementation of a JVM which runs on the Propeller to allow Java(TM) programming of the Propeller. Java program development is undertaken using a modified version of the Javelin Stamp IDE.
 
 A fast-track for getting the PropJavelin running can be found [[Fast-Track for PropJavelin|here]]
 
@@ -10,7 +10,7 @@ A fast-track for getting the PropJavelin running can be found [[Fast-Track for P
 
 Peter Verkaik proposed on the Propeller Forum to implement a JVM for the Propeller to enable the use of the Java(TM) programming language.
 
-Original forum thread : [[http://forums.parallax.com/forums/default.aspx?f=25&m=244721|here]]
+Original forum thread : [http://forums.parallax.com/forums/default.aspx?f=25&m=244721 here]
 
 End-user Java development would be undertaken using the Jikes(TM) compiler for the Java language and post processing by the JavelinDirect linker as used for Parallax JavelinStamp ( suitably modified ). Development could also be undertaken using the JavelinStamp IDE, to produce the required bytecode for inclusion with a Propeller JVM program or for download directly into a Propeller Chip running such a JVM program.
 
@@ -32,25 +32,25 @@ The Jikes compiler was developed by IBM and has been made open source with sourc
 
 The easiest way to get hold of the Jikes compiler executable for Windows is probably to download the JavelinStamp IDE from Parallax and install that. This will provide the graphical IDE for the JavelinStamp and allows the installation to be tested.
 
-JavelinStamp IDE download page from Parallax : [[http://www.parallax.com/ProductInfo/Microcontrollers/JavelinDownlads/tabid/443/Default.aspx|here]]
+JavelinStamp IDE download page from Parallax : [http://www.parallax.com/ProductInfo/Microcontrollers/JavelinDownlads/tabid/443/Default.aspx here]
 
-The Jikes compiler on Sourceforge : [[http://jikes.sourceforge.net|here]]
+The Jikes compiler on Sourceforge : [http://jikes.sourceforge.net here]
 
 ==JavelinDirect / PropDirect Linker== 
 
-Original JavelinDirect Source download page from Parallax : [[http://www.parallax.com/ProductInfo/Microcontrollers/JavelinDownlads/tabid/443/Default.aspx|here]]
+Original JavelinDirect Source download page from Parallax : [http://www.parallax.com/ProductInfo/Microcontrollers/JavelinDownlads/tabid/443/Default.aspx here]
 
-The updated JavelinDirect Package download via Yahoo Groups : [[http://tech.groups.yahoo.com/group/JavelinCode/files/JavelinDirect|here]]
+The updated JavelinDirect Package download via Yahoo Groups : [http://tech.groups.yahoo.com/group/JavelinCode/files/JavelinDirect here]
 
-A Propeller Specific JavelinDirect ( PropDirect) hosted on the Parallax forum : [[http://forums.parallax.com/forums/attach.aspx?a=19734|here]]( [[http://forums.parallax.com/forums/default.aspx?f=25&p=1&m=244721|forum thread]])
+A Propeller Specific JavelinDirect ( PropDirect) hosted on the Parallax forum : [http://forums.parallax.com/forums/attach.aspx?a=19734 here]( [http://forums.parallax.com/forums/default.aspx?f=25&p=1&m=244721 forum thread])
 
 ==JIDE Runtime== 
 
 JavelinDirect and PropDirect require RTL60.BPL and VCL60.BPL to be installed in \Windows\System32.
 
-The JIDE Runtime download via Yahoo Groups : [[http://tech.groups.yahoo.com/group/JavelinCode/files/JavelinDirect|here]]
+The JIDE Runtime download via Yahoo Groups : [http://tech.groups.yahoo.com/group/JavelinCode/files/JavelinDirect here]
 
-The JIDE Runtime hosted on the Parallax forum : [[http://forums.parallax.com/forums/attach.aspx?a=19752|here]]( [[http://forums.parallax.com/forums/default.aspx?f=25&p=1&m=244721|forum thread]])
+The JIDE Runtime hosted on the Parallax forum : [http://forums.parallax.com/forums/attach.aspx?a=19752 here]( [http://forums.parallax.com/forums/default.aspx?f=25&p=1&m=244721 forum thread])
 = = 
 =Example Compilation Process= 
 
@@ -91,34 +91,34 @@ DAT
 
 ==Documentation== 
 
-**The Java(TM) Virtual Machine Specification Second Edition** from Sun Microsystems, Inc.
+'''The Java(TM) Virtual Machine Specification Second Edition''' from Sun Microsystems, Inc.
 
-Read online : [[http://java.sun.com/docs/books/jvms/second_edition/html/VMSpecTOC.doc.html|here]]
+Read online : [http://java.sun.com/docs/books/jvms/second_edition/html/VMSpecTOC.doc.html here]
 
 ==Other JVMs which may be of interest== 
 
-**Java for GBA** - A port of the KVM ( J2ME/CLDC ) for the Game Boy Advance.
+'''Java for GBA''' - A port of the KVM ( J2ME/CLDC ) for the Game Boy Advance.
 
-Source Code : [[http://www.torlus.com/index.php?2004/01/05/25-java4gba---a-java-virtual-machine-for-gba|here]]
+Source Code : [http://www.torlus.com/index.php?2004/01/05/25-java4gba---a-java-virtual-machine-for-gba here]
 
-**LeJOS/TinyVM** - LeJOS is replacement firmware for LEGO Mindstorms RCX and NXT bricks, a continuation in development on its fore-runner, TinyVM.
+'''LeJOS/TinyVM''' - LeJOS is replacement firmware for LEGO Mindstorms RCX and NXT bricks, a continuation in development on its fore-runner, TinyVM.
 
-LeJOS : [[http://lejos.sourceforge.net|here]]
-TinyVM: [[http://tinyvm.sourceforge.net|here]]
+LeJOS : [http://lejos.sourceforge.net here]
+TinyVM: [http://tinyvm.sourceforge.net here]
 
-**NanoVM** - Java for the AVR. The NanoVM is a Java virtual machine for the Atmel AVR ATmega8 CPU, the member of the AVR CPU family. The NanoVM and its tools are distributed under the GPL and can be used on other AVR based systems as well.
+'''NanoVM''' - Java for the AVR. The NanoVM is a Java virtual machine for the Atmel AVR ATmega8 CPU, the member of the AVR CPU family. The NanoVM and its tools are distributed under the GPL and can be used on other AVR based systems as well.
 
-More information : [[http://www.harbaum.org/till/nanovm/index.shtml|here]]
+More information : [http://www.harbaum.org/till/nanovm/index.shtml here]
 
-**SimpleRTJ** - A small footprint Java VM for embedded and consumer devices. The simple Real-Time-Java for the small embedded and consumer devices is a clean room implementation of Java Virtual Machine that has been specifically designed to run on devices with the small amount of system memory. In contrast to other embedded implementations of the virtual machine the simpleRTJ requires on average about 18-24KB of code memory to run. The evaluation version of simpleRTJ for embedded and consumer devices is available under the RTJ Computing's non-commercial source code license for private, educational and evaluation purposes.
+'''SimpleRTJ''' - A small footprint Java VM for embedded and consumer devices. The simple Real-Time-Java for the small embedded and consumer devices is a clean room implementation of Java Virtual Machine that has been specifically designed to run on devices with the small amount of system memory. In contrast to other embedded implementations of the virtual machine the simpleRTJ requires on average about 18-24KB of code memory to run. The evaluation version of simpleRTJ for embedded and consumer devices is available under the RTJ Computing's non-commercial source code license for private, educational and evaluation purposes.
 
-More information from RTJ Computing : [[http://www.rtjcom.com|here]]
+More information from RTJ Computing : [http://www.rtjcom.com here]
 
-**Taurus Java VM** - A clean-room Java™ Virtual Machine implementation, designed to be highly portable, optimised for use on small, low-power devices. From version 1.04a onwards, JavaVM is covered by the terms of the GNU General Public License (GPL).
+'''Taurus Java VM''' - A clean-room Java™ Virtual Machine implementation, designed to be highly portable, optimised for use on small, low-power devices. From version 1.04a onwards, JavaVM is covered by the terms of the GNU General Public License (GPL).
 
 Specification, Documentation, Whitepapers, Sources and Downloads.
 
-More information from Taurus Software & Consulting : [[http://www.tsac.co.uk/javavm|here]]
+More information from Taurus Software & Consulting : [http://www.tsac.co.uk/javavm here]
 
 =Development and Design Issues= 
 

@@ -1,6 +1,6 @@
 =A Thumb-Style VM Implementation for the Propeller Chip= 
 
-**Thumb VM Implementation - Aichip Industries Version - 0.01**
+'''Thumb VM Implementation - Aichip Industries Version - 0.01'''
 
 All Thumb VM opcodes are 16-bit sized, an 8-bit opcode and an 8-bit operand, or an 8-bit opcode and 24-bit operand for branches and branches to subroutine. The Thumb VM can support up to 32MB of code space.
 
@@ -12,19 +12,19 @@ The opcode lookup table contains native Propeller opcodes to use but stored in a
 
 There are a number of types of opcode processing which can be applied -
 
-**Source Register**
+'''Source Register'''
 The bottom 8-bits of the native opcode source register are replaced by the 8-bit 'r' value. This facilitates normal 'mov' from source register and immediate loads.
 This is used for implementing "mov d,r" and "mov d,#r" VM instructions, where 'd' is defined within the Native Opcode lookup.
 
-**Source Indirect**
+'''Source Indirect'''
 As per Source Register but the 'r' value specifies the register whose contents are used as the effective address of the register used in the native instruction. This indirection avoids the need for self-modifying code.
 This is used for implementing "mov d,[r]" VM instructions where 'd' is defined within the Native Opcode lookup.
 
-**Destination Register**
+'''Destination Register'''
 The bottom 8-bits of the native opcode destination register are moved to the bottom 8-bits of the native source register and the bottom 8-bits of the native opcode destination register are replaced by the 8-bit 'r' value. This facilitates normal 'mov' into destination registers.
 This is used for implementing "mov r,s" and "mov r,#k" VM instructions where 's' or 'k' are defined within the Native Opcode lookup.
 
-**Destination Indirect**
+'''Destination Indirect'''
 As per Destination Register but the 'r' value specifies the register whose contents are used as the effective address of the register used in the native instruction. This indirection avoids the need for self-modifying code.
 This is used for implementing "mov [r],s" and "mov [r],#k" VM instructions where 's' or 'k' are defined within the Native Opcode lookup.
 

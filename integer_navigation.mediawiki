@@ -8,13 +8,13 @@ GPS (global positioning system) is a clever triangulation system that uses satel
 GPS returns latitude-longitude coordinates in a system called WGS84.
 Earth shape is extremely complex, and every mapping system must approximate the real shape. The most used shape is an ellipsoid, where the poles are on the shorter axis. The parameters of the ellipsoid are varying, and it is a matter of trade off.
 Maps use projections of the curved shape over a plane. Projections must accept a trade off, because it is not possible to preserve distance, angles and area at the same time.
-To have an idea of the many solution adopted is possible to go to [[http://www.spatialreference.org/|spatialreference]]
+To have an idea of the many solution adopted is possible to go to [http://www.spatialreference.org/ spatialreference]
 Moreover sea level is dependent on measures based on the gravity. So the real sea level can differ a lot from the ellipsoid zero.
-Wikipedia [[http://en.wikipedia.org/wiki/Geoid|geoid]] shows a blue/red image of the difference between geoid and ellipsoid.
+Wikipedia [http://en.wikipedia.org/wiki/Geoid geoid] shows a blue/red image of the difference between geoid and ellipsoid.
 
 ===Navigation formulas=== 
-In order to calculate navigation data it is possible to use the [[http://williams.best.vwh.net/avform.htm|Aviation Formulary]].
-Another source of formulas is [[http://www.movable-type.co.uk/scripts/latlong-vincenty.html|movable type scripts]].
+In order to calculate navigation data it is possible to use the [http://williams.best.vwh.net/avform.htm Aviation Formulary].
+Another source of formulas is [http://www.movable-type.co.uk/scripts/latlong-vincenty.html movable type scripts].
 While it simplifies the earth model is still requires heavy math, so a lighter solution can be used with the Propeller.
 
 ===Assumptions used in this document=== 

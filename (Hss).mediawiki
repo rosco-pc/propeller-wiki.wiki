@@ -6,12 +6,12 @@ Simple high-level commands can be issued to (Hss) to control more complex tasks 
 
 At the moment this object supports a number of propeller based boards ([[Propeller Demo Board]], [[HYBRID Development Kit]] and [[HYDRA Game Console]]).
 
-**(Hss) Supports:**
+'''(Hss) Supports:'''
 * Four channel tracker music playback engine.
 * Dual sound FX syhthesis channels.
 * Single 1bit ADPCM channel for compressed sample playback.
 
-**(Hss) Supports the following custom file formats:**
+'''(Hss) Supports the following custom file formats:'''
 * (.hmus) 4 channel tracker music format.
 * (.hwav) 1bit ADPCM sample file.
 * (.snd) uncompressed 8bit sample data.

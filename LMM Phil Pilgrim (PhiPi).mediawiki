@@ -5,7 +5,7 @@ Phil Pilgrim (PhiPi) examined how the main LMM loop is usually written and deter
 The mechanism used rests upon reversing the LMM code so addresses of LMM Code reduce sequentially rather than increment and use a clever sequence of PASM instructions to maximise LMM throughput.
 
 
-The original discussion thread on this Reversed LMM concept can be found [[http://forums.parallax.com/forums/default.aspx?f=25&m=242762|here]]
+The original discussion thread on this Reversed LMM concept can be found [http://forums.parallax.com/forums/default.aspx?f=25&m=242762 here]
 
 The main LMM loop of most LMM interpreters had previously used the following code -
 [[code]]

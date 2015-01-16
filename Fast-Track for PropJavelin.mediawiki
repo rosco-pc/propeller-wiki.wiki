@@ -1,6 +1,6 @@
 =Fast-Track for the PropJavelin= 
 
-This document is a fast-track guide to getting the PropJavelin up and running for those who have no experience with Parallax's [[http://www.parallax.com/tabid/255/Default.aspx|Javelin Stamp]] Product.
+This document is a fast-track guide to getting the PropJavelin up and running for those who have no experience with Parallax's [http://www.parallax.com/tabid/255/Default.aspx Javelin Stamp] Product.
 
 PropJavelin is a project to implement the functionality of the Javelin Stamp on the Propeller Chip. This is the implementation of a JVM which runs on the Propeller to allow Java(TM) programming of the Propeller. Java program development is undertaken using a modified version of the Javelin Stamp IDE.
 
@@ -12,7 +12,7 @@ Please feel free to update this document to aid other users who are unfamiliar w
 
 ==Install the Parallax Javelin Stamp IDE== 
 
-From the Parallax website, [[http://www.parallax.com/tabid/443/Default.aspx|Downloads for the Javelin Stamp]]
+From the Parallax website, [http://www.parallax.com/tabid/443/Default.aspx Downloads for the Javelin Stamp]
 
 Download [[http://www.parallax.com/Portals/0/Downloads/sw/JvlnSIDEsetupv203.exe|Javelin Stamp IDE Installer - Version 2.0.3 (Win2k, XP & Vista)]] 2.2MB (EXE)
 
@@ -86,7 +86,7 @@ Once download is complete, the "Debugger" window will pop-up and the Java progra
 
 The PropJavelin project is a work in progress and incomplete at the time this document was written. A phenomenal amount of work was completed in just five weeks of the project commencing, a credit to Peter Verkaik and all those who have contributed to the PropJavelin project.
 
-Further details of the ongoing project can be found in this [[http://forums.parallax.com/forums/default.aspx?f=25&p=1&m=244721|thread]]. All contributions and help will be gratefully received. Knowledge of Java, the Javelin Stamp or PropJavelin is not a prerequisite or obstacle to participation.
+Further details of the ongoing project can be found in this [http://forums.parallax.com/forums/default.aspx?f=25&p=1&m=244721 thread]. All contributions and help will be gratefully received. Knowledge of Java, the Javelin Stamp or PropJavelin is not a prerequisite or obstacle to participation.
 
 When altering the Options/Editor configuration of the Javelin Stamp IDE or PropJavelin IDE it may be necessary to close and restart the IDE for all changes to be applied.
 

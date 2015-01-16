@@ -1,4 +1,4 @@
-===**Fixed Point Math**=== 
+===Fixed Point Math=== 
 
 Fixed point Math makes reference to a way of number representation that allows fast calculations without all the burden of a full floating point implementation with some floating point advantages, i.e decimal places. This article will be focused in 16.16 Fixed point numbers (aka FP16.16).
 
@@ -12,7 +12,7 @@ The number one (1.0) is represented as $1_0000
 The number two (2.0) is represented as $2_0000
 The number 1/2 (0.5) is represented as $0_8000
 
-**Arithmetic**
+'''Arithmetic'''
 
 Addition and subtraction of two FP16.16 yields directly a FP16.16
 

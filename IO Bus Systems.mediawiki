@@ -1,6 +1,6 @@
 =I/O Bus Systems= 
 
-Original discussion thread : [[http://forums.parallax.com/forums/default.aspx?f=25&m=259432|here]]
+Original discussion thread : [http://forums.parallax.com/forums/default.aspx?f=25&m=259432 here]
 
 ===Existing I/O Bus Systems=== 
 
@@ -12,7 +12,7 @@ SpinStudio
 
 ==Hybrid Development System== 
 
-Hybrid Development System Home Page : [[http://www.propgfx.co.uk|here]]
+Hybrid Development System Home Page : [http://www.propgfx.co.uk here]
 
 20-way, 10 x 2, 0.1" PCB Edge Connector, female socket on board
 
@@ -51,7 +51,7 @@ D0       1 | |)   (| | 20       0V
 
 ==Hydra Game Console== 
 
-Hydra Game Console Home Page : [[http://www.xgamestation.com/browse_products.php?category=7|here]]
+Hydra Game Console Home Page : [http://www.xgamestation.com/browse_products.php?category=7 here]
 
 20-way, 10 x 2, 0.1" PCB Edge Connector, female socket on board
 
@@ -75,7 +75,7 @@ D0       1 | |)   (| | 20       0V
 
 ==MoBoStamp ( MoBoProp )== 
 
-Parallax Product Page : [[http://www.parallax.com/tabid/528/Default.aspx|here]]
+Parallax Product Page : [http://www.parallax.com/tabid/528/Default.aspx here]
 
 12-way, 6 x 2 IDC, male socket on board
 
@@ -93,7 +93,7 @@ Vin     11 |  O   O  | 12   +5V            s|               |d|n|V
 
 ==PropBus== 
 
-PropBus Home Page : [[http://www.igniteautomation.com/propbus.html|here]]
+PropBus Home Page : [http://www.igniteautomation.com/propbus.html here]
 
 10-way, 5 x 2 IDC, male socket on board
 
@@ -110,7 +110,7 @@ D6       9 |  O   O  | 10       D7
 == == 
 ==SpinStudio== 
 
-SpinStudio Home Page : [[http://ucontroller.com/spinstudiooverview.html|here]]
+SpinStudio Home Page : [http://ucontroller.com/spinstudiooverview.html here]
 
 20-way, 10 x 2 IDC, male socket on board
 

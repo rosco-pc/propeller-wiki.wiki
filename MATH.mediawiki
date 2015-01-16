@@ -1,4 +1,4 @@
-==<span style="color: rgb(213, 7, 7);">**This page is still under construction, please use the discussion page for changes/improvement, comments, etc (Ale)**</span>== 
+==<span style="color: rgb(213, 7, 7);">'''This page is still under construction, please use the discussion page for changes/improvement, comments, etc (Ale)'''</span>== 
 
 =MATH= 
 
@@ -12,23 +12,23 @@ Addition and subtraction are straightforward, multiplication and division requir
 [[code]]
                 add   x,y   wc, wz
 [[code]]
-Assuming **x** and **y** contain already the values to add and those are of the unsigned type. The **C** flag will signal overflow, i.e. the result is bigger than 2³²-1, and the **Z** flag will signal a zero result.
+Assuming '''x''' and '''y''' contain already the values to add and those are of the unsigned type. The '''C''' flag will signal overflow, i.e. the result is bigger than 2³²-1, and the '''Z''' flag will signal a zero result.
 
-For signed numbers **adds** perform the same operation. A signed number has a smaller range from 0 to 2³¹-1 on the positive side and -1 to -2³¹ on the negative side. So 1 + -1 will be zero (really?) and -3 + -4 will be -7 (unbelievable). As the range is smaller than unsigned, $7FFF_FFFF plus $7FFF_FFFF will give $7FFF_FFFE and will rise the **C** flag.
+For signed numbers '''adds''' perform the same operation. A signed number has a smaller range from 0 to 2³¹-1 on the positive side and -1 to -2³¹ on the negative side. So 1 + -1 will be zero (really?) and -3 + -4 will be -7 (unbelievable). As the range is smaller than unsigned, $7FFF_FFFF plus $7FFF_FFFF will give $7FFF_FFFE and will rise the '''C''' flag.
 [[code]]
                 adds   x,y   wc, wz
 [[code]]
-The **C** flag will signal again overflow if the result exceeds 2³¹-1 or -2³¹. The **Z** flag will signal again a zero result.
+The '''C''' flag will signal again overflow if the result exceeds 2³¹-1 or -2³¹. The '''Z''' flag will signal again a zero result.
 
-If you think that 32 bits is not enough you can concatenate several operations together using the **C** flag to extend the word size, so for 64 bit arguments we have (**addx** is the addition with carry version of **add**).
+If you think that 32 bits is not enough you can concatenate several operations together using the '''C''' flag to extend the word size, so for 64 bit arguments we have ('''addx''' is the addition with carry version of '''add''').
 
 [[code]]
                 add   xl,yl   wc
                 addx  xh,yh   wc, wz
 [[code]]
-The **addx** instruction will use the carry from the first operation, on the lower 32 bits of the number, if any and add it to the upper 32 bits. **C** and **Z** work as before. If you need still more precision, more **addx** instructions can be chained as seen before.
+The '''addx''' instruction will use the carry from the first operation, on the lower 32 bits of the number, if any and add it to the upper 32 bits. '''C''' and '''Z''' work as before. If you need still more precision, more '''addx''' instructions can be chained as seen before.
 
-Subtraction works in a similar manner using **sub** and **subx**:
+Subtraction works in a similar manner using '''sub''' and '''subx''':
 
 [[code]]
                 sub   xl,yl   wc
@@ -60,7 +60,7 @@ For x*80 = x*16+x*64
                 add   r,x
 [[code]]
 
-The source argument is **x** and **r** is the result. The propeller lacks a **lea** (load effective address) instruction so some neat tricks that can be exploited in x86 or 68k assembly, like multiplying by 3, 5 and 9 in one instruction, are out of the question.
+The source argument is '''x''' and '''r''' is the result. The propeller lacks a '''lea''' (load effective address) instruction so some neat tricks that can be exploited in x86 or 68k assembly, like multiplying by 3, 5 and 9 in one instruction, are out of the question.
 
 The good old shift-add method works with two variables and a temporal register for counting (usable up to 16*16 bits):
 
@@ -73,7 +73,7 @@ loop
                 tjnz  y,#loop
 [[code]]
 
-This will only work if the lower part of a 17*16 to 32*32 bits is desired. Detection of overflow (**r**>2³²) requires that the overflow of the **add** instruction be honored and passed through, of course after the **tjnz** the status of the **C** flag must be checked.
+This will only work if the lower part of a 17*16 to 32*32 bits is desired. Detection of overflow ('''r'''>2³²) requires that the overflow of the '''add''' instruction be honored and passed through, of course after the '''tjnz''' the status of the '''C''' flag must be checked.
 
 [[code]]
                 mov   r,#0
@@ -84,7 +84,7 @@ loop
         if_nc   tjnz  y,#loop
 [[code]]
 
-If a full 64 bits result is needed (**rh:rl**)... well some changes are required:
+If a full 64 bits result is needed ('''rh:rl''')... well some changes are required:
 
 [[code]]
                 mov   rh,#0
@@ -101,7 +101,7 @@ loop2
                 tjnz  y,#loop
 [[code]]
 
-Of course there are variations, this can be unrolled if we know how many effective bits one of the arguments has. If **y** is always smaller than **x**, it is better to test **y** against zero (**tjnz** instruction) than to test **x**. This can reduce the running time. These examples were coded for unsigned numbers, in the case of signed ones, the instruction **abs**, previous sign test could be used to produce the right result:
+Of course there are variations, this can be unrolled if we know how many effective bits one of the arguments has. If '''y''' is always smaller than '''x''', it is better to test '''y''' against zero ('''tjnz''' instruction) than to test '''x'''. This can reduce the running time. These examples were coded for unsigned numbers, in the case of signed ones, the instruction '''abs''', previous sign test could be used to produce the right result:
 
 [[code]]
                 mov   s,x     ' saves sign of x
@@ -119,7 +119,7 @@ loop
                 negc  r,r    ' negates result if necessary
 [[code]]
 
-The division requires a similar algorithm, but we subtract instead of add, **x** = **x** / **y**:
+The division requires a similar algorithm, but we subtract instead of add, '''x''' = '''x''' / '''y''':
 
 [[code]]
                 mov   t,#16
@@ -130,9 +130,9 @@ loop
                 djnz  t,#loop
 [[code]]
 
-The use of **cmpsub** reduces the amount of instructions per cycle loop to only 3, a nice bonus, if space is not a constraint these loops can be unrolled and up to 30% of time saved. If just 8 bits are used the first mov shoud be with 8 and the shift with 24.
+The use of '''cmpsub''' reduces the amount of instructions per cycle loop to only 3, a nice bonus, if space is not a constraint these loops can be unrolled and up to 30% of time saved. If just 8 bits are used the first mov shoud be with 8 and the shift with 24.
 
-Let's investigate **cmpsub** a bit more. As you know **cmp** is the **sub** instruction with the effect **nr** in place, do not write result back, to only affect flags. Flags as always must be explicitly indicated. **cmp** will rise **C** when the source is bigger than the destination. **cmpsub** will rise **C** if the source is //smaller// than the destination and will subtract the source to the destination placing the result into destination:
+Let's investigate '''cmpsub''' a bit more. As you know '''cmp''' is the '''sub''' instruction with the effect '''nr''' in place, do not write result back, to only affect flags. Flags as always must be explicitly indicated. '''cmp''' will rise '''C''' when the source is bigger than the destination. '''cmpsub''' will rise '''C''' if the source is //smaller// than the destination and will subtract the source to the destination placing the result into destination:
 
 [[code]]
                 cmpsub x,y   wc
@@ -141,7 +141,7 @@ x               long   5
 y               long   7
 [[code]]
 
-Will **not** rise **C** neither will modify **x**.
+Will '''not''' rise '''C''' neither will modify '''x'''.
 
 [[code]]
                 cmpsub x,y   wc
@@ -150,7 +150,7 @@ x               long   12
 y               long   7
 [[code]]
 
-Will rise **C** and subtract **y** from **x**, resulting in a value of 5 in **x**.
+Will rise '''C''' and subtract '''y''' from '''x''', resulting in a value of 5 in '''x'''.
 This instruction can be exploited in some instances when a sequence like this is found:
 
 [[code]]
@@ -165,22 +165,22 @@ It may not be a big difference, but a long saved here and there help when there 
 
 ===The barrel shifter=== 
 
-The propeller has some neat tricks as we saw with **cmpsub**. It packs some more, and the barrel shifter is one of them. Most small processors, i.e. 8-bit ones and some 16 bit (z80, H8/300, HC11, ...) have simple 1-bit shifters. You may be familiar with the typical: let's convert a binary to a hex string requiring some 4 shifts per high digit. The cog in the propeller is not your average 8 bit processor, it is a 32 bit one, and a modern one!, so a barrel shifter was included, like in any serious (ARM, SH) processor. This shifter can perform a shift with any number of bits between 1 and 31 in exactly the same amount of time, because the shifter actually... has no shift registers!!, it has some multiplexors instead. Shown routines for multiply and divide make use of this, shifts of 8 or 16 bits in one instruction. I cannot stress enough how useful this is. The behaviour of the carry flag could seem a bit awkward, but it has its motives, (the zero flag is always set if the result is zero). The **C** flag is set if the //original// first or 31st bit was 1 depending on if it was a left shift (31st) or right shift (first), and also independently of it was a 10 bit shift or a 1 bit shift.
+The propeller has some neat tricks as we saw with '''cmpsub'''. It packs some more, and the barrel shifter is one of them. Most small processors, i.e. 8-bit ones and some 16 bit (z80, H8/300, HC11, ...) have simple 1-bit shifters. You may be familiar with the typical: let's convert a binary to a hex string requiring some 4 shifts per high digit. The cog in the propeller is not your average 8 bit processor, it is a 32 bit one, and a modern one!, so a barrel shifter was included, like in any serious (ARM, SH) processor. This shifter can perform a shift with any number of bits between 1 and 31 in exactly the same amount of time, because the shifter actually... has no shift registers!!, it has some multiplexors instead. Shown routines for multiply and divide make use of this, shifts of 8 or 16 bits in one instruction. I cannot stress enough how useful this is. The behaviour of the carry flag could seem a bit awkward, but it has its motives, (the zero flag is always set if the result is zero). The '''C''' flag is set if the //original// first or 31st bit was 1 depending on if it was a left shift (31st) or right shift (first), and also independently of it was a 10 bit shift or a 1 bit shift.
 
-Simple binary multiplications by powers of two can be implemented using the shifter. Note that adding a value to itself has the same effect as a 1-bit left shift (**shl**), being the same instruction is some architectures.
+Simple binary multiplications by powers of two can be implemented using the shifter. Note that adding a value to itself has the same effect as a 1-bit left shift ('''shl'''), being the same instruction is some architectures.
 
-The instruction **sar** shifts right arithmetically, that means it takes care of the sign. If a number is negative it will remain negative, if it is positive it will be positive till it reaches zero. Very useful to sign extend a number:
+The instruction '''sar''' shifts right arithmetically, that means it takes care of the sign. If a number is negative it will remain negative, if it is positive it will be positive till it reaches zero. Very useful to sign extend a number:
 
 [[code]]
                 shl     x,#16         ' shifts left, sign (bit 15) becomes bit 31
                 sar     x,#16         ' shifts conserving the bit 31 status, sign extending the number to 32 bits
 [[code]]
 
-NOTE: In the case where two's complement numbers are used and they are not 32 bit quantities, i.e. the sign is other than bit 31, the method described above can be used to sign extend the number. A subsequent and safe call to **abs** will return the absolute value of the number. A use of **abs** before the number is sign extended will lead to an unmodified number.
+NOTE: In the case where two's complement numbers are used and they are not 32 bit quantities, i.e. the sign is other than bit 31, the method described above can be used to sign extend the number. A subsequent and safe call to '''abs''' will return the absolute value of the number. A use of '''abs''' before the number is sign extended will lead to an unmodified number.
 
-===The **C** and **Z** flags=== 
+===The '''C''' and '''Z''' flags=== 
 
-The two flags available can be tested and modified in almost all instructions, provided that the corresponding effects are in place. The carry flag, **C**, indicates, depending on the instruction, a number of different things, parity, bit set or reset, carry, borrow, etc. In comparison instructions it indicates borrow (mostly). Sometimes it could be useful to set or reset it.
+The two flags available can be tested and modified in almost all instructions, provided that the corresponding effects are in place. The carry flag, '''C''', indicates, depending on the instruction, a number of different things, parity, bit set or reset, carry, borrow, etc. In comparison instructions it indicates borrow (mostly). Sometimes it could be useful to set or reset it.
 
 To set C we can do:
 [[code]]
@@ -188,7 +188,7 @@ To set C we can do:
                 shr     x,#1    wc
 [[code]]
 
-To clear C we can do, this will not modify **x**, but will reset C (actually it mirrors the status of the 31st bit of x after the move):
+To clear C we can do, this will not modify '''x''', but will reset C (actually it mirrors the status of the 31st bit of x after the move):
 [[code]]
                 mov     x,#0    wc nr
 [[code]]
@@ -333,9 +333,9 @@ dSUB_35        call    #dLOADZTOR
 Multplication requires a bit more work, a similar as that one explained before is used, but in two stages because a 96 bits partial result is kept instead of a full 107 when the most significant bits arer known to be zero. Exponents are added as usual and signs are xored.
 
 [[code]]
-' ********************************************************
-' ****
-' **** Multiplication R=A*B
+' ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+' ''''''
+' '''''' Multiplication R=A*B
 
 dMUL           test    flags,#FLG_NAN|FLG_INF   wz
        if_nz   call    #dLOADRNAN
@@ -349,7 +349,7 @@ dMUL           test    flags,#FLG_NAN|FLG_INF   wz
                adds    rRExp,rBExp
 
 
-' ** do not forget to check for overflow ;-)
+' ''' do not forget to check for overflow ;-)
                shl     rA,#11
                mov     rt1,rA1
                shl     rA1,#11
@@ -666,7 +666,7 @@ For the same number the binary would have been BC614E (24 bits instead of 32)
 
 [[code]]
 
-The four basic arithmetic operations are performed on BCD numbers as we will do them on paper, but the implementations are not that straightforward because carry/borrow from digit to digit has to be considered, something we hardly think about with binary numbers, i.e. the addition produces a number greater than 9. Binary operations have to be used because the propeller lacks BCD ones and **daa** (decimal adjust after addition as found in the Z80, HC11, etc) or similar. A compare and add/subtract if condition method has to be used operating on a digit-by-digit basis.
+The four basic arithmetic operations are performed on BCD numbers as we will do them on paper, but the implementations are not that straightforward because carry/borrow from digit to digit has to be considered, something we hardly think about with binary numbers, i.e. the addition produces a number greater than 9. Binary operations have to be used because the propeller lacks BCD ones and '''daa''' (decimal adjust after addition as found in the Z80, HC11, etc) or similar. A compare and add/subtract if condition method has to be used operating on a digit-by-digit basis.
 
 [[code]]
 ' Adds two 8 digit numbers (longs)
@@ -701,9 +701,9 @@ mADD8C_ret
 mADD8_ret       ret
 [[code]]
 
-The code operates over longs, i.e. 8 digits, **rt1** is then added to **rt2** with result on **rt5**. Several helping variables are then needed: **rmsk1** is the digit mask that after every cycle is shifted left and also used as counter, **rcarry** is the number that will be added to the digit that is left of the current added, **rt3** is the current digit from **rt1** and **rt4** is from **rt2**, **rsh1** is the overflow value to compare with that is also shifted left after every cycle.
+The code operates over longs, i.e. 8 digits, '''rt1''' is then added to '''rt2''' with result on '''rt5'''. Several helping variables are then needed: '''rmsk1''' is the digit mask that after every cycle is shifted left and also used as counter, '''rcarry''' is the number that will be added to the digit that is left of the current added, '''rt3''' is the current digit from '''rt1''' and '''rt4''' is from '''rt2''', '''rsh1''' is the overflow value to compare with that is also shifted left after every cycle.
 
-As you can see this small routine replaces the comfortable and //short// binary **add** :).
+As you can see this small routine replaces the comfortable and //short// binary '''add''' :).
 
 The subtraction could be implemented like this:
 
@@ -730,11 +730,11 @@ mSUB8_1         mov     rt3,rt1
 mSUB8C_ret
 mSUB8_ret       ret
 [[code]]
-This routine uses the same tricks and variables as before but the **C** flag is used in positive logic instead.
+This routine uses the same tricks and variables as before but the '''C''' flag is used in positive logic instead.
 
-Both routines can be concatenated calling mADD8/mSUB8 first and mADD8/mSUB8C later without modifying the **C** flag in between.
+Both routines can be concatenated calling mADD8/mSUB8 first and mADD8/mSUB8C later without modifying the '''C''' flag in between.
 
-To multiply the method of shift-add as we will do by hand is one of the few resources left. Sadly, in comparison with binary multiplication, the //short// **add** has to be replaced with a call to mADD8, but the logic is similar. Here **rA:rA1** is multiplied by **rB1** using the pair **rR**:**rR1** as result.
+To multiply the method of shift-add as we will do by hand is one of the few resources left. Sadly, in comparison with binary multiplication, the //short// '''add''' has to be replaced with a call to mADD8, but the logic is similar. Here '''rA:rA1''' is multiplied by '''rB1''' using the pair '''rR''':'''rR1''' as result.
 
 [[code]]
 ' multiplies A*rB1
@@ -772,7 +772,7 @@ mMUL8_15        mov     rt5,rR
 mMUL8_ret       ret
 [[code]]
 
-What the small fragment of code does is to add **rA:rA1** to itself as many times as the digits in **rB1** from right to left say. **mADD8** and **mADD8C** take care of adding **rA:rA1** to **rR:rR1**. after each digit of **rB1**, **rR:rR1** is shifted right to discard the rightmost digit and to make place for the new MSD.
+What the small fragment of code does is to add '''rA:rA1''' to itself as many times as the digits in '''rB1''' from right to left say. '''mADD8''' and '''mADD8C''' take care of adding '''rA:rA1''' to '''rR:rR1'''. after each digit of '''rB1''', '''rR:rR1''' is shifted right to discard the rightmost digit and to make place for the new MSD.
 
 All this may seem like a real waste, but opens the door to BCD-floating point, the real end.
 
@@ -813,9 +813,9 @@ long 3 : | S | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  rASgn, rBSgn, rRSgn
          +---+---+---+---+---+---+---+---+
 [[code]]
 
-As you can see this representation keeps the form of the packed version, for easier access. The exponent is sign extended with the **shl**/**sar** combination as seen in the load routines below. This allows for fast add/compare/subtract of exponents.
+As you can see this representation keeps the form of the packed version, for easier access. The exponent is sign extended with the '''shl'''/'''sar''' combination as seen in the load routines below. This allows for fast add/compare/subtract of exponents.
 
-A conversion routine that loads **rA:rA1**, **rAExp** and **rASgn** could be this one, using **ptr1** as source pointer:
+A conversion routine that loads '''rA:rA1''', '''rAExp''' and '''rASgn''' could be this one, using '''ptr1''' as source pointer:
 
 
 [[code]]
@@ -837,7 +837,7 @@ cnt_D12         long    $0f00_0000    ' MSD (digit 12) mask
 cnt_2LMASK      long    $ffff_f000    ' low long mask
 [[code]]
 
-The packing of a result to HUB memory could be implemented as below using **ptr1** as destination pointer:
+The packing of a result to HUB memory could be implemented as below using '''ptr1''' as destination pointer:
 
 [[code]]
 ' saves R as a BCD12
@@ -854,18 +854,18 @@ SAVER           mov    rt1,rR
 SAVER_ret       ret
 [[code]]
 
-The packing scheme now seems to fit nicely. The extra empty digit at the left of the MSD is used as guard digit during addition and multiplication, and thus plays to our advantage. The empty digits at the right of the LSD (cleared using the cnt_2LMASK) pose a performance penalty due to its computation in **mADD8**/**mSUB8**, the most significant of the group could be used for instance, to better round results.
+The packing scheme now seems to fit nicely. The extra empty digit at the left of the MSD is used as guard digit during addition and multiplication, and thus plays to our advantage. The empty digits at the right of the LSD (cleared using the cnt_2LMASK) pose a performance penalty due to its computation in '''mADD8'''/'''mSUB8''', the most significant of the group could be used for instance, to better round results.
 
 ==From ASCII to BCD12== 
 
 To convert a string to a BCD12 (or for that matter to binary floating point) a set of rules, like always, should be put into action. These rules help to determine what can be accepted as a valid input and what is not.
 
 * Spaces preceding the first valid character should be ignored. No spaces are allowed in between.
-* The only valid characters are digits **0** to **9**, signs **+** and **-**, the period **.** and the letter **e**.
+* The only valid characters are digits '''0''' to '''9''', signs '''+''' and '''-''', the period '''.''' and the letter '''e'''.
 * An optional significant sign, it should be the first valid character if present.
 * The next valid symbol is either a digit or the period.
 * A number of digits (any digit present beyond 12 will be chopped but they may add to the exponent if the number has an exponent greater than 12), if only a period was present a minimum of one digit must be present.
-* An exponent composed of three parts, the letter **e** to indicate it, an optional sign **+** or **-** and a minimum of 1 digit to a maximum of three digits.
+* An exponent composed of three parts, the letter '''e''' to indicate it, an optional sign '''+''' or '''-''' and a minimum of 1 digit to a maximum of three digits.
 
 All these numbers must be valid then:
 
@@ -937,9 +937,9 @@ EMITASCII       wrbyte rt1,ptr1
 EMITASCII_ret   ret
 [[code]]
 
-The helper routine **EMITASCII** does... well exactly that!, and increments the pointer. Small helping routines can save a few longs here and there, in some situations, but they can increase execution by 8 cycles each time they are called. So for simple and short loops it is the way to go.
+The helper routine '''EMITASCII''' does... well exactly that!, and increments the pointer. Small helping routines can save a few longs here and there, in some situations, but they can increase execution by 8 cycles each time they are called. So for simple and short loops it is the way to go.
 
-If we were to consider rounding things may get... slower, and longer. The previous example can be taken as rounded with the floor function, or simply put: truncation. Rounding to nearest can be implemented adding 0.5. A simple call to **mADD8** with the properly formatted argument can be used... something like this:
+If we were to consider rounding things may get... slower, and longer. The previous example can be taken as rounded with the floor function, or simply put: truncation. Rounding to nearest can be implemented adding 0.5. A simple call to '''mADD8''' with the properly formatted argument can be used... something like this:
 
 [[code]]
  ' Converts a number in the 10000 to 99999 range to ascii
@@ -1028,9 +1028,9 @@ kkBCDADD        mov     rt1,rASgn
                 test    rt1,cnt_SMASK wz
         if_nz   jmp     #kkSUB
 ' falls to ADD15
-' ******************************************
-' ***
-' *** addition of two bcd unpacked numbers rR = rA + rB
+' '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+' '''*
+' '''* addition of two bcd unpacked numbers rR = rA + rB
 
 kkADD           mov     rt1,rAExp
                 subs    rt1,rBExp wz
@@ -1065,10 +1065,10 @@ kkADD_20        movs    kkmADD8_1,#rA1
                 mov     rRSgn,rASgn    ' sets sign from A
                 jmp     #kkADD_ret
 
-' ********************************************
-' ***
-' *** Substraction
-' ***
+' ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+' '''*
+' '''* Substraction
+' '''*
 
 
 kkSUB           mov     rt1,rAExp
@@ -1206,23 +1206,23 @@ LOADZTOR_ret    ret
 
 [[code]]
 
-The subtraction is implemented wrapping the addition with a sign change for the subtraend. Note that there are actually three different stages. the first one represented by **kkBCDADD** (and **kkBCDSUB**) are the routines you should call when **rA** and **rB** (and the other related variables) have been loaded with the **LOADA** and **LOADB** routines described avobe.
-**kkADD** is called when the numbers (BCD12) should be added, i.e. when the sign of both are equal. To add the two parts then **kkmADDSM** is called. This last routine operates over **rA**:**rA1** and **rB**:**rB1** as if they where 16 digit numbers (ignoring the fact that some digits are always zero).
+The subtraction is implemented wrapping the addition with a sign change for the subtraend. Note that there are actually three different stages. the first one represented by '''kkBCDADD''' (and '''kkBCDSUB''') are the routines you should call when '''rA''' and '''rB''' (and the other related variables) have been loaded with the '''LOADA''' and '''LOADB''' routines described avobe.
+'''kkADD''' is called when the numbers (BCD12) should be added, i.e. when the sign of both are equal. To add the two parts then '''kkmADDSM''' is called. This last routine operates over '''rA''':'''rA1''' and '''rB''':'''rB1''' as if they where 16 digit numbers (ignoring the fact that some digits are always zero).
 
-This code uses self-modifying techniques. This saves some longs used by variables and also some time. Compared to the previous routine **kkmADD8** is 4 longs shorter and uses less variables, and the nice **cmpsub** instruction. The carry is now used in positive logic, i.e. a carry set means that the last add gave carry, (contrary to previous use).
+This code uses self-modifying techniques. This saves some longs used by variables and also some time. Compared to the previous routine '''kkmADD8''' is 4 longs shorter and uses less variables, and the nice '''cmpsub''' instruction. The carry is now used in positive logic, i.e. a carry set means that the last add gave carry, (contrary to previous use).
 
 ==Multiplication== 
 
-Using a modified **MUL8** routine, to support the self-modifying version of kkmADD8, a full multiplication ca be easily implemented as shown below.
+Using a modified '''MUL8''' routine, to support the self-modifying version of kkmADD8, a full multiplication ca be easily implemented as shown below.
 
 [[code]]
-' ********************************************************
-' ****
-' **** Multiplication R=A*B
+' ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+' ''''''
+' '''''' Multiplication R=A*B
 
 kkBCDMUL        mov     rRExp,rAExp
                 adds    rRExp,rBExp
-' ** do not forget to check for overflow ;-)
+' ''' do not forget to check for overflow ;-)
 
                 mov     rR,#0                  ' result significand
                 mov     rR1,#0
@@ -1280,7 +1280,7 @@ kkmMUL8_ret     ret
 
 ==Division== 
 
-To divide we implement a similar algorithm as before, i.e. the same algorithm you learned at school. Some helping routines are necessary, shifts and compares. Let's see the code, but before we should note that x/0 and 0/0 will give some errors, in **rerr**.
+To divide we implement a similar algorithm as before, i.e. the same algorithm you learned at school. Some helping routines are necessary, shifts and compares. Let's see the code, but before we should note that x/0 and 0/0 will give some errors, in '''rerr'''.
 
 [[code]]
 .section COG cog0 ' needed for pPropellerSim (like DAT/org combination)
@@ -1296,11 +1296,11 @@ ERR_DIV0 = 1
 ERR_DIV00 = 2
 
 
-' ********************************************************
-' ****
-' ****
-' **** Division R = A / B
-' ****
+' ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+' ''''''
+' ''''''
+' '''''' Division R = A / B
+' ''''''
 
 
 kkBCDDIV        call     #kkmCMPBZ
@@ -1414,7 +1414,7 @@ cnt_2LMASK      long    $ffff_f000    ' low long mask
 
 ==Square root== 
 
-The calculus of the square root can be performed using a plurality of methods, while just some of them are useful for computers others are useful for calculation by hand. A modification of the hand method is shown below, implemented using some of the routines already described. The times were calculated using the corresponding arguments. The secret of the shorter calculatio time reside in the special shift routine kkmSHRRP. This routine will shift right only a part of a number using **rt7** as index for this shift. It is implemented as two parts whether the shift occurs in the whole number or only on the right most long. For easier handling the significant is scaled by a factor of 5, making the multiplication by 20 (see hand algorithm [[http://en.wikipedia.org/wiki/Babylonian_method#Babylonian_method|at Wikipedia]]) unnecessary. The exponent is calculated using a simple dive by two in binary, because it is stored as a two's complement number.
+The calculus of the square root can be performed using a plurality of methods, while just some of them are useful for computers others are useful for calculation by hand. A modification of the hand method is shown below, implemented using some of the routines already described. The times were calculated using the corresponding arguments. The secret of the shorter calculatio time reside in the special shift routine kkmSHRRP. This routine will shift right only a part of a number using '''rt7''' as index for this shift. It is implemented as two parts whether the shift occurs in the whole number or only on the right most long. For easier handling the significant is scaled by a factor of 5, making the multiplication by 20 (see hand algorithm [http://en.wikipedia.org/wiki/Babylonian_method#Babylonian_method at Wikipedia]) unnecessary. The exponent is calculated using a simple dive by two in binary, because it is stored as a two's complement number.
 
 [[code]]
 ' Calculates the square root of the argument in A

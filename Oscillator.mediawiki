@@ -68,9 +68,9 @@ In practice the system clock speed is usually capable of reaching 96MHz under no
 
 Parallax report that all Propeller Chips must pass soak testing at 104MHz system clock speed before being allowed out the factory door.
 
-Some success has been [[http://forums.parallax.com/forums/default.aspx?f=25&m=259385|reported]] using 7.3728MHz crystals on an otherwise unmodified ProtoBoard. Other [[http://forums.parallax.com/forums/default.aspx?f=25&m=279787|reports]] are that there can be problems at this frequency when the Propeller is being worked hard.
+Some success has been [http://forums.parallax.com/forums/default.aspx?f=25&m=259385 reported] using 7.3728MHz crystals on an otherwise unmodified ProtoBoard. Other [http://forums.parallax.com/forums/default.aspx?f=25&m=279787 reports] are that there can be problems at this frequency when the Propeller is being worked hard.
 
-Similar success has been [[http://forums.parallax.com/forums/?f=25&m=265894&g=265922#m265922|reported]] using 14.31818MHz crystals with a PLL8x setting.
+Similar success has been [http://forums.parallax.com/forums/?f=25&m=265894&g=265922#m265922 reported] using 14.31818MHz crystals with a PLL8x setting.
 
 Using 15MHz is reported to present difficulties which would fit with hitting the 120MHz system clock speed limit where Parallax report break down in reliable Cog operation. The hard limit will almost certainly be affected by temperature, voltage and particular chip.
 
@@ -90,11 +90,11 @@ While it may be possible to achieve even higher system clock speeds under the ri
 
 There has been some debate and confusion over the capabilities of the uOLED-96-PROP manufactured by 4D Systems, a small graphics display module which includes an embedded Propeller Chip as its controller.
 
-**uOLED-96-PROP Mk 2 - 10MHz Crystal**
+'''uOLED-96-PROP Mk 2 - 10MHz Crystal'''
 
 The uOLED-96-PROP Mk 2 uses an 10MHz and has no reported issues. This can operate with up to PLL8x giving a maximum system clock of 80MHz.
 
-**uOLED-96-PROP Mk 1 - 8MHz Crystal**
+'''uOLED-96-PROP Mk 1 - 8MHz Crystal'''
 
 The uOLED-96-PROP Mk 1 uses an 8MHz crystal and manufacturer provided example code shows configuration using PLL with no post-PLL division; this results in a 128MHz system clock, well above what is "normally allowed".
 
@@ -108,7 +108,7 @@ For those who wish to use the uOLED-96-PROP Mk 1 with a system clock speed above
 
 ==DLP-PROP== 
 
-The DLP-PROP is an Propeller-based board manufactured by [[http://www.dlpdesign.com|DLP Design]] which is provided as a DIP-style plug-in module, complete with USB programming interface which also provides power and acts as an oscillator module for the Propeller Chip.
+The DLP-PROP is an Propeller-based board manufactured by [http://www.dlpdesign.com DLP Design] which is provided as a DIP-style plug-in module, complete with USB programming interface which also provides power and acts as an oscillator module for the Propeller Chip.
 
 There are two issues with this configuration which DLP-PROP users should be aware of -
 

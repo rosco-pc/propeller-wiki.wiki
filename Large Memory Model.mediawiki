@@ -1,7 +1,7 @@
 =Large Memory Model= 
 The Propeller comes with two in built programming environments:
-* **[[Assembler]]** is the fastest possible code, but because it runs in [[Cog RAM]] it is limited to an absolute maximum of 496 instructions.
-* **[[Spin]]** runs from [[Hub RAM]], and so can use up to 32KB for code. But because it is a virtual machine running a byte code it is many times slower than assembler. Some say 40-100 times slower, depending on the specific code.
+* '''[[Assembler]]''' is the fastest possible code, but because it runs in [[Cog RAM]] it is limited to an absolute maximum of 496 instructions.
+* '''[[Spin]]''' runs from [[Hub RAM]], and so can use up to 32KB for code. But because it is a virtual machine running a byte code it is many times slower than assembler. Some say 40-100 times slower, depending on the specific code.
 
 Large Memory Model (LMM) is an alternative programming environment suggested by Bill Henning. It lies somewhere between the concepts for native assembler and a virtual machine. It's a minimal virtual machine that runs on instructions that are mostly a 1:1 mapping with the native assembler instructions of the propeller. The instructions reside in Hub memory but are copied one by one into Cog RAM to be executed. This means that the code can amount to nearly 32KB of code, which is up to 8K instructions.
 
@@ -12,7 +12,7 @@ nxt    rdlong  instr,pc
 instr  nop                ' placeholder!
        jmp     nxt
 [[code]]
-As can be seen, at **//nxt//** an instruction pointed to by the Program Counter (pc) is copied to Cog memory at **//instr//** (replacing the **//nop//**). Then after incrementing the program counter to the next long, the instruction is executed. This loop takes 32 cycles, and so is 8 times slower than native assembler for executing code, but several times faster than spin. However the loop can be unrolled to make it faster - Bill suggests unrolling 4 times to get it just 5 times slower than native assembler.
+As can be seen, at '''//nxt//''' an instruction pointed to by the Program Counter (pc) is copied to Cog memory at '''//instr//''' (replacing the '''//nop//'''). Then after incrementing the program counter to the next long, the instruction is executed. This loop takes 32 cycles, and so is 8 times slower than native assembler for executing code, but several times faster than spin. However the loop can be unrolled to make it faster - Bill suggests unrolling 4 times to get it just 5 times slower than native assembler.
 
 Additionally note that the instruction executed could call a routine that lies elsewhere in Cog RAM. This technique can be used to create extra pseudo instructions that don't exist in the native assembler set. Indeed some are needed for jumping and calling to LMM code elsewhere in Hub Memory. Bill suggests these pseudo instructions:
 [[code]]
@@ -32,7 +32,7 @@ At the time of writing, a few people have experimented with the scheme and writt
 Bill Henning is working on an LMM Macro Assembler/Linker.
 ImageCraft have implemented LMM in their [[Programming in C|C compiler]].
 Ross Higson has implemented LMM in his [[Programming in C - Catalina|Catalina C compiler]]
-More details and much discussion can be found in the [[http://forums.parallax.com/showthread.php?89640|original thread]] [[http://forums.parallax.com/forums/default.aspx?f=25&m=154421|(old forum)]].
+More details and much discussion can be found in the [http://forums.parallax.com/showthread.php?89640 original thread] [[http://forums.parallax.com/forums/default.aspx?f=25&m=154421|(old forum)]].
 
 ===LMM Kernel Specification - Pacito version=== 
 
@@ -62,4 +62,4 @@ AiChip Industries has proposed a Thumb VM implementation and produced proof of c
 
 AiChip Industries' Thumb VM Proposal can be found [[Thumb VM AiChip|here]].
 
-The original discussion thread and proof of concept can be found [[http://forums.parallax.com/forums/default.aspx?f=25&m=235152|here]].
+The original discussion thread and proof of concept can be found [http://forums.parallax.com/forums/default.aspx?f=25&m=235152 here].

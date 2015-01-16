@@ -1,4 +1,4 @@
-=**Propeller Assembler Source-code Debugger**= 
+='''Propeller Assembler Source-code Debugger'''= 
 
 The Propeller Assembler Source-code Debugger (PASD) is a suite of software components which enable end-users to debug Propeller assembly language code at the source level using a remote (USB attached) Windows PC.
 ==Author== 

@@ -1,6 +1,6 @@
 What good is a //bad pointer//?
 
-**what defines //bad// ?**
+'''what defines //bad// ?'''
 
 In the bad old days [of C], a bad pointer was one which did not point to
 a valid addressable object. This could come from any of 3 things:
@@ -13,7 +13,7 @@ Is it possible to turn these 3 cases around to make them either 'safer', useful 
 I don't plan to make all memory valid - that's what virtualization does... and virtualization /is not/ what we need.
 (it really does little to handle case 3).
 
-**For case 1** (NULL)
+'''For case 1''' (NULL)
 
 Lets start simple. Can a null pointer be made a little 'safer' in case it IS actually dereferenced. Many C compiler vendors selected one of 3 ways to handle this (sometimes with help of the operating system).
 * make low memory non-existent to simply map case #2 back to case #1.
@@ -23,10 +23,10 @@ Lets start simple. Can a null pointer be made a little 'safer' in case it IS act
 Is this sufficient?
 Lets try to see if all of the other cases can be made to work...
 
-**For case 3** (unsupported)
+'''For case 3''' (unsupported)
 Life gets interesting here. When there is plenty of memory and Mhz to go around, one can use 'electric-fence' and similar tools to detect pointers that are given values unexpectedly. On a micro controller like the prop, you don't have this luxury. Never the less, one can at least limit values to be in the ranges of "on the stack"(vs below the stack) "in data" and "in (allocated) heap" and finally "at beginning of function" by doing different kinds of costly runtime checking. We may come back to this one...
 
-**For case 2** (non-existent)
+'''For case 2''' (non-existent)
 On many architectures, a non-existent memory address reference causes a trap or an exception.
 This is not true on many newer chips like the Prop.
 

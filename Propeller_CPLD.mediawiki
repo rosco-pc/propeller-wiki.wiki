@@ -4,7 +4,7 @@ The goal of this project is to use a CPLD to augment the video circuitry of the 
 
 A CPLD, complex programmable logic device, provides the glue logic needed to access a external SRAM where the frame-buffer is stored and also provides a way to access the SRAM from the propeller using as few lines as possible.
 
-A thread at Parallax' forums can be found [[http://forums.parallax.com/forums/default.aspx?f=25&m=389979&p=1|here]].
+A thread at Parallax' forums can be found [http://forums.parallax.com/forums/default.aspx?f=25&m=389979&p=1 here].
 
 The circuit is shown below:
 

@@ -9,11 +9,11 @@ In my testing, Homespun generates output that is identical to Proptool's (except
 ==Installing Homespun== 
 Installation consists simply of copying homespun//XXX//.exe (where //XXX// is the version number) to your Windows (or Linux) machine. As long as you have the .Net framework (or Mono) installed, Homespun should run.
 
-==**Using Homespun in Linux under wine**== 
+==Using Homespun in Linux under wine== 
 There are two ways of running homespun. One is directly from a terminal using wine homespunXXX [options] <filename.spin>. The other one is using a wine terminal, for this the command has to be mono homespunXXX.exe [options] <filename.spin>. This seems to be a limitation of mono (at least in the 1.9.1 and 2.2 versions).
 
-==**Using Homespun in Mac OS X under Darwine**== 
-There is no wine executable that you can easily call (and I'm aware of) from the Mac OS X terminal. So the way to get homespun to run is to use a [[http://antscape.byethost8.com/dterm.php|Darwine terminal settings file]]. This file is a settings file for the Mac OS X terminal that will launch the command line interpreter in darwine (located in /Applications/Darwine/Wine.bundle/Contents/bin/wine). From this command line the path to the mono executable can be added, but it must be done every time:
+==Using Homespun in Mac OS X under Darwine== 
+There is no wine executable that you can easily call (and I'm aware of) from the Mac OS X terminal. So the way to get homespun to run is to use a [http://antscape.byethost8.com/dterm.php Darwine terminal settings file]. This file is a settings file for the Mac OS X terminal that will launch the command line interpreter in darwine (located in /Applications/Darwine/Wine.bundle/Contents/bin/wine). From this command line the path to the mono executable can be added, but it must be done every time:
 
 [[code]]
 set path=C:\Program Files\Mono-2.2\bin;%PATH%
@@ -32,20 +32,20 @@ At a command prompt, type "homespun//XXX// //filename//.spin". You can omit the 
 
 ==Command-line options== 
 You may specify command-line options and the filename in any order. Options begin with "-".
-* **-b** - generates a .binary file instead of the default .eeprom file.
-* -**c** - generates a .dat file containing the top object's DAT data.
-* **-d** - produces a listing file, including disassembled Spin bytecode.
-* -**D** - define a symbol (as in #define); e.g. -D DEBUG
-* **-i**//n// - controls informational messages: **-i0** suppresses all messages, **-i2** and **-i3** show some messages, **-i3** shows all messages.
-* **-L** - specify library path. See below for more information.
-* **-w** - enables warnings for common coding pitfalls -- code that is syntactically correct but perhaps does something other than what you intended. See below for more information.
-* **-sob** - generates a .sob file for every .spin file compiled.
+* '''-b''' - generates a .binary file instead of the default .eeprom file.
+* -'''c''' - generates a .dat file containing the top object's DAT data.
+* '''-d''' - produces a listing file, including disassembled Spin bytecode.
+* -'''D''' - define a symbol (as in #define); e.g. -D DEBUG
+* '''-i'''//n// - controls informational messages: '''-i0''' suppresses all messages, '''-i2''' and '''-i3''' show some messages, '''-i3''' shows all messages.
+* '''-L''' - specify library path. See below for more information.
+* '''-w''' - enables warnings for common coding pitfalls -- code that is syntactically correct but perhaps does something other than what you intended. See below for more information.
+* '''-sob''' - generates a .sob file for every .spin file compiled.
 
 ==Object sharing== 
 Details to come. //Or maybe not. Is anybody reading this? Email me if you're interested.//
 
 ==Warnings== 
-If the **-w** option is specified, Homespun will generate a warning when it encounters the following potentially problematic code:
+If the '''-w''' option is specified, Homespun will generate a warning when it encounters the following potentially problematic code:
 * JMP/DJNZ/etc without #
 * RES without a count
 * ORG without an address
@@ -54,7 +54,7 @@ If the **-w** option is specified, Homespun will generate a warning when it enco
 * data truncation (e.g. DAT BYTE 1000)
 
 ==Library search paths== 
-Filenames in OBJ declarations and FILE directives can contain ":" and "\" (and "/"), so you can hardcode full paths. However, a more flexible approach is to use the **-L** option and the SPINLIB environment variable. Invoke Homespun using **-L** to specify directories (one **-L** per directory). For example,
+Filenames in OBJ declarations and FILE directives can contain ":" and "\" (and "/"), so you can hardcode full paths. However, a more flexible approach is to use the '''-L''' option and the SPINLIB environment variable. Invoke Homespun using '''-L''' to specify directories (one '''-L''' per directory). For example,
 [[code]]
 Homespun028 -L \second\ -L ..\third\ first\blah.spin
 [[code]]
@@ -67,7 +67,7 @@ You can also set the SPINLIB environment variable to specify additional director
 [[code]]
 set spinlib=c:\fourth\;\Program Files\Parallax Inc\Propeller Tool v1.05.5
 [[code]]
-The **/L** option takes precedence over SPINLIB, so if we invoke Homespun with the same command line as before, the search order will be
+The '''/L''' option takes precedence over SPINLIB, so if we invoke Homespun with the same command line as before, the search order will be
 * first
 * \second\
 * ..\third\

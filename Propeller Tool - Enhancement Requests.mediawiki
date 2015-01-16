@@ -3,11 +3,11 @@ This is a list of enhancements which Propeller Developers believe could be made 
 
 This page has been split into three sections -
 
-**New Feature Requests** - Features which can be implemented in an IDE or other front-end to enhance the compilation process or programming languages ( Spin and/opr PASM ) which can be achieved through pre-processing in the IDE or using another application and do not require a change in the compilation process.
+'''New Feature Requests''' - Features which can be implemented in an IDE or other front-end to enhance the compilation process or programming languages ( Spin and/opr PASM ) which can be achieved through pre-processing in the IDE or using another application and do not require a change in the compilation process.
 
-**Compiler Enhancement Requests** - Enhancements which can only be provided for by a change to the compiler itself and cannot be achieved through pre-processing by the IDE or other application before compilation.
+'''Compiler Enhancement Requests''' - Enhancements which can only be provided for by a change to the compiler itself and cannot be achieved through pre-processing by the IDE or other application before compilation.
 
-**Propeller Tool Improvement Requests** - Enhancements which are suggested for the Parallex Propeller Tool IDE.
+'''Propeller Tool Improvement Requests''' - Enhancements which are suggested for the Parallex Propeller Tool IDE.
 
 ----
 =New Feature Requests= 

@@ -39,11 +39,11 @@ According to the datasheet this display needs between 0.8*VCC and VCC as high-le
 
 ==Driving the panel== 
 
-The control signals, **FRM**, **LOAD** and **CP** have to be driven in a timely manner. **FRM** will rise to indicate the start of a frame and will fall after **LOAD** has fallen. **LOAD** will rise and fall after 80 pairs of data have been shifted in. **CP** will be used to shift the data in for every high-to-low transition. An image is worth a thousand words so here it is:
+The control signals, '''FRM''', '''LOAD''' and '''CP''' have to be driven in a timely manner. '''FRM''' will rise to indicate the start of a frame and will fall after '''LOAD''' has fallen. '''LOAD''' will rise and fall after 80 pairs of data have been shifted in. '''CP''' will be used to shift the data in for every high-to-low transition. An image is worth a thousand words so here it is:
 
 [[image:monolcdsignals.png]]
 
-With that image in mind, I present some code to drive this panel. The code uses 3 cogs, yes 3. One is used to generate all control signals, and the other two shift the data. It could probably be done with 2 cogs but it is a nice example of synchronised work. To sync a **waitcnt** instruction is used with a future value of **CNT**+80000 cycles (10 ms).
+With that image in mind, I present some code to drive this panel. The code uses 3 cogs, yes 3. One is used to generate all control signals, and the other two shift the data. It could probably be done with 2 cogs but it is a nice example of synchronised work. To sync a '''waitcnt''' instruction is used with a future value of '''CNT'''+80000 cycles (10 ms).
 The presented code will display a 80x30 text image. The variable screen is used to hold the data to display. A 8x16 font normally used in VGA cards is also included. This allows to show the text.
 
 Every frame is composed of 240 lines. Each line corresponds to one of the text lines and is inside a font line. So each frame is subsequently divided into chunks of 16 lines, 15 of them. The lack of 38 kbytes of memory reduces the graphic capabilities for such a big display but some alternatives like 640x400 or 640x240 or 320x480 or maybe 512x480 can be used.

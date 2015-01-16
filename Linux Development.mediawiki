@@ -1,31 +1,31 @@
-This is a mirror of Spork Frog's excellent instructions, originally published on the [[http://forums.parallax.com/forums/default.aspx?f=25&m=271263|Propeller Forum]] A new set up updated instructions can be found [[Mac and Linux native development|here]]
+This is a mirror of Spork Frog's excellent instructions, originally published on the [http://forums.parallax.com/forums/default.aspx?f=25&m=271263 Propeller Forum] A new set up updated instructions can be found [[Mac and Linux native development|here]]
 
-=**Developing with the Parallax Propeller Microcontroller under Linux-­Based Operating Systems**= 
+='''Developing with the Parallax Propeller Microcontroller under Linux-­Based Operating Systems'''= 
 A step-­by­-step guide
 Rev. 0B
 
 This is a guide to help you set up a development environment for the Propeller under native Linux without the use of VMWare, Bochs, QEmu, VirtualBox, or other similar virtualization products.
 
-**Step 1: Prerequisites**
+'''Step 1: Prerequisites'''
 
 All of the following should be installed prior to any of the other steps. Most popular distributions provide these; see your package manager for more information.
-* [[http://www.python.org/|python]]
-* [[http://pyserial.sourceforge.net/|pyserial]]
-* [[http://www.winehq.org/|wine]]
+* [http://www.python.org/ python]
+* [http://pyserial.sourceforge.net/ pyserial]
+* [http://www.winehq.org/ wine]
 
-**Step 2: The Propeller Loader**
+'''Step 2: The Propeller Loader'''
 
 The one thing when dealing with the Propeller that never seems to work correctly is communication with the chip itself. However, thanks to the great work of Remy Blank, there is now a Python script that runs natively to handle communication. Although it's not as fast as the Propeller IDE, it still gets the job done just fine.
 
-You can find the script [[http://forums.parallax.com/forums/default.aspx?f=25&m=161911|here]].
+You can find the script [http://forums.parallax.com/forums/default.aspx?f=25&m=161911 here].
 
-**Step 3: Propellent**
+'''Step 3: Propellent'''
 
 Parallax has recently released a command ­line version of their popular Propeller IDE and compiler. It can take in a SPIN file, compile it, and with your choice either save a binary/EEPROM file or upload to the Prop directly. Direct upload seems once again not to work under Wine, but the compiler works fine.
 
-You can find it on Parallax's website [[http://www.parallax.com/tabid/442/Default.aspx|here]].
+You can find it on Parallax's website [http://www.parallax.com/tabid/442/Default.aspx here].
 
-**Step 4: Tying it all together**
+'''Step 4: Tying it all together'''
 
 Copy the following files to the same folder as the SPIN file you wish to compile:
 [[code]]

@@ -35,7 +35,7 @@ Debugging is most effective when used in conjunction with BSTC compiler .list fi
 ==KISS Debugger== 
 
 Commercial tool that has on chip assembly level debugging. Standalone, using propeller based IO, no need for PC at all.
-More details //here// (**www.machineinteltech.com/Propeller_Debugger.html** now defunct).
+More details //here// ('''www.machineinteltech.com/Propeller_Debugger.html''' now defunct).
 == == 
 ==PASD== 
 
@@ -76,7 +76,7 @@ pPropellerSim is a powerful full-featured Propeller Simulator/Assembler and Debu
 
 It is program in the Java programming language which makes it able to run on Solaris, MacOS X, Linux and more.
 
-The manual on-line can be found [[pPropellerSim|here]] and it can be downloaded from [[http://sourceforge.net/projects/ppropellersim|here]]
+The manual on-line can be found [[pPropellerSim|here]] and it can be downloaded from [http://sourceforge.net/projects/ppropellersim here]
 
 ==GEAR== 
 [[image:http://forums.parallax.com/attachment.php?attachmentid=109472&d=1404446499 width="330" height="255" align="right" caption="Running GEAR Example."]]GEAR is a open source C# program the emulates the inner workings of the Propeller chip. It is able to emulate multiple spin and PASM cogs concurrently, with Spin and PASM instruction decode, manual breakpoints and memory viewing (main and Cog RAM). It have complete support for pins input & output, counters and locks.
@@ -84,7 +84,7 @@ GEAR also has a plug-ins interface that allows external hardware to be emulated.
 
 Main version development stopped in 2007 (asterisk user), but others users had made new versions with enhancements and corrections.
 
-Original asterik's version of GEAR can be found at the [[http://sourceforge.net/projects/gear-emu/|project page]] or on the [[http://forums.parallax.com/showthread.php?91084-GEAR-Propeller-Debugging-Environment&p=624986#post624986|forums]].
+Original asterik's version of GEAR can be found at the [http://sourceforge.net/projects/gear-emu/ project page] or on the [http://forums.parallax.com/showthread.php?91084-GEAR-Propeller-Debugging-Environment&p=624986#post624986 forums].
 Version up to 2009 on the [[@http://forums.parallax.com/showthread.php/100380-More-GEAR-Improved-Emulation-of-the-Propeller?p=701256#post701256|forum ("More GEAR" thread)]].
 From 2014, latest version on the forum [[@http://forums.parallax.com/showthread.php/156347-Improved-GEAR-Emulator|Improved GEAR Emulator]].
 
@@ -95,4 +95,4 @@ PropList from AiChip Industries is a Windows Command Line utility to disassemble
 
 The utility traverses the code image for objects, methods and PASM code to maximise the amount of usable disassembly that can be determined. The program is written in PowerBasic (PB/CC) with source code included.
 
-More details : [[http://forums.parallax.com/showthread.php/96211-Spin-Bytecode-Disassembler|here]]
+More details : [http://forums.parallax.com/showthread.php/96211-Spin-Bytecode-Disassembler here]

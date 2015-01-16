@@ -32,7 +32,7 @@ At the high end (R = 2000Ω), the discharge time is 139µs and the result given 
 
 Therefore, you would expect readings to vary over the range of the resistance from 347 to 693 (approximately; real numbers will of course differ from the calculated values).
 ==Using RCTIME in background mode== 
-To use RCTIME in background mode, call the {{**start**}} method with the following arguments:
+To use RCTIME in background mode, call the {{'''start'''}} method with the following arguments:
 # pin: the number of the Propeller's I/O pin that is attached to the RC circuit
 # state: this argument should be 1 for Type I circuits, 0 for Type II.
 # variable address: the address of a long variable that is to be updated.
@@ -47,9 +47,9 @@ repeat
     ' here do something with pot_position, knowing that RCTIME is updating it
     ' automatically in the background with new values
 [[code]]
-Note that the variable (in this example, {{**pot_position**}}) will only be updated as fast as the circuit discharges (or charges). You can monitor more than one pin, but keep in mind that background mode consumes an additional cog for each pin being monitored.
+Note that the variable (in this example, {{'''pot_position'''}}) will only be updated as fast as the circuit discharges (or charges). You can monitor more than one pin, but keep in mind that background mode consumes an additional cog for each pin being monitored.
 ==Using RCTIME in foreground mode== 
-To use RCTIME in foreground mode, call the {{**RCTIME**}} method to initiate a measurement. Pass the same arguments that you would pass to {{**start**}}:
+To use RCTIME in foreground mode, call the {{'''RCTIME'''}} method to initiate a measurement. Pass the same arguments that you would pass to {{'''start'''}}:
 1. pin: the number of the Propeller's I/O pin that is attached to the RC circuit.
 2. state: this argument should be 1 for Type I circuits, 0 for Type II.
 3. variable address: the address of a long variable that will contain the result.

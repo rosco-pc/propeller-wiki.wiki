@@ -18,4 +18,4 @@ More details [[@http://forums.parallax.com/showthread.php/96822-serial-boot-load
 
 A front-end for the Parallax Propellent.DLL compile/bootloader combo. Source code for the Dot Net 2.0 Framework, VS2008 available.
 
-More details [[http://forums.parallax.com/forums/default.aspx?f=25&m=273872|here]]
+More details [http://forums.parallax.com/forums/default.aspx?f=25&m=273872 here]

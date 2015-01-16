@@ -12,7 +12,7 @@ When connected and operating, the Propeller will appear as a USB serial device a
 
 BradC has also produced a USB Slave interface which allows the Propeller to emulate a USB keyboard.
 
-More details, including the required Propeller software, Windows Drivers and necessary circuit connection, can be found in the original thread [[http://forums.parallax.com/showthread.php?p=675656|here]]
+More details, including the required Propeller software, Windows Drivers and necessary circuit connection, can be found in the original thread [http://forums.parallax.com/showthread.php?p=675656 here]
 
 ==USB Hardware Connection== 
 

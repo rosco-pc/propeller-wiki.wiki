@@ -3,7 +3,7 @@ Tools to help you in developing software for the Propeller chip.
 * [[Prop Tool|Propeller Tool]] - [[Propeller Tool - Enhancement Requests|Enhancement Requests]]
 * [[Debuggers and Emulators|Debuggers, Emulators and Disassmblers ]]
 * [[Bootloaders]]
-* [[http://www.phipi.com/format|Code Formatter]] - for forum postings
+* [http://www.phipi.com/format Code Formatter] - for forum postings
 * [[Linux Development|Developing in GNU/Linux]] Environments
 * [[Homespun Spin Compiler]]
 * [[Programming in C - Catalina]]

@@ -53,7 +53,7 @@ The development of bstl, bstc and bst can be followed on the Parallax forums lin
 
 A number of extensions have been added. In BST they can be enabled using the Optimisation Panel in the Tools->Compiler Preferences Item. This extensions are not compatible with PropTool that means that the code generated is not going to be byte by byte the same as the one produced by PropTool (whereas when they are not enable bst strives to generate bit for bit identical code).
 
-One of the most interesting extensions is **conditional compilation**. It works is a similar manner to C's, using the same syntax. Text replacement and macro expansion are not yet supported (v 0.18.4).
+One of the most interesting extensions is '''conditional compilation'''. It works is a similar manner to C's, using the same syntax. Text replacement and macro expansion are not yet supported (v 0.18.4).
 
 The syntax is similar to [[Homespun Spin Compiler|homespun]]'s:
 
@@ -93,8 +93,8 @@ Example:
 
 [[code]]
 
-Another interesting extension is the **@@@** operator. It returns the HUB address of the specified symbol.
+Another interesting extension is the '''@@@''' operator. It returns the HUB address of the specified symbol.
 
 
 Any comments, questions and suggestions are more than welcome to : proptools at fnarfbargle -dot- com
-**Note**: Do not edit the wiki to post questions, just email me at the above address or use the parallax forum [[http://forums.parallax.com/forums/default.aspx?f=25&m=298620|Thread]].
+'''Note''': Do not edit the wiki to post questions, just email me at the above address or use the parallax forum [http://forums.parallax.com/forums/default.aspx?f=25&m=298620 Thread].

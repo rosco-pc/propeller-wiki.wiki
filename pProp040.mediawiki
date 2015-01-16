@@ -1,4 +1,4 @@
-=**pProp040**= 
+='''pProp040'''= 
 
 pProp040 is a new design in the pPropQL series, based around a MC68(LC)040 and a Parallax Propeller. (While it is not intended to run any QL software per-se nothing impedes it either. A reconfiguration of the memory map may be needed.)
 This system builds on the experience gained through the other systems but using a even more powerful processor.
@@ -7,7 +7,7 @@ This system builds on the experience gained through the other systems but using 
 
 A single board computer able to run a variety of OSs. The availability of a MMU means that un*x derivatives could be used.
 
-=**1. Main Board**= 
+='''1. Main Board'''= 
 
 MC68040 Processor, intended frequency is 25 to 33 MHz (depending on processor available).
 Up to 16MB (x32) Static RAM with 2 cycle access (fastest) and 2-1-1-1 burst access (8 MB per board, two boards can be stacked for 16 MB).

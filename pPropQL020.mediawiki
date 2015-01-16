@@ -9,10 +9,10 @@ The two I/O Propellers have been kept but now the control over the address mux i
 
 The EPROM that existed in the pPropQL has been left out, so booting and loading a kernel image is the task of a boot-loader inside the video Propeller. This bootloader reads the the image from a SD/MMC card, copies it to memory and executes it.
 
-**Note**: assert and negate are used to specify forcing a signal to a particular state. In particular, assertion and assert refer to a signal that is active or true; negation and negate indicate a signal that is inactive or false. These terms are used independently of the voltage level (high or low) that they represent.
-**Note**: Signals are in **bold**. A signal's name starting with an N means that that signal is active low, assertion will mean a logic 0 level in positive logic (used here). Only one of the three will preferably used here.
+'''Note''': assert and negate are used to specify forcing a signal to a particular state. In particular, assertion and assert refer to a signal that is active or true; negation and negate indicate a signal that is inactive or false. These terms are used independently of the voltage level (high or low) that they represent.
+'''Note''': Signals are in '''bold'''. A signal's name starting with an N means that that signal is active low, assertion will mean a logic 0 level in positive logic (used here). Only one of the three will preferably used here.
 
-A discussion of this board can be found [[http://forums.parallax.com/forums/default.aspx?f=25&m=345196|here]].
+A discussion of this board can be found [http://forums.parallax.com/forums/default.aspx?f=25&m=345196 here].
 
 
 [[image:pPropQL020_proto1.jpg caption="pPropQL020 Prototype pPropQL020 with 2 MB SRAM soldered"]]
@@ -27,23 +27,23 @@ Control lines use also current-limiting resistors.
 
 ===Glue logic=== 
 
-All glue logic has been implemented using XC9536s (CPLD). Memory decoding is handled by U11 and the glue is by U10. The Glue logic has to generate the byte strobe signals for memory and several other signals like **NHALT**, **NRESET**, **NOE** usw.
-The 020 uses two Data Acknowledge signals to signal the end of the bus cycle and thus to determine the port size. The port sizes used are 32 bits for SRAM and 8 bits for the propellers. At the beginning of a cycle the signals **A1**, **A0**, **SIZ0** and **SIZ1** say what kind of transfer size is being performed and to which address. Decoding of those signals yields the byte strobes for writing (**NWE0** to **NWE3**).
+All glue logic has been implemented using XC9536s (CPLD). Memory decoding is handled by U11 and the glue is by U10. The Glue logic has to generate the byte strobe signals for memory and several other signals like '''NHALT''', '''NRESET''', '''NOE''' usw.
+The 020 uses two Data Acknowledge signals to signal the end of the bus cycle and thus to determine the port size. The port sizes used are 32 bits for SRAM and 8 bits for the propellers. At the beginning of a cycle the signals '''A1''', '''A0''', '''SIZ0''' and '''SIZ1''' say what kind of transfer size is being performed and to which address. Decoding of those signals yields the byte strobes for writing ('''NWE0''' to '''NWE3''').
 In a 32 bit port, like the SRAM here, all byte strobes are used.
 
 || Byte strobe || bits used || Equations ||
-|| **NWE3** || D7..D0 || !(!A0 & !A1 & !RW & !NDS) ||
-|| **NWE2** || D16..D8 || !((SIZ1 & !A1 & !RW & !NDS) | (!SIZ0 & !A1 & !RW & !NDS) | (A0 & !A1 & !RW & !NDS)) ||
-|| **NWE1** || D23..D16 || !((!A0 & A1 & !RW & !NDS) | (SIZ1 & SIZ0 & !A1 & !RW & !NDS) | (!SIZ1 & !SIZ0 & !A1 & !RW & !NDS) | (!SIZ0 & A0 & !A1 & !RW & !NDS)) ||
-|| **NWE0** || D31..D24 || !((SIZ1 & A1 & !RW & !NDS) | (!SIZ1 & !SIZ0 & !RW & !NDS) | (A0 & A1 & !RW & !NDS) | (SIZ1 & SIZ0 & A0 & !RW & !NDS)) ||
+|| '''NWE3''' || D7..D0 || !(!A0 & !A1 & !RW & !NDS) ||
+|| '''NWE2''' || D16..D8 || !((SIZ1 & !A1 & !RW & !NDS) | (!SIZ0 & !A1 & !RW & !NDS) | (A0 & !A1 & !RW & !NDS)) ||
+|| '''NWE1''' || D23..D16 || !((!A0 & A1 & !RW & !NDS) | (SIZ1 & SIZ0 & !A1 & !RW & !NDS) | (!SIZ1 & !SIZ0 & !A1 & !RW & !NDS) | (!SIZ0 & A0 & !A1 & !RW & !NDS)) ||
+|| '''NWE0''' || D31..D24 || !((SIZ1 & A1 & !RW & !NDS) | (!SIZ1 & !SIZ0 & !RW & !NDS) | (A0 & A1 & !RW & !NDS) | (SIZ1 & SIZ0 & A0 & !RW & !NDS)) ||
 
 [[image:EC020_read32.png caption="Control signal's relationship for the '020"]]
 
-The QL uses only **IPL2** as interrupt input and asserts the **NVMA** input in the MC68008 for autovector interrupts. On the MC68020 this **NVMA** signal does not exist but an **NAVEC** input for auto-vector interrupt recognition is provided. This signal is asserted when the function code outputs (**FC2** to **FC0**) signal an interrupt acknowledge cycle.
+The QL uses only '''IPL2''' as interrupt input and asserts the '''NVMA''' input in the MC68008 for autovector interrupts. On the MC68020 this '''NVMA''' signal does not exist but an '''NAVEC''' input for auto-vector interrupt recognition is provided. This signal is asserted when the function code outputs ('''FC2''' to '''FC0''') signal an interrupt acknowledge cycle.
 
 [[image:ppropql020_U10.png]]
 
-The DSACK generator for **DSACK0**..**1** uses a pair of cascaded shift registers. **HL** is asserted three cycles after **NAS** when **NSLOW** is also asserted and thus the BUS cycle is not terminated by a 32-bit port access (i.e. both **DSACK0** and **DSACK1** are asserted before S4). This signal handles the address mux, contained in U14. After one of the IO strobes is asserted at least 50 ns pass before the propeller reads the low address byte so 3 wait states are needed as a minimum. After this read there is place for 2 or 3 more propeller instructions before the high address byte can be read. As the low address byte has to be masked and shifted this does not pose a problem. (See the logic analyzer's traces below).
+The DSACK generator for '''DSACK0'''..'''1''' uses a pair of cascaded shift registers. '''HL''' is asserted three cycles after '''NAS''' when '''NSLOW''' is also asserted and thus the BUS cycle is not terminated by a 32-bit port access (i.e. both '''DSACK0''' and '''DSACK1''' are asserted before S4). This signal handles the address mux, contained in U14. After one of the IO strobes is asserted at least 50 ns pass before the propeller reads the low address byte so 3 wait states are needed as a minimum. After this read there is place for 2 or 3 more propeller instructions before the high address byte can be read. As the low address byte has to be masked and shifted this does not pose a problem. (See the logic analyzer's traces below).
 
 [[image:ppropql020_dack.png]]
 
@@ -57,7 +57,7 @@ As I'm not really interested in using this for QL and more in porting [[OMU]] to
 
 Video memory is as the built prototypes only writable but that can be changed to read/write with a simple piece of wire and a change to U11 to make VIDEOR available.
 
-A Verilog implementation of the above circuits, both condensed into one CPLD could be this one. **EIOR** and **EIOW** are not implemented due to the lack of pins in the XC9536 used. A XC9572 could be used instead, then the Address/Data MUX could be fitted inside too.
+A Verilog implementation of the above circuits, both condensed into one CPLD could be this one. '''EIOR''' and '''EIOW''' are not implemented due to the lack of pins in the XC9536 used. A XC9572 could be used instead, then the Address/Data MUX could be fitted inside too.
 
 [[code]]
 `timescale 1ns / 1ps
@@ -143,7 +143,7 @@ wire int_video = int_00 | A19 | A18 | ~A17 | A16 | A15;
 wire int_nramcs0 = A23 | A22 | A21 | ~int_romcs | ~int_io | ~int_extra;
 wire int_nramcs1 = A23 | A22 | ~A21;
 
-// ** Outputs **
+// ''' Outputs '''
 assign AVEC = in_nas | ~(in_fc0 & in_fc1);
 // Chip selects
 assign NROMCS = int_romcs | int_r;
@@ -201,19 +201,19 @@ endmodule
 
 ===Propellers as peripherals=== 
 
-Two propellers are used as video controller one and IO controller the other one. They are memory mapped and thus act as any other memory. This propellers present a simple interface, data bus (**D24**..**31**) address bus (multiplexed A0 to A15) and one strobe signal per function, read, write and so on.
+Two propellers are used as video controller one and IO controller the other one. They are memory mapped and thus act as any other memory. This propellers present a simple interface, data bus ('''D24'''..'''31''') address bus (multiplexed A0 to A15) and one strobe signal per function, read, write and so on.
 
 Upon assertion of the strobe signal the propeller decodes the address and performs whatever action is needed. All this processing has to take place in the allocated time, 15 or 16 MC68K cycles. 1 us @ 16 MHz or 2 us @ 8 MHz (used now for testing).
 
-The following logic analyzers' trace show the state of various signals when NIOR is asserted. **PA0**..**7** are the multiplexed addresses and **D24**..**31** are the lowest significant bits of the data bus used for 8 bit transfers.
+The following logic analyzers' trace show the state of various signals when NIOR is asserted. '''PA0'''..'''7''' are the multiplexed addresses and '''D24'''..'''31''' are the lowest significant bits of the data bus used for 8 bit transfers.
 
 [[image:propql020_la_nior.png]]
 
-The assertion of **NVIDEOW** proceeds in a similar manner.
+The assertion of '''NVIDEOW''' proceeds in a similar manner.
 
 [[image:ppropql020_la_videow.png]]
 
-As can be seen the data bus changes state some 700 to 800 ns after the assertion of **NIOR**/**NVIDEOW**. As the data is latched on the rising edge of **NDS** (or'd to **NIOx**/**NVIDEO**) there is enough time. All this examples were done @ 8 MHz.
+As can be seen the data bus changes state some 700 to 800 ns after the assertion of '''NIOR'''/'''NVIDEOW'''. As the data is latched on the rising edge of '''NDS''' (or'd to '''NIOx'''/'''NVIDEO''') there is enough time. All this examples were done @ 8 MHz.
 
 The answering code for this could be something like this:
 
@@ -256,7 +256,7 @@ c2_c_MSKADDR            long    $00000f00   ' only 4 kbytes !!!!
 
 ==Reset== 
 
-The reset is handled by one COG and one PIN as output. As the video propeller acts as boot ROM, it answers the **NPROMCS** signal. After reset the stack pointer and the reset vector are fetched and execution starts at that address (0x0000_0010 in this case).
+The reset is handled by one COG and one PIN as output. As the video propeller acts as boot ROM, it answers the '''NPROMCS''' signal. After reset the stack pointer and the reset vector are fetched and execution starts at that address (0x0000_0010 in this case).
 
 [[image:ppropql020_la_reset.png]]
 
