@@ -1,6 +1,6 @@
 Current Beta API:
 
-[[code]]
+ <nowiki>
   Ethernet TCP/IP Socket Layer Driver (IPv4)
   ------------------------------------------
 
@@ -111,4 +111,4 @@ _________________________
 PUB  resetBuffers(handle)
 
  Resets send/receive buffers for the specified socket
-[[code]]
+</nowiki>

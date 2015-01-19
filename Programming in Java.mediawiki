@@ -55,21 +55,21 @@ The JIDE Runtime hosted on the Parallax forum : [http://forums.parallax.com/foru
 =Example Compilation Process= 
 
 Compiling a testJVM.java source file -
-[[code]]
+ <nowiki>
 Set JIKESEXE="C:\Program Files\Parallax Inc\Javelin Stamp IDE\Jikes\Jikes.exe"
 Set JIKESCLS="C:\Program Files\Parallax Inc\Javelin Stamp IDE\lib"
 
 %JIKESEXE% -classpath %JIKESCLS% testJVM.java
-[[code]]
+ </nowiki>
 
 Linking the testJVM.class to produce testJVM.jem and jem.out -
-[[code]]
+ <nowiki>
 PropDirect --path .;%JIKESCLS% --link --debug testJVM
 
-[[code]]
+ </nowiki>
 
 Including the testJVM.jem file in a Propeller Spin program -
-[[code]]
+ <nowiki>
 PRI ShowAllBytecode_Version_1 | hubPtr
   repeat hubPtr from @JemBytecodeStart to @JemBytecodeEnd
     ShowThisBytecode( byte[ hubPtr ] )
@@ -85,7 +85,7 @@ DAT
   JemByteCodeStart
   FILE = "testJVM.jem"
   JemByteCodeEnd
-[[code]]
+ </nowiki>
 
 =Links= 
 

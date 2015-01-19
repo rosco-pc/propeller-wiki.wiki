@@ -54,7 +54,7 @@ Propeller strings ( created by the String function ) are effectively fixed at co
 A string as discussed is simply a sequence of byte values terminated by a zero value. There is no reason that such sequences cannot be created within byte arrays. Once this is done, those byte arrays can be manipulated and used to perform complex string operations.
 
 ===Setting a String=== 
-[[code format="pascal"]]
+ < nowiki>
 VAR
   byte dstString[256]
 
@@ -66,10 +66,10 @@ PRI SetString( dstStrPtr, srcStrPtr )
 - or -
 PRI SetString( dstStrPtr, srcStrPtr )
   ByteMove(dstStrPtr, srcStrPtr, StrSize(srcStrPtr)+1)  '+1 for zero termination
-[[code]]
+</nowiki>
 
 ===Concatenating Two Strings=== 
-[[code format="pascal"]]
+ < nowiki>
 VAR
   byte dstString[256]
   byte srcString1[256]
@@ -89,10 +89,10 @@ PRI AddString( dstStrPtr, srcStrPtr1, srcStrPtr2 ) | len
   len := StrSize(srcStrPtr1)
   ByteMove(dstStrPtr, srcStrPtr1, len)
   ByteMove(dstStrPtr += len, srcStrPtr2, StrSize(srcStrPtr2)+1)   '+1 for zero termination
-[[code]]
+</nowiki>
 
 ===Appending a Character to a String=== 
-[[code format="pascal"]]
+ < nowiki>
 VAR
   byte dstString[256]
 
@@ -109,7 +109,7 @@ PRI AppendChar( dstStrPtr, char )
   dstStrPtr += StrSize(dstStrPtr)
   byte[ dstStrPtr++ ] := char
   byte[ dstStrPtr   ] := 0
-[[code]]
+</nowiki>
 
 ===Making a String Uppercase=== 
 

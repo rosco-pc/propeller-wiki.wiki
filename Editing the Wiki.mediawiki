@@ -24,4 +24,4 @@ At the top of every new page, place a title. Often this is the same as the page 
 ===Section Title=== 
 Then for each section of the page, give a section title. Format this as '''Heading 2''' (use {{ }}{{``==``}} before and after the title) and subsections as '''Heading 3''' which is marked with {{ }}{{``===``}}
 ===Code=== 
-For multiline snippets of code, create a code section with place {{'''``[[code]]``'''}} at the start and end. For the odd keyword that you want to display in-line, make the font monospaced bold, by putting {{'''``{{'''``'''}} at the start and {{'''``'''}}``'''}} at the end.
+For multiline snippets of code, create a code section with place {{'''`` <nowiki>``'''}} at the start (notice the additional space) and {{'''``</nowiki>``'''}}end. For the odd keyword that you want to display in-line, make the font monospaced bold, by putting {{'''``{{'''``'''}} at the start and {{'''``'''}}``'''}} at the end.

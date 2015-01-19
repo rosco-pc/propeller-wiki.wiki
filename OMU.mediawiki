@@ -104,7 +104,7 @@ Let's see some examples.
 The propeller can act as a ROM. For this it only needs to serve a byte of data for every address. Using the multiplexed BUS employed in the mentioned boards, a simple routine that listens to the state of a read strobe can be used:
 
 
-[[code]]
+ <nowiki>
 DAT
                         org     $0
 
@@ -135,7 +135,7 @@ c0_c_DATAOUT            long    $ff
 c0_v_addr               long    0
 c0_v_addrh              long    0
 c0_v_data               long    0
-[[code]]
+ </nowiki>
 
 The address is sent low byte first high byte next 2 M68K cycles apart. The program waits for the strobe signal to go high before disabling the output. '''OUTA''' can be used as destination register because no other output PIN is been used by this COG.
 
@@ -145,7 +145,7 @@ Using a propeller as a video generator is one of the most easy to implement func
 
 The following example shows how the propeller can act as memory mapped buffer (only write is shown). The buffer is limited to 4 kbytes because only text is implemented.
 
-[[code]]
+ <nowiki>
 DAT
                         org     $0
 
@@ -174,7 +174,7 @@ c2_v_addr               long    0
 c2_v_addrh              long    0
 c2_v_data               long    0
 c2_c_MSKADDR            long    $00000f00   ' only 4 kbytes !!!!
-[[code]]
+ </nowiki>
 
 A extra COG generates the corresponding video signal and produces the image according to the data in this buffer (pointed by '''PAR'''). Graphic memory can also be used in the same manner, but probably a bigger buffer could be needed.
 
@@ -187,7 +187,7 @@ One possible method is for every peripheral to listen to the read or write strob
 A simple listener that interfaces with other COGs for the different tasks is shown below. Be aware of the fact that the normal FullDuplexSerial object has been modified to use two pointers instead of three (buffer and pointers inside the buffer). The keyboard object can be used as it is and the SD/MMC code is the newest mb_spi by Rokicki/Lonesock. Other peripherals have not yet been implemented. Buffer pointers are written during initialization. This method works because the peripherals have a shared memory interface.
 
 
-[[code]]
+ <nowiki>
 DAT
                         org     $0
 
@@ -379,7 +379,7 @@ c0_p_ptr2               long    0
 
                         jmp     #c0_iorloop
                         fit     $1f0
-[[code]]
+ </nowiki>
 
 
 

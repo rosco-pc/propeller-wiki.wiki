@@ -23,7 +23,7 @@ This implementation works for a 1024 sample FFT. It takes around 4720000 cycles,
 
 The code shown below can be optimized a bit more, but it works !
 
-[[code]]
+ <nowiki>
 .section cog cog0 ' needed to generate
 
 ' Converted to Propeller Assembler by Pacito.Sys, based on int_fft.c by Tom Roberts
@@ -438,7 +438,7 @@ fft_sgn                 long    0
 fft_sgnwr               long    0  ' sign of wr
 fft_sgnwi               long    0  ' sign of wi
 
-[[code]]
+</nowiki>
 
 This can be adapted with minor modifications to 256 or 512 points or extended to 2048 or 4096 points, in those cases some constants need adjustment
 

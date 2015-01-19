@@ -15,15 +15,15 @@ There are two ways of running homespun. One is directly from a terminal using wi
 ==Using Homespun in Mac OS X under Darwine== 
 There is no wine executable that you can easily call (and I'm aware of) from the Mac OS X terminal. So the way to get homespun to run is to use a [http://antscape.byethost8.com/dterm.php Darwine terminal settings file]. This file is a settings file for the Mac OS X terminal that will launch the command line interpreter in darwine (located in /Applications/Darwine/Wine.bundle/Contents/bin/wine). From this command line the path to the mono executable can be added, but it must be done every time:
 
-[[code]]
+ <nowiki>
 set path=C:\Program Files\Mono-2.2\bin;%PATH%
-[[code]]
+</nowiki>
 
 A more permanent way is to add it to the registry in HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\Session Manager\Environment\PATH
 
-[[code]]
+ <nowiki>
 PATH=C:\windows\system32;C:\windows;C:\Program Files\Mono-2.2\bin
-[[code]]
+</nowiki>
 
 Every time you launch the new terminal properties file this path will be set so you can launch homespunXXX.exe [options] <filename.spin>. This seems to be a limitation of mono (at least in the 2.2 version I tested under darwine).
 
@@ -55,18 +55,18 @@ If the '''-w''' option is specified, Homespun will generate a warning when it en
 
 ==Library search paths== 
 Filenames in OBJ declarations and FILE directives can contain ":" and "\" (and "/"), so you can hardcode full paths. However, a more flexible approach is to use the '''-L''' option and the SPINLIB environment variable. Invoke Homespun using '''-L''' to specify directories (one '''-L''' per directory). For example,
-[[code]]
+ <nowiki>
 Homespun028 -L \second\ -L ..\third\ first\blah.spin
-[[code]]
+ <nowiki>
 If your input filename contains a directory, as in this example, that directory is searched first. If you just supply the input filename, the current directory is searched first.
 
 In this example, Homespun will search for blah.spin first in first\, then in \second\, then ..\third\. Homespun will search those same directories for any objects referenced in blah.spin.
 (Note: Homespun will supply the trailing "\" if necessary. It will also switch to "/" on non-Windows systems, but to be on the safe side, add the final separator yourself.)
 
 You can also set the SPINLIB environment variable to specify additional directories:
-[[code]]
+ <nowiki>
 set spinlib=c:\fourth\;\Program Files\Parallax Inc\Propeller Tool v1.05.5
-[[code]]
+ <nowiki>
 The '''/L''' option takes precedence over SPINLIB, so if we invoke Homespun with the same command line as before, the search order will be
 * first
 * \second\
@@ -76,19 +76,19 @@ The '''/L''' option takes precedence over SPINLIB, so if we invoke Homespun with
 
 ==Multidimensional arrays== 
 VAR variables can now be multidimensional arrays (any number of dimensions).
-[[code]]
+ <nowiki>
 VAR byte myArray[2,40,13] ' a 2x40x13 array
 
 ... in a PUB or PRI:
   myArray[i,j,k] := blah
-[[code]]
+</nowiki>
 No bounds-checking is performed.
 
 ==#include directive== 
 You can include a file inside another file using #include. Example: 
-[[code]]
+ <nowiki>
 #include "defs.h"
-[[code]]
+</nowiki>
 Homespun will search the library paths for the file.
 
 ==Conditional compilation== 
@@ -101,7 +101,7 @@ Homespun supports the following conditional compilation directives:
 
 #ifdef and #elseifdef check to see if //symbol// has been defined using #define (see below).
 Example:
-[[code]]
+ <nowiki>
 #define HYDRA
 CON
 #ifdef HYDRA
@@ -118,16 +118,16 @@ CON
 #ifndef MYDEF
 #define MYDEF
 #endif
-[[code]]
+</nowiki>
 
 ==Text substitution macros== 
 You can do simple text substitution using #define. The syntax of the #define directive is:
-[[code]]
+ <nowiki>
 #define <symbol> <replacement-text>
-[[code]]
+</nowiki>
 //<replacement-text>// is whatever text follows //<symbol>// on that line.
 Any identifier tokens in the source file that match //<symbol>// will be replaced with //<replacement-text>//. Matching is case-insensitive. For example:
-[[code]]
+ <nowiki>
 #ifdef PropII
 #define ADDR LONG
 #else
@@ -135,7 +135,7 @@ Any identifier tokens in the source file that match //<symbol>// will be replace
 #endif
 
 var addr baseaddress ' replaces addr with long or word, but doesn't touch the "addr" in baseaddress.
-[[code]]
+</nowiki>
 Note that the scope of a #defined symbol is from the #define to the end of the file. Like BST, Homespun passes #defined symbols down to sub-objects (provided the #define precedes the OBJ section).
 
 Also note that all #-directives must start in column 1.

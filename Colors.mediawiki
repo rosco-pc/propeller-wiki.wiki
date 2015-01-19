@@ -17,7 +17,7 @@ It is safe to say the number of colors possible on the Propeller / HYDRA really 
 ==Notes on High-Color mode== 
 It is useful to know all the byte values, when passed to a WAITVID in [[Palette Mode|high-color mode]], that produce colors. There are 126 of these listed in the Color Lookup Table below:
 
-[[code]]
+ <nowiki>
 $02, $03, $04, $05, $06, $07                      Six intensities
 $19, $1a, $1b, $1c, $1d, $1e, $98, $af            15 Hues
 $29, $2a, $2b, $2c, $2d, $2e, $a8, $bf
@@ -34,7 +34,7 @@ $c9, $ca, $cb, $cc, $cd, $ce, $48, $5f            Start with intensity on left, 
 $d9, $da, $db, $dc, $dd, $de, $58, $6f            work to the right, starting at
 $e9, $ea, $eb, $ec, $ed, $ee, $68, $7f            top of table.
 $f9, $fa, $fb, $fc, $fd, $fe, $78, $8f
-[[code]]
+ /nowiki>
 
 There are 6 additional useful (not high saturation) color values, not mapped into the color table above. (h/t to mpark for catching these!) They are: '''$0a, $0b, $0c, $0d, $0e, $0f'''
 The screen capture below has been updated to show these, and is now the correct phase. This brings the number of non-artifacted, unique colors produced by the Parallax reference video circuit to '''135'''. These can optionally be mapped into the CLUT above, thus:

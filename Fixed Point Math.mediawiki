@@ -16,29 +16,29 @@ The number 1/2 (0.5) is represented as $0_8000
 
 Addition and subtraction of two FP16.16 yields directly a FP16.16
 
-[[code]]
+ <nowiki>
     add  n1,n2
 n1  long $1_0000
 n2  long $2_0000
 
-[[code]]
+</nowiki>
 yields n1 = $3_0000
 
 Multiplication is a bit more complicated because the result gets scaled as a consequence of taking the number of bits of both arguments added.
 
-[[code]]
+ <nowiki>
     mull  n1,n2     ' inexistent 32x32 multiplication, returns high 32 bits discards lower 32 bits
 n1  long  $2_0000
 n2  long  §3_0000
 
 yields $6_0000
 
-[[code]]
+</nowiki>
 
 Division is a bit much more complicated, because scaling also occurs and all non-zero digits to the right of the decimal point will be lost:
 
 
-[[code]]
+ <nowiki>
     divl  n1,n2     ' hypothetic 32 by 32 bit division
 n1  long  $5_0000   ' 5.0
 n2  long  $0_8000   ' 0.5
@@ -52,7 +52,7 @@ n2  long  $0_4000   ' 0.25
 will yield $0_0014, an unscaled result (should be $14_0000, 20.0)
 
 
-[[code]]
+</nowiki>
 
 
 ((More to come)) 

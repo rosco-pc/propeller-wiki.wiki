@@ -25,19 +25,19 @@ The data exists in [[Hub RAM]], and may be copied to [[Cog RAM]] when starting a
 =={{WORD [BaseAddressInBytes]}}== 
 =={{WORD [BaseAddressInBytes] [OffsetInWords]}}== 
 In spin will read/write to a word in Hub RAM. It can only do word aligned read/write, in other words it ignores the least significant bit of BaseAddressInBytes.
-[[code]]
+ <nowiki>
 {{WORD [BaseAddressInBytes] := value}}
 'Is equivalent to:
 {{BYTE[ BaseAddressInBytes & $FFFE ] := value & $FF}}
 {{BYTE[ BaseAddressInBytes | $0001 ] := (value >> 8) & $FF}}
-[[code]]
+</nowiki>
 
-[[code]]
+ <nowiki>
 {{WORD [BaseAddressInBytes] [OffsetInWords] := value}}
 'Is equivalent to:
 {{BYTE[(BaseAddressInBytes&$FFFE)+(OffsetInWords*2)] := value & $FF}}
 {{BYTE[(BaseAddressInBytes|$0001)+(OffsetInWords*2)] := (value >> 8) & $FF}}
-[[code]]
+</nowiki>
 [[#SymbolOffset]]
 =={{Symbol.WORD[OffsetInWords]}}== 
 In spin will read/write to a word in Hub RAM. Symbol must be a long or a word variable (although as a word, it'd be more straightforward to use simple array indexing - {{'''Symbol[Offset]'''}} ).

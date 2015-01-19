@@ -16,7 +16,7 @@ More details, including the required Propeller software, Windows Drivers and nec
 
 ==USB Hardware Connection== 
 
-[[code]]
+ <nowiki>
                      N/C --<  Vusb
 
              ___
@@ -28,7 +28,7 @@ More details, including the required Propeller software, Windows Drivers and nec
              ___     |
     P2 >----|___|----'  .--> 0V
              1K5       _|_
-[[code]]
+</nowiki>
 
 P0 : Data Line Negative ( In-Out )
 P1 : Data Line Positive ( In-Out )

@@ -60,16 +60,16 @@ There is a timeout on completion of the entire handshake sequence of 375,000 cyc
 # Transmit on RXD: 3BP(1) followed by 3BP(0), which is equivalent to 8N1(F9). This sets the bit timing threshold.
 # Transmit on RXD: 250 bits from a Linear Feedback Shift Register (LFSR):
 
-[[code]]
+ <nowiki>
 Initialize the LFSR to ASCII 'P' (50 hex)
     Repeat 250 times:
         Transmit on RXD:  3BP(LFSR bit 0), which is equivalent to 8N1(FE) if zero or 8N1(FF) if one.
         Set rotate-in bit to even parity of LFSR AND B2.
         Rotate LFSR left one bit.
-[[code]]
+</nowiki>
 
 which is equivalent to:
-[[code]]
+ <nowiki>
 Initialize the LFSR to ASCII 'P' (50 hex)
     Repeat 250 times:
         Transmit on RXD:  3BP(LFSR bit 0), which is equivalent to 8N1(FE) if zero or 8N1(FF) if one.
@@ -81,10 +81,10 @@ Initialize the LFSR to ASCII 'P' (50 hex)
                 XOR (shift LFSR right 1 bit)
             ) AND 1
         )
-[[code]]
+</nowiki>
 
 The first 250 bits of the LFSR encoded with 8N1 are:
-[[code]]
+ <nowiki>
 FE FF FE FF FF FF FE FE FF FF FF FF FE FF FE FF
 FF FF FF FF FE FE FE FF FF FF FE FE FF FE FF FE
 FE FE FF FF FF FF FE FE FE FE FF FE FE FF FE FE
@@ -101,7 +101,7 @@ FE FE FE FE FE FF FE FE FE FE FF FF FF FE FF FF
 FF FF FF FF FE FF FF FE FE FE FE FF FF FE FE FE
 FF FE FE FF FF FE FE FE FE FE FF FF FE FF FE FE
 FE FF FE FF FE FE FF FF FE FF
-[[code]]
+</nowiki>
 
 Note that the LFSR only requires an 8 bit wide register to calculate, as all higher bits are ignored.
 
@@ -109,14 +109,14 @@ Note that the LFSR only requires an 8 bit wide register to calculate, as all hig
 All communication with the Propeller is done using 3BP. The Propeller relies on received pacing symbols to frame a 3BP response for the next 250 bits of the LFSR. There is a timeout on transmitting each bit of 250,000 cycles (100 ms at 20 MHz), and it is reset with each bit the Propeller sends.
 
 1. Receive on TXD: the next 250 bits of the LFSR, and verify.
-[[code]]
+ <nowiki>
 Repeat 250 times:
     Transmit on RXD:  3BP(1) followed by 3BP(0) for pacing, which is equivalent to 8N1(F9).
     Receive on TXD:  3BP(0) or 3BP(1) for the next bit of the LFSR, and verify
-[[code]]
+</nowiki>
 
 The next 250 bits of the LFSR encoded with 8N1 are:
-[[code]]
+ <nowiki>
 FE FF FE FE FE FE FF FE FF FF FF FE FE FF FF FF
 FF FE FF FE FF FF FF FF FF FE FE FE FF FF FF FE
 FE FF FE FF FE FE FE FF FF FF FF FE FE FE FE FF
@@ -133,14 +133,14 @@ FE FF FE FE FF FE FE FE FE FE FF FE FE FE FE FF
 FF FF FE FF FF FF FF FF FF FE FF FF FE FE FE FE
 FF FF FE FE FE FF FE FE FF FF FE FE FE FE FE FF
 FF FE FF FE FE FE FF FE FF FE
-[[code]]
+</nowiki>
 
 2. Receive on TXD: the 8 bit Propeller chip version.
-[[code]]
+ <nowiki>
 Repeat 8 times:
     Transmit on RXD:  3BP(1) followed by 3BP(0) for pacing, which is equivalent to 8N1(F9).
     Receive on TXD:  3BP(0) or 3BP(1) for the next bit of the Propeller chip version.
-[[code]]
+</nowiki>
 
 ==Transfer Sequence== 
 All communication with the Propeller is done using 3BP sent as 32 bit longs, least significant bit first. There is roughly 100 ms timeout on receiving each long.

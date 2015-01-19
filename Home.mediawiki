@@ -1,17 +1,17 @@
 =Propeller= 
 This site is dedicated to documenting interesting stuff related to the [http://www.parallax.com/propeller/ Parallax] [http://en.wikipedia.org/wiki/Parallax_Propeller Propeller] microcontroller.
 ----
-==== 
+==[[Software]]== 
 A bunch of information about programming the Propeller.
-==== 
+==[[Development Tools]]== 
 Tools to help you in developing software for the Propeller chip.
-==== 
+==[[Hardware]]== 
 Information about the Propeller Chip and several Development Boards.
-==== 
+==[[interface|Interfacing]]== 
 Connecting the Propeller to various devices.
-==== 
+==[[Released projects]]== 
 Several software projects available for the Propeller.
-==== 
+==[[PropMag|Propeller Magazine]]== 
 Online magazine with lots of links to interesting stuff about the Propeller. (no longer updated)
 ----
 * <span style="display: block; text-align: left;">[[Propeller Lingo]]- with some keywords about the propeller, and what it all means. </span>

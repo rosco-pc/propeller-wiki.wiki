@@ -51,7 +51,7 @@ To change from text to graphics on-the-fly a HUB variable is monitored every fra
 
 [[image:lcdtermlcd.jpg caption="DUal scan LCD, the two halves show the same data"]]
 
-[[code]]
+ <nowiki>
 CON
 
   _clkmode = xtal1 + pll16x
@@ -553,4 +553,4 @@ VGAFONT16      byte $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, 
                byte $00, $70, $d8, $30, $60, $c8, $f8, $00, $00, $00, $00, $00, $00, $00, $00, $00
                byte $00, $00, $00, $00, $7c, $7c, $7c, $7c, $7c, $7c, $7c, $00, $00, $00, $00, $00
                byte $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00
-[[code]]
+ </nowiki>

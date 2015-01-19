@@ -20,7 +20,7 @@ When you have a long that has initialised data, then it must occupy a long in Hu
 ==Another explanation== 
 Here's what [http://forums.parallax.com/forums/default.aspx?f=25&m=114128 Propeller Tricks and Traps] has to say on this issue:
 //Be sure to place RES statements at the end of any ORG segment that uses them. The following example does it wrong://
-[[code]]
+ <nowiki>
                 //MOV     Time,CTR
                 ADD     Time,Offset
                 ...
@@ -31,9 +31,9 @@ Other_value     LONG    123
 
                 ORG
 Another_cog     ...//
-[[code]]
+ </nowiki>
 //In this example, Offset will get clobbered when CTR is copied to Time, and 123 will get added to it instead of 230. Why? Because when the assembler encounters a RES, it reserves space in cog memory, but not in hub memory where the program is stored. Consequently, 230 will occupy Time’s address in hub memory, and 123 will occupy Offset’s. Do this instead://
-[[code]]
+ <nowiki>
                 //MOV     Time,CTR
                 ADD     Time,Offset
                 ...
@@ -44,5 +44,5 @@ Time            RES     1
 
                 ORG
 Another_cog     ...//
-[[code]]
+ </nowiki>
 //In this example, whatever’s assembled at Another_cog will get loaded into Time when the first cog loads. But we don’t care, since Time will get written over anyway.//

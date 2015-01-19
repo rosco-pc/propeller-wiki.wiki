@@ -6,16 +6,16 @@ The Propeller comes with two in built programming environments:
 Large Memory Model (LMM) is an alternative programming environment suggested by Bill Henning. It lies somewhere between the concepts for native assembler and a virtual machine. It's a minimal virtual machine that runs on instructions that are mostly a 1:1 mapping with the native assembler instructions of the propeller. The instructions reside in Hub memory but are copied one by one into Cog RAM to be executed. This means that the code can amount to nearly 32KB of code, which is up to 8K instructions.
 
 The basic virtual machine consists of just 4 lines of assembler:
-[[code]]
+ <nowiki>
 nxt    rdlong  instr,pc
        add     pc,#4
 instr  nop                ' placeholder!
        jmp     nxt
-[[code]]
+</nowiki>
 As can be seen, at '''//nxt//''' an instruction pointed to by the Program Counter (pc) is copied to Cog memory at '''//instr//''' (replacing the '''//nop//'''). Then after incrementing the program counter to the next long, the instruction is executed. This loop takes 32 cycles, and so is 8 times slower than native assembler for executing code, but several times faster than spin. However the loop can be unrolled to make it faster - Bill suggests unrolling 4 times to get it just 5 times slower than native assembler.
 
 Additionally note that the instruction executed could call a routine that lies elsewhere in Cog RAM. This technique can be used to create extra pseudo instructions that don't exist in the native assembler set. Indeed some are needed for jumping and calling to LMM code elsewhere in Hub Memory. Bill suggests these pseudo instructions:
-[[code]]
+ <nowiki>
 * FJMP addr       - calls routine that replaces PC with long at PC, then jumps to nxt
 * FCALL addr      - increments SP by 2, replaces PC with long at PC after it saves
                     PC+4 at SP
@@ -26,7 +26,7 @@ Additionally note that the instruction executed could call a routine that lies e
 * FBRNZ addr      - branch to far address if Zero flag is NOT set
 * FCACHE [code] 0 - copies a block of code, terminated by NULL into a cache area in
                     Cog memory. Then executes it.
-[[code]]
+</nowiki>
 ==Implementations== 
 At the time of writing, a few people have experimented with the scheme and written some small LMM programs which do work. However there is as yet no definitive version of the scheme, and various tools implement slightly different versions of LMM code.
 Bill Henning is working on an LMM Macro Assembler/Linker.

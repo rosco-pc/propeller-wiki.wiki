@@ -51,7 +51,7 @@ An extension to this map is any RAM in the area 0x40000 to 0xFFFFF. The pPropQL 
 
 All this glue logic can be put into a CPLD. Even the smallest with only 36 macrocells can do it (XC9536).
 
-[[code]]
+ <nowiki>
 `timescale 1ns / 1ps
 //////////////////////////////////////////////////////////////////////////////////
 // Company:
@@ -154,7 +154,7 @@ begin
 end
 endmodule
 
-[[code]]
+ </nowiki>
 
 Report:
 
@@ -178,7 +178,7 @@ To successfully interface to the 68K for I/O, the propeller has to latch the add
 [[image:mc68008write.png]]
 Asynchronous write cycle. Note that '''DTACK''' has to be valid before the transition S4->S5. The code below only uses the low part of the address bus and does not touch the '''DTACK''' signal, because it is generated automatically.
 
-[[code]]
+ <nowiki>
 IOR           mov       DIRA, #0
 
 ior_loop      waitpne   c0_IOR, c0_IOR
@@ -197,7 +197,7 @@ ior_loop      waitpne   c0_IOR, c0_IOR
 
 c0_SHIADDR    long      %000_0_0_0_0_1_00000000_00000000_00000000 ' When high high address
 
-[[code]]
+ </nowiki>
 
 In the example above a very simple mechanism where one COG answers the 68K with what is available in HUB RAM in the first 256 bytes. The QL only uses a few ports in this 32kbytes area, so all the address decode is not necessary. Housekeeping COGs are going to fill the HUB with the right values when an event occurs. Another method is to perform all the tasks, i.e. housekeeping, within the answering COG delaying the processor.
 

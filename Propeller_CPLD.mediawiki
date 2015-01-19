@@ -45,7 +45,7 @@ Fully built circuit can be seen here
 
 The Code inside the XC9572 is shown below (Verilog), it is fixed for 640x480 i.e. 307200 pixels.
 
-[[code]]
+ <nowiki>
 `timescale 1ns / 1ps
 //////////////////////////////////////////////////////////////////////////////////
 // Company: Pacito Systems Co.
@@ -203,12 +203,12 @@ begin
 end
 
 endmodule
-[[code]]
+</nowiki>
 
 
 The text code for the propeller is shown below
 
-[[code]]
+ <nowiki>
 ' VGA driver by Chip Gracey (c) 2006 Parallax Inc.
 ' CPLD code by me (c) 2009 Pacito.Sys
 
@@ -455,5 +455,5 @@ yx                      res     1
 
 
 
-[[code]]
+</nowiki>
 An image on a TFT monitor at 640x480 can be seen below. Note the use of graphics not possible with a bare propeller.

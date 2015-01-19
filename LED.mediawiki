@@ -1,36 +1,36 @@
 ==Active High LED== 
 
 The LED will be illuminated when the Pout pin is made an output and is taken high.
-[[code]]
+ <nowiki>
            _____
 Pout >----|_____|----|>|----.
              R       LED   _|_ 0V
-[[code]]
+</nowiki>
 
 Example Spin program for a LED on pin 0 ...
-[[code]]
+ <nowiki>
 DIRA[0] := 1    ' Make pin 0 an Output
 OUTA[0] := 1    ' Make Pin 0 high, LED on
 OUTA[0] := 0    ' Make Pin 0 low,  LED off
-[[code]]
+ <nowiki>
 
 
 ==Active Low LED== 
 
 The LED will be illuminated when the Pout pin is made an output and is taken low.
-[[code]]
+ <nowiki>
                            -.- 3V3
            _____            |
 Pout >----|_____|----|<|----'
              R       LED
-[[code]]
+</nowiki>
 
 Example Spin program for a LED on pin 0 ...
-[[code]]
+ <nowiki>
 DIRA[0] := 1    ' Make pin 0 an Output
 OUTA[0] := 0    ' Make Pin 0 low,  LED on
 OUTA[0] := 1    ' Make Pin 0 high, LED off
-[[code]]
+</nowiki>
 
 ==Tri-Colour LED== 
 
@@ -39,16 +39,16 @@ The Red LED will be illuminated when the PoutR pin is made an output and is take
 The Green LED will be illuminated when the PoutG pin is made an output and is taken high.
 
 Both LED's will be illuminated ( a yellowish colour ) when both the PoutR and PoutG lines are made outputs and taken high.
-[[code]]
+ <nowiki>
            _____     Red
 PoutR >---|_____|----|>|----.
            _____            |----.
 PoutG >---|_____|----|>|----'    |
              R      Green       _|_ 0V
-[[code]]
+</nowiki>
 
 Example Spin program for a LED on pin 0 (Red) and pin 1 (Green) ...
-[[code]]
+ <nowiki>
 DIRA[0] := 1    ' Make pin 0 an Output
 DIRA[1] := 1    ' Make pin 1 an Output
 
@@ -63,14 +63,14 @@ OUTA[1] := 1    ' Make Pin 1 high, both LEDs on
 
 OUTA[0] := 0    ' Make Pin 0 low,  and ...
 OUTA[1] := 0    ' Make Pin 1 low,  both LEDs off
-[[code]]
+</nowiki>
 
 ==Bi-Colour LED== 
 
 The Red LED will be illuminated when the PoutR pin is made an output and is taken high while the PoutG pin is made an output and is taken low.
 
 The Green LED will be illuminated when the PoutG pin is made an output and is taken high while the PoutR pin is made an output and is taken low.
-[[code]]
+ <nowiki>
                           Red
            _____     .----|>|----.
 PoutR >---|_____|----|           |----.
@@ -78,10 +78,10 @@ PoutR >---|_____|----|           |----.
                          Green        |
                                       |
 PoutG >-------------------------------'
-[[code]]
+</nowiki>
 
 Example Spin program for a LED on pin 0 (Red) and pin 1 (Green) ...
-[[code]]
+ <nowiki>
 DIRA[0] := 1    ' Make pin 0 an Output
 DIRA[1] := 1    ' Make pin 1 an Output
 
@@ -96,4 +96,4 @@ OUTA[1] := 0    ' Make Pin 1 low,  both LEDs off
 
 OUTA[0] := 1    ' Make Pin 0 high, and ...
 OUTA[1] := 1    ' Make Pin 1 high, both LEDs off
-[[code]]
+</nowiki>

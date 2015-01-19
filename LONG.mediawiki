@@ -28,19 +28,19 @@ When a long data value is followed by a count in square brackets, that number of
 =={{LONG [BaseAddressInBytes]}}== 
 =={{LONG [BaseAddressInBytes] [OffsetInLongs]}}== 
 In spin will read/write to a word in Hub RAM. It can only do long aligned read/write, in other words it ignores the least significant two bits of BaseAddressInBytes.
-[[code]]
+ <nowiki>
 {{LONG [BaseAddressInBytes] := value}}
 'Is equivalent to:
 {{BYTE[ BaseAddressInBytes & $FFFE ] := value & $FF}}
 {{BYTE[ BaseAddressInBytes | $0001 ] := (value >> 8) & $FF}}
-[[code]]
+ </nowiki>
 
-[[code]]
+ <nowiki>
 {{LONG [BaseAddressInBytes] [OffsetInLongs] := value}}
 'Is equivalent to:
 {{BYTE[(BaseAddressInBytes&$FFFE)+(OffsetInWords*2)] := value & $FF}}
 {{BYTE[(BaseAddressInBytes|$0001)+(OffsetInWords*2)] := (value >> 8) & $FF}}
-[[code]]
+ </nowiki>
 [[#SymbolOffset]]
 =={{Symbol.LONG[OffsetInWords]}}== 
 In spin will read/write to a long in Hub RAM. Symbol must be a long variable. It'd more straightforward to use simple array indexing - {{'''Symbol[Offset]'''}}.

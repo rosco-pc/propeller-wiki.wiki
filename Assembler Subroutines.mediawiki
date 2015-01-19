@@ -12,24 +12,24 @@ A subroutine call therefore consists of a {{'''JMPRET'''}} which causes executio
 To simplify things for the Cog programmer, the Propeller assembler includes two virtual instructions; {{'''CALL'''}} and {{'''RET'''}}. The {{'''RET'''}} instruction allows the {{'''JMP #address'''}} instruction used at the end of the subroutine to be specified without providing an initial address, and the {{'''CALL'''}} instruction allows the programmer to specify just the entry point of the subroutine. In this way the implementation of a subroutine call will appear in the source code much as it would for any other processor instruction set, and the implementation aspects are largely hidden from the programmer.
 
 In order that the {{'''CALL'''}} instruction can determine where the {{'''RET'''}} of the subroutine is it is necessary to give the location of the {{'''RET'''}} a label which is the same as the label of the subroutine with '_ret' appended. For example -
-[[code]]
+ <nowiki>
 Loop        CALL    #MySub
             JMP     #Loop
 
 MySub                              ' Subroutine code here
 
 MySub_ret   RET
-[[code]]
+</nowiki>
 
 This is equivalent to -
-[[code]]
+ <nowiki>
 Loop        JMPRET  MySub_ret,#MySub
             JMP     #Loop
 
 MySub                              ' Subroutine code here
 
 MySub_ret   JMP     #0
-[[code]]
+</nowiki>
 Note that when using {{'''JMPRET'''}}, no "#" is used before the specification of the address which holds the RET instruction.
 
 ==Nested Subroutines== 
@@ -42,7 +42,7 @@ Any arbitrary return from a subroutine must be implemented as a {{'''JMP'''}} to
 
 ==Shared Subroutine Return Points== 
 It is fairly common to have subroutines which call another before returning themselves -
-[[code]]
+ <nowiki>
 Loop        CALL    #Sub1
             JMP     #Loop
 
@@ -54,10 +54,10 @@ Sub1_ret   RET
 Sub2                              ' Subroutine 2 code here
 
 Sub2_ret   RET
-[[code]]
+</nowiki>
 
 Such subroutines will often be optimised so the initially called subroutine 'falls-through' into the last call and the return from the subroutine at the end of the last called will act as a return from the subroutine in all cases. Such optimisations may be achieved with the Propeller but it is necessary to label the shared subroutine return point for both possible subroutine calls -
-[[code]]
+ <nowiki>
 Loop        CALL    #Sub1
             JMP     #Loop
 
@@ -67,4 +67,4 @@ Sub2                              ' Subroutine 2 code here
 
 Sub1_ret
 Sub2_ret   RET
-[[code]]
+</nowiki>

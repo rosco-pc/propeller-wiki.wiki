@@ -10,14 +10,14 @@ Wine will keep it in ~/.wine/drive_c/windows/fonts/
 Gnome/Xwindows location used to be able to use the Gnome file manager to access 'fonts:///', but that no longer works for me (Ubuntu 8.1).
 
 What worked for me was:
-[[code]]
+ <nowiki>
 cd /tmp
 wget --content-disposition http://forums.parallax.com/attachment.php?attachmentid=53903&d=1212437073
 sudo mkdir /usr/share/fonts/truetype/myfonts/
 cd /usr/share/fonts/truetype/myfonts/
 sudo unzip /tmp/Parallax.ttf.zip
 sudo fc-cache -f -v .
-[[code]]
+ /nowiki>
 
 ==Windows== 
 

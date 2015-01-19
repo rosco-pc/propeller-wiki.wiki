@@ -8,7 +8,7 @@ The mechanism used rests upon reversing the LMM code so addresses of LMM Code re
 The original discussion thread on this Reversed LMM concept can be found [http://forums.parallax.com/forums/default.aspx?f=25&m=242762 here]
 
 The main LMM loop of most LMM interpreters had previously used the following code -
-[[code]]
+ <nowiki>
               mov     pc,PAR
 
 Loop          rdlong  Instr,pc
@@ -16,10 +16,10 @@ Loop          rdlong  Instr,pc
 Instr         nop
               jmp     #Loop
 
-[[code]]
+</nowiki>
 
 The LMM Loop for the Reversed LMM interpreter is -
-[[code]]
+ <nowiki>
               mov       pc,PAR
               jmp       #Start
 
@@ -29,4 +29,4 @@ Instr1        nop
 Instr2        nop
 Start         rdlong    Instr1,pc
               djnz      pc,#Instr1
-[[code]]
+</nowiki>

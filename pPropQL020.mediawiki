@@ -59,7 +59,7 @@ Video memory is as the built prototypes only writable but that can be changed to
 
 A Verilog implementation of the above circuits, both condensed into one CPLD could be this one. '''EIOR''' and '''EIOW''' are not implemented due to the lack of pins in the XC9536 used. A XC9572 could be used instead, then the Address/Data MUX could be fitted inside too.
 
-[[code]]
+ <nowiki>
 `timescale 1ns / 1ps
 //////////////////////////////////////////////////////////////////////////////////
 // Company:
@@ -195,7 +195,7 @@ end
 endmodule
 
 
-[[code]]
+ </nowiki>
 
 
 
@@ -217,7 +217,7 @@ As can be seen the data bus changes state some 700 to 800 ns after the assertion
 
 The answering code for this could be something like this:
 
-[[code]]
+ <nowiki>
 DAT
                         org     $0
 
@@ -251,7 +251,7 @@ c2_v_addrh              long    0
 c2_v_data               long    0
 c2_c_MSKADDR            long    $00000f00   ' only 4 kbytes !!!!
 
-[[code]]
+ </nowiki>
 
 
 ==Reset== 
@@ -262,7 +262,7 @@ The reset is handled by one COG and one PIN as output. As the video propeller ac
 
 The following code fragment shows the (wasted) cog. Any COG would do in principle, so it can be devoted to something else afterwards.
 
-[[code]]
+ <nowiki>
 DAT
                         org     $0
 
@@ -279,4 +279,4 @@ c1_c_DIRA               long    1<<RESET           ' RESET
 c1_c_RESET              long    1<<RESET
 c1_v_wait               long    0
 c1_c_80M                long    80_000_000
-[[code]]
+ </nowiki>

@@ -68,7 +68,7 @@ Four I/O streams are provided for -
 '''Prr''' - "Propeller Receive", serial in on RX, P31
 
 These can be defined in the program heading of the Pascal source code -
-[[code]]
+ <nowiki>
 program mypascalfile(input,output,prr,prd);
 var ch : char;
 begin
@@ -79,7 +79,7 @@ begin
   read(prr,ch);
   writeln(prd,'Echo : ', ch );
 end.
-[[code]]
+</nowiki>
 
 The I/O streams can be redefined or redirected by modifying the P4 Virtual Machine.
 

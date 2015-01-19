@@ -28,15 +28,15 @@ You can find it on Parallax's website [http://www.parallax.com/tabid/442/Default
 '''Step 4: Tying it all together'''
 
 Copy the following files to the same folder as the SPIN file you wish to compile:
-[[code]]
+ <nowiki>
 Loader.py
 Propellent.dll
 Propellent.exe
-[[code]]
+</nowiki>
 Edit your SPIN code in your favorite text editor.
 
 Then, through a command line, run the following:
-[[code format="bash"]]
-wine Propellent.exe /compile yourfile.spin /savebinary
 python Loader.py yourfile.binary ­-r
-[[code]]
+ <nowiki>wine Propellent.exe /compile yourfile.spin /savebinary
+python Loader.py yourfile.binary ­-r
+</nowiki>

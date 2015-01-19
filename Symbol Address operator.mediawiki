@@ -7,7 +7,7 @@ cogAddress := @ cogLabel >> 2 - @ cogBaseLabel >> 2
 This will return the address of the cog label ( $000-$1F0 ).
 
 For example, the cog address of 'CogLabel' is $003 in the following example
-[[code]]
+ <nowiki>
 DAT
               org   $000
 
@@ -15,7 +15,7 @@ CogBaseLabel  nop          ' $000
               nop          ' $001
               nop          ' $002
 CogLabel      nop          ' $003
-[[code]]
+</nowiki>
 This is nice to know, but will there be any use?
 Well, an advanced programming style consists of generating your COG machine program "on the fly", or at least thoroughly "parametrize" it using SPIN.
 This has some advantages:

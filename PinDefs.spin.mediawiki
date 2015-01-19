@@ -1,7 +1,7 @@
 '''This is the PinDefs.spin standard.''' //Proposed PinDefs.spin 1.0 Standard.//
 At this point it is uncommitted, and all are invited to make suggestions to how byte configuration should be identified.
 
-[[code]]
+ <nowiki>
 CON
    '' PinDefs.spin configuration file, adjust or overwrite as needed.
 
@@ -129,4 +129,4 @@ CON
    HM55BDO      = -1    ' HM55B Data output
 
 PUB Start
-[[code]]
+ </nowiki>

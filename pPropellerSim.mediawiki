@@ -342,7 +342,7 @@ aligned symbol useful to get the absolute address of a long aligned variable.
 Example Program skeleton to be used when compilation to COG RAM is used
 
 
-[[code]]
+ <nowiki>
 ' starts here
 .section COG cog0
 
@@ -355,7 +355,7 @@ x long 0
 
 
 'ends here
-[[code]]
+ </nowiki>
 
 
 In the case where compilation to HUB memory is desired (not implemented) other
