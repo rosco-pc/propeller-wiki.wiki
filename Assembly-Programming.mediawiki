@@ -25,15 +25,15 @@ Assembly code and shared memory blocks may be split into multiple DAT sections w
 
 References within assembly to DAT variables use the offset within the variable's own DAT section. If this affect is not anticipated, then you could find yourself writing unexpected self-modifying code. The compiler will NOT issue any sort of warning for the following code:
  <nowiki>
-DAT
-    ORG 0
-v1  LONG 0
-v2  LONG 0
-
-DAT
-    ORG 0
-:L  MOV v2,#0     ' This line overwrites the next location in memory with a 0.
-    JMP #:L       ' This line of code is corrupted by the time you get here.
+ DAT
+     ORG 0
+ v1  LONG 0
+ v2  LONG 0 
+ 
+ DAT
+     ORG 0
+ :L  MOV v2,#0     ' This line overwrites the next location in memory with a 0.
+     JMP #:L       ' This line of code is corrupted by the time you get here.
 </nowiki>
 
 
