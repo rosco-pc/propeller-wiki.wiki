@@ -24,22 +24,24 @@ Variables defined using the RES directive should only appear at the end of an as
 Assembly code and shared memory blocks may be split into multiple DAT sections within the same spin file. The address counter for each DAT segment starts where the previous segment stopped (first one starts at 0), unless there is an ORG directive.
 
 References within assembly to DAT variables use the offset within the variable's own DAT section. If this affect is not anticipated, then you could find yourself writing unexpected self-modifying code. The compiler will NOT issue any sort of warning for the following code:
-`DAT`
-    `ORG 0`
-`v1  LONG 0`
-`v2  LONG 0 `
 
-`DAT`
-    `ORG 0`
-`:L  MOV v2,#0     ' This line overwrites the next location in memory with a 0.`
-    `JMP #:L       ' This line of code is corrupted by the time you get here.`
+<pre>
+DAT
+    ORG 0
+v1  LONG 0
+v2  LONG 0
 
+DAT
+    ORG 0
+:L  MOV v2,#0     ' This line overwrites the next location in memory with a 0.
+    JMP #:L       ' This line of code is corrupted by the time you get here.
+</pre>
 
 ==Real programs, step 1: Flashing a LED== 
 
 The following code will flash a LED connected to the pin 16. For that purpose a small two object files program will be used. The file ledflash.spin should look like:
 
- <nowiki>
+<pre>
 VAR
 
   long  cog                           ' This is in hub ram
@@ -93,12 +95,12 @@ pinmask              long    0                      ' pinmask can be changed whe
 time                 res     1                      ' res is used only to create the label, so no code or other variables
                                                     ' except more res can be placed here, because no real space is used
 
-</nowiki>
+</pre>
 
 
 The file ledflash_demo.spin should look like:
 
- <nowiki>
+<pre>
 {
   Step 1 Flash an LED demo program.
   See ledflash.spin for full details.
@@ -119,7 +121,7 @@ PUB start
   led.start(16)              ' Start the led object (pin 16 flashes a VGA led on the demoboard)
 
   repeat   'loop forever more
-</nowiki>
+</pre>
 
 
 
