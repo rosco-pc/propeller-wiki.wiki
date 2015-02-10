@@ -1,5 +1,5 @@
 Tools to help you in developing software for the Propeller chip.
-* <span style="line-height: 1.5;">[http://learn.parallax.com/propeller-c|Parallax Propeller-C] : [https://code.google.com/p/propgcc/|PropellerGCC Googlecode]], </span>[https://sites.google.com/site/propellergcc/|PropellerGCC Googlesite]<span style="line-height: 1.5;">, [https://code.google.com/p/propside/downloads/list|SimpleIDE]</span>
+* [http://learn.parallax.com/propeller-c Parallax Propeller-C] : [https://code.google.com/p/propgcc/ PropellerGCC Googlecode], [https://sites.google.com/site/propellergcc/ PropellerGCC Googlesite], [https://code.google.com/p/propside/downloads/list SimpleIDE]
 * [[Prop Tool|Propeller Tool]] - [[Propeller Tool - Enhancement Requests|Enhancement Requests]
 * [[Debuggers and Emulators|Debuggers, Emulators and Disassmblers ]]
 * [[Bootloaders]]
@@ -10,4 +10,4 @@ Tools to help you in developing software for the Propeller chip.
 * [[PASD|Propeller Assembler Source-code Debugger]]
 * [[Mac and Linux native development|BST, Brads Spin Tool: Mac, Linux and Windows native development]]
 * [[Sphinx|Sphinx and SphinxOS]]: Propeller-based Spin compiler and SphinxOS
-* [[@http://mikronauts.com/software-products/las-largos-lmm-assembler/|LAS]] - Largos Assembler, supports standard PASM and LMM with assembler extensions for easy LMM programming
+* [http://mikronauts.com/software-products/las-largos-lmm-assembler/ LAS] - Largos Assembler, supports standard PASM and LMM with assembler extensions for easy LMM programming
