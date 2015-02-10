@@ -2,32 +2,32 @@
 A byte is an unsigned integer. Unlike a [[LONG|long]] which is signed.
 
 <tt>'''BYTE'''</tt> is used as a keyword in 4 different ways:
-* [BYTE#VAR|In a VAR block]
->> {{BYTE Symbol}}
-* [BYTE#DAT|In a DAT block]
->> {{BYTE <Size> <Data> <,<Size> Data>...}}
-* [BYTE#AddressOffset|In a method]
->> {{BYTE [BaseAddressInBytes]}}
->> {{BYTE [BaseAddressInBytes]}}{{[OffsetInBytes]}}
-* [[BYTE#SymbolOffset|In a method]]
->> {{Symbol.BYTE[OffsetInBytes]}}
+* [[#VAR|In a VAR block]]
+>> <tt>BYTE Symbol</tt>
+* [[#DAT|In a DAT block]]
+>> <tt>BYTE <Size> <Data> <,<Size> Data>...</tt>
+* [#AddressOffset|In a method]
+>> <tt>BYTE [BaseAddressInBytes]</tt>
+>> <tt>BYTE [BaseAddressInBytes]</tt>{{[OffsetInBytes]}}
+* [[#SymbolOffset|In a method]]
+>> <tt>Symbol.BYTE[OffsetInBytes]}}
 [[#VAR]]
-=={{BYTE Symbol <[Count]>}}== 
+==<tt>BYTE Symbol <[Count]></tt>== 
 Declaration of a Spin byte variable. When compiling, Spin groups all the byte declarations together in a block after all the long and word declarations, so you can't count on the order of differently sized variables in memory being as in the source. However, all same sized variables will be in the order you declare them.
 These variables only exist in Hub memory. They will exist at a place past the binary image created by PropTool.
 They are always initialised to zero.
-To access them from assembler, you'd have to pass the address of one to the assembly program through the {{'''[[PAR]]'''}} mechanism and use {{'''RDBYTE'''}}/{{'''WRBYTE'''}}.
+To access them from assembler, you'd have to pass the address of one to the assembly program through the <tt>'''[[PAR]]'''</tt> mechanism and use {{'''RDBYTE'''</tt>/{{'''WRBYTE'''</tt>.
 [[#DAT]]
 =={{BYTE <Size> <Data> <,<Size> Data>...}}== 
-Declare a byte aligned label. Size [{{'''BYTE'''}}|{{'''WORD'''}}|{{'''LONG'''}}] indicates how much space to allocate for that labelled location. Size defaults to {{'''BYTE'''}}. Data will be put into the location modulus the Size field. Layout in memory will reflect the order declared in the source, however differently aligned declarations may result in padding.
-The data exists in [[Hub RAM]], and may be copied to [[Cog RAM]] when starting a [[Cog]]. Spin references will use the original in Hub RAM, Assembler references will use the Cog RAM copy (unless done by reference though {{'''PAR'''}} and {{'''RDBYTE'''}}/{{'''WRBYTE'''}} ).
+Declare a byte aligned label. Size [<tt>'''BYTE'''</tt>|<tt>'''WORD'''</tt>|{{'''LONG'''</tt>] indicates how much space to allocate for that labelled location. Size defaults to {{'''BYTE'''</tt>. Data will be put into the location modulus the Size field. Layout in memory will reflect the order declared in the source, however differently aligned declarations may result in padding.
+The data exists in [[Hub RAM]], and may be copied to [[Cog RAM]] when starting a [[Cog]]. Spin references will use the original in Hub RAM, Assembler references will use the Cog RAM copy (unless done by reference though <tt>'''PAR'''</tt> and <tt>'''RDBYTE'''</tt>/<tt>'''WRBYTE'''</tt> ).
 [[#AddressOffset]]
-=={{BYTE [BaseAddressInBytes]}}== 
-=={{BYTE [BaseAddressInBytes] [OffsetInBytes]}}== 
+==<tt>BYTE [BaseAddressInBytes]</tt>== 
+==<tt>BYTE [BaseAddressInBytes] [OffsetInBytes]</tt>== 
 In spin will read/write to a byte in Hub RAM.
 [[#SymbolOffset]]
-=={{Symbol.BYTE[OffsetInWords]}}== 
-In spin will read/write to a byte in Hub RAM. Symbol may be a long, word or byte variable (although as a byte, it'd be more straightforward to use simple array indexing - {{'''Symbol[Offset]'''}} ).
+==<tt>Symbol.BYTE[OffsetInWords]</tt>== 
+In spin will read/write to a byte in Hub RAM. Symbol may be a long, word or byte variable (although as a byte, it'd be more straightforward to use simple array indexing - <tt>'''Symbol[Offset]'''</tt> ).
 
 ==See also== 
 [[LONG]]
