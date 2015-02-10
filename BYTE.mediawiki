@@ -1,12 +1,12 @@
 =BYTE= 
 A byte is an unsigned integer. Unlike a [[LONG|long]] which is signed.
 
-{{'''BYTE'''}} is used as a keyword in 4 different ways:
-* [[BYTE#VAR|In a VAR block]]
+<tt>'''BYTE'''</tt> is used as a keyword in 4 different ways:
+* [BYTE#VAR|In a VAR block]
 >> {{BYTE Symbol}}
-* [[BYTE#DAT|In a DAT block]]
+* [BYTE#DAT|In a DAT block]
 >> {{BYTE <Size> <Data> <,<Size> Data>...}}
-* [[BYTE#AddressOffset|In a method]]
+* [BYTE#AddressOffset|In a method]
 >> {{BYTE [BaseAddressInBytes]}}
 >> {{BYTE [BaseAddressInBytes]}}{{[OffsetInBytes]}}
 * [[BYTE#SymbolOffset|In a method]]
