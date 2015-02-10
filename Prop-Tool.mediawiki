@@ -24,7 +24,7 @@ Place a flash card in the reader and it'll stop doing it.
 ==Release Notes== 
 This is the contents of the ReadMe.txt that ships with Prop Tool
 
- <nowiki>
+<pre>
 Welcome to the Propeller Tool software for the Propeller microcontroller.
 This file contains information about the Propeller Tool not found elsewhere.
 
@@ -414,3 +414,4 @@ Updated Parallax font to v0.70.
 
 VERSION 0.95
 Initial pre-release.
+</pre>
