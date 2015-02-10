@@ -6,27 +6,32 @@ It is available as a [http://www.parallax.com/downloads/propeller-tool-software 
 This should be fixed in version 1.1 of the Propeller Tool
 
 '''The Problem:''' Sometimes people complain that they have trouble programming the propeller chip. That programming will fail 4 times out of 5 or more. While the programming dialog is still displaying "Loading RAM" or "Verifying RAM", the propeller will restart, loading up whatever happens to be in the EEPROM at the time. The problem happens more frequently with longer programs, so as a program grows over it's development period, it will appear to be a growing problem.
+
 '''The Diagnosis:''' The propeller has a fixed time out. Once programming has begun, it has to be finished in a fixed period of time before the time out resets the chip. If the PC has any delays in execution whilst programming the attempt will fail.
+
 '''The Work Around:''' After you hit F10 or F11 to compiler and program the propeller, do not switch to another program until the propeller has successfully been programmed. e.g. No filling in time with a little browsing. The time taken to switch applications can slow Prop Tool and cause the time out.
 Close down other programs, especially ones that may be doing processing at the same time as Prop Tool.
 
 ===No Disk=== 
 '''The Problem:''' When Prop Tool starts up, it displays an error message with "No Disk " in the title bar.
-[[image:No_Disk.png]]
+[image:No_Disk.png]
+
 '''The Diagnosis:''' This can happen when you have a flashcard reader connected to your PC without a flash card actually inserted.
+
 '''The Work Around:''' You can press the Cancel or Continue buttons, and Prop Tool will launch without further problems.
 Place a flash card in the reader and it'll stop doing it.
 
 ==Release Notes== 
 This is the contents of the ReadMe.txt that ships with Prop Tool
 
+ <nowiki>
 Welcome to the Propeller Tool software for the Propeller microcontroller.
 This file contains information about the Propeller Tool not found elsewhere.
 
 WHERE TO FIND INFORMATION
 Documentation on this product is contained in the Propeller Manual.
 Please visit the Parallax web site periodically to find updated software and documentation.
-[[http://www.parallax.com/downloads?title_1=propeller%20manual|http://www.parallax.com/microcontrollers/propeller]]
+[http://www.parallax.com/downloads?title_1=propeller%20manual http://www.parallax.com/microcontrollers/propeller]
 
 SYSTEM REQUIREMENTS
 Windows 2000 or later
