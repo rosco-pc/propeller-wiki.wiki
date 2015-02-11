@@ -49,8 +49,6 @@ The NTSC safe area has an effective resolution of 160 pixels horizontally. (Safe
 
 ![08_25_2007_10_03_02.jpg](files/08_25_2007_10_03_02.jpg)
 
-
-
 The standard (non artifacted) colors, in the table above, are are in line, at the bottom of the image to the left, and in the strip to the right.
 This artifacting technique does deliver 12 grey scales as well, if a monochrome display is desired. For this to work, the color burst signal must not be present.
 For resolutions above 160 pixels, stable color can be achieved by placing two pixels together that have the same standard Propeller color. This allows for movement and positioning at resolutions above the 160 pixel limit, without having to worry about heavy artifacting having an impact on the display.
