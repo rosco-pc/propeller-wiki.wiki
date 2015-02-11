@@ -1,6 +1,6 @@
 # Playable Games 
 These are mostly games for the Hydra. Many are adaptable for other Propeller boards.
-| ===Game=== | ===Picture=== 
+{| ===Game=== | ===Picture=== 
 (Use external image where possible to save space) | ===Description=== | ===By=== | ===Location=== |
 |----|----|----|----|----|
 | Aliens Invaders | ![Hydra_a_invader.gif](files/http://upload.wikimedia.org/wikipedia/en/2/21/Hydra_a_invader.gif) | A vertically scrolling shoot 'em up | Remi Veilleux | On [Hydra Book](Game Programming for the Propeller Powered Hydra) CD |
@@ -16,4 +16,4 @@ Sound by Eric Moyer | [Dodgy Kong](http://forums.parallax.com/forums/attach.aspx
 | Planetary Defense | ![planet.GIF](files/planet.GIF) | Defend your planet from missiles and aliens by shooting them down | Mpark | Located in [Parallax forums](http://forums.parallax.com/forums/default.aspx?f=33&m=212449) |
 | SpaceWar! | ![ss_spacewar_action.GIF](files/ss_spacewar_action.GIF) | A [Spacewar!](http://en.wikipedia.org/wiki/Spacewar%21) clone | Eric Moyer | First post in the [SpaceWar! thread](http://forums.parallax.com/forums/default.aspx?f=33&m=187691) |
 | Spintris | ![spintris.GIF](files/spintris.GIF) | A 1 or 2 player [Tetris](http://en.wikipedia.org/wiki/Tetris) clone. NTSC and PAL | JT Cook | Located in [Parallax forums](http://forums.parallax.com/forums/default.aspx?f=33&m=228502) |
-| X-Racer | ![Xracer.gif](files/http://upload.wikimedia.org/wikipedia/en/5/50/Xracer.gif) | A car racing game in the style of [Pole Position](http://en.wikipedia.org/wiki/Pole_Position_%28arcade_game%29) | JT Cook | On [Hydra Book](Game Programming for the Propeller Powered Hydra) CD |
+| X-Racer | ![Xracer.gif](files/http://upload.wikimedia.org/wikipedia/en/5/50/Xracer.gif) | A car racing game in the style of [Pole Position](http://en.wikipedia.org/wiki/Pole_Position_%28arcade_game%29) | JT Cook | On [Hydra Book](Game Programming for the Propeller Powered Hydra) CD |}
