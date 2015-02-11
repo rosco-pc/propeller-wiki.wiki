@@ -2,7 +2,7 @@ Here is various information about the Propeller architecture and various boards 
 ----
 
 
-## ![Propeller P8X32 die](PropDieDiagram.jpg)== 
+## ![Propeller P8X32 die](files/PropDieDiagram.jpg)== 
 ##  
 ## Architecture Information 
 The Propeller P8X32 chip is a multicore microcontroller. It has 8 cores, called Cogs, 32k of shared RAM, 32k of ROM, and 32 I/O pins.

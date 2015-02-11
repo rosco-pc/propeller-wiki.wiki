@@ -24,7 +24,7 @@ In the following sections we shall discuss
 
 Someone "doing PWM" will generate some of the signals shown in the following sketch. You notice that they are digital wrt ("with respect to") amplitude. They can also be discrete wrt the time axis. A signal transports information. The information with PWM ("**<span style="color: black; font-family: "Arial","sans-serif"; font-size: 10.0pt; line-height: 115%; mso-ansi-language: EN-US; mso-bidi-font-size: 11.0pt; mso-bidi-language: AR-SA; mso-fareast-font-family: "Times New Roman"; mso-fareast-language: EN-US;">pulse </span>*width modulation*") is coded into the relative length of the pulse wrt the period.
 The <span style="color: black; font-family: "Arial","sans-serif"; font-size: 10.0pt; line-height: 115%; mso-ansi-language: EN-US; mso-bidi-font-size: 11.0pt; mso-bidi-language: AR-SA; mso-fareast-font-family: "Times New Roman"; mso-fareast-language: EN-US;">quotient </span>between both is called *duty cycle*, which is a value between 0 and 100% (or between 0 and 1, when you are using REAL numbers)
-![PWM-A.jpg](PWM-A.jpg)
+![PWM-A.jpg](files/PWM-A.jpg)
 
 This is the definition "by the book". Note the beauty of it: It is not only <span style="color: black; font-family: "Arial","sans-serif"; font-size: 10.0pt; line-height: 115%; mso-ansi-language: EN-US; mso-bidi-font-size: 11.0pt; mso-bidi-language: AR-SA; mso-fareast-font-family: "Times New Roman"; mso-fareast-language: EN-US;">independent </span>of the amplitude, making it immune against typical "noise" effects, but also <span style="color: black; font-family: "Arial","sans-serif"; font-size: 10.0pt; line-height: 115%; mso-ansi-language: EN-US; mso-bidi-font-size: 11.0pt; mso-bidi-language: AR-SA; mso-fareast-font-family: "Times New Roman"; mso-fareast-language: EN-US;">independent </span>of the choice of the period, so avoiding a strict <span style="color: black; font-family: "Arial","sans-serif"; font-size: 10.0pt; line-height: 115%; mso-ansi-language: EN-US; mso-bidi-font-size: 11.0pt; mso-bidi-language: AR-SA; mso-fareast-font-family: "Times New Roman"; mso-fareast-language: EN-US;">synchronization </span>of clock speeds.
 
@@ -200,6 +200,6 @@ In the meantime please refer to some forum-threads, e.g. http://forums.parallax.
 ### Adding a low-pass filter makes a DAC! 
 ----
 
-![PWM-B.jpg](PWM-B.jpg)
+![PWM-B.jpg](files/PWM-B.jpg)
 
 (to be continued...)

@@ -27,7 +27,7 @@ Built-in editor, assembler source files can be loaded, saved, compiled and debug
 ###  
 ### Assembler View 
 
-![pp-man.png](pp-man.png)
+![pp-man.png](files/pp-man.png)
 
 This panel shows the contents of COG 0's memory as disassembled instructions.
 Labels and symbols are used for every memory (in COG's address space) accessing instruction.
@@ -130,7 +130,7 @@ The Compile button is used to compile this source and to load the compiled versi
 into the cog's memory (starting always at address 0).
 The cursor position is shown at the lower left position, starting at 1, 1.
 
-![pp-editor.png](pp-editor.png)
+![pp-editor.png](files/pp-editor.png)
 
 #### **Syntax highlight** 
 
@@ -183,7 +183,7 @@ File menu with ease. The default (fixed) invented extension is '.pasm'.
 This frame provides a rapid way of peeking at the contents of the Hub memory.
 Included functions are load/save the contents to a binary file ('.bin'), search and fill.
 
-![pp-hmd.png](pp-hmd.png)
+![pp-hmd.png](files/pp-hmd.png)
 
 #### **Search** 
 

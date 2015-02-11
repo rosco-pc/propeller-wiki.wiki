@@ -47,7 +47,7 @@ There are two sets of super saturated colors. On some TVs these appear slightly 
 ## **Artifacted Colors** 
 The NTSC safe area has an effective resolution of 160 pixels horizontally. (Safe area, shown as lighter grey background in screen shot below.) Pixels clocked (or sized) faster (or smaller) than this, will produce color artifacts in the display. Older 8bit computers and game systems used this technique to obtain more colors than the video hardware was designed for. On the Propeller, it is possible to get a ~400 color display by placing two standard propeller colors together on a display with a pixel clock equal to 320 pixels, for the NTSC safe area. More color combinations, than the ones shown, are possible, using the high saturation color sets in the artifacting process, and the additional colors, not mapped into the CLUT above.
 
-![08_25_2007_10_03_02.jpg](08_25_2007_10_03_02.jpg)
+![08_25_2007_10_03_02.jpg](files/08_25_2007_10_03_02.jpg)
 
 
 

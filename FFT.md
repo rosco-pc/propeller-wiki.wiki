@@ -3,7 +3,7 @@
 As everybody knows, FFT stands for _F_ast _F_ourier _T_ransform. It is commonly available in some sort or another for most microprocessors, and now the propeller is no exception!. The implementation shown below uses a sine/cosine table, an input buffer (for real and imaginary part) and outputs to the same input buffers.
 Calculations are done using signed integer numbers. Multiplication is done using an unrolled Chip's algorithm with some improvements to make it signed-aware (using the **_sgn** variable). Bit reversal is performed using the convenient **rev** instruction, saving 75% of the time that a normal for/while algorithm will take. The butterfly loops are just standard without surprises, the variables are scaled for better use of the **adds** and **subs** instructions (signed math).
 
-![fftworks_v4_spect.png](fftworks_v4_spect.png)
+![fftworks_v4_spect.png](files/fftworks_v4_spect.png)
 Spectrum of a run, using a base frequency by 5, like the test routine for int_fft.c describes
 
 #### Input 

@@ -10,11 +10,11 @@ This object can operate in one of two modes:
 RCTIME in foreground mode functions much like the Basic Stamp's RCTIME command.
 ## Hardware 
 Build your variable resistance into a circuit such as this:
-![RC circuit (Type I)](rctime_pic1.PNG)
+![RC circuit (Type I)](files/rctime_pic1.PNG)
 RCTIME charges the capacitor to Vdd (the 200 ohm resistor limits the charging current to protect the Propeller's I/O pin) and then measures the time it takes for the capacitor to discharge through the variable resistance to Vdd/2.
 
 You can also wire up the circuit as follows:
-![RC circuit (Type II)](rctime_pic2.PNG)
+![RC circuit (Type II)](files/rctime_pic2.PNG)
 For this second type of circuit, RCTIME first discharges the capacitor and then measures the time for it to charge to Vdd/2.
 
 The first circuit is recommended as it provides slightly higher resolution due to the I/O threshold not being exactly Vdd/2.

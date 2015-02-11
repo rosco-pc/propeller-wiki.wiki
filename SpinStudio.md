@@ -1,6 +1,6 @@
 **The SpinStudio Development System**
 
-**![complete.jpg](http://ucontroller.com/complete.jpg)
+**![complete.jpg](files/http://ucontroller.com/complete.jpg)
 
 The SpinStudio theory:**
 The SpinStudio system is the buffet style development system. Start with a Main Board as your plate, and fill it full of good stuff from the robust selection of peripheral modules. Configure your board your way! Decide for yourself which devices you want to interface with your Propeller.

@@ -8,12 +8,12 @@ A thread at Parallax' forums can be found [here](http://forums.parallax.com/foru
 
 The circuit is shown below:
 
-![vgamemctrl_prop.png](vgamemctrl_prop.png)
+![vgamemctrl_prop.png](files/vgamemctrl_prop.png)
 
 
 CPLD and SRAM
 
-![vgamemctrl_cpld.png](vgamemctrl_cpld.png)
+![vgamemctrl_cpld.png](files/vgamemctrl_cpld.png)
 
 
 The circuit uses 2 CPLD, one XC9572 and one XC9536 because is what I had laying around. If you get a XC95144(XL) or bigger you can fit both parts into the same CPLD.
@@ -25,7 +25,7 @@ Video refresh. The propeller generates synchronism signals for vertical and hori
 
 The memory waveform explaining this interleaved process is shown below. Here the simulator and test-bench signals are shown. The software used is Xilinx WebISE 10.1 but newer or older versions work as well.
 
-![sim_9572.png](sim_9572.png)
+![sim_9572.png](files/sim_9572.png)
 
 A logic analyzer hooked to the memory and clock signals show the following.
 
@@ -39,8 +39,8 @@ The actual board has been done as a single side PCB with few bridges. The photo 
 
 Fully built circuit can be seen here
 
-![vgamemctrl_bot.jpg](vgamemctrl_bot.jpg)
-![vgamemctrl_top.jpg](vgamemctrl_top.jpg)
+![vgamemctrl_bot.jpg](files/vgamemctrl_bot.jpg)
+![vgamemctrl_top.jpg](files/vgamemctrl_top.jpg)
 
 
 The Code inside the XC9572 is shown below (Verilog), it is fixed for 640x480 i.e. 307200 pixels.

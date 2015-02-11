@@ -40,4 +40,4 @@ Other notable enhancements in recent releases are as follows:
 
 
 Here is a picture of Catalina being used from within **Code::Blocks**:
-![Catalina_CodeBlocks.png](Catalina_CodeBlocks.png)
+![Catalina_CodeBlocks.png](files/Catalina_CodeBlocks.png)

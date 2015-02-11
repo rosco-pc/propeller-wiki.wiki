@@ -44,4 +44,4 @@ The first TODO list as of January 5th 2010:
 
 **Proposed Hub Memory Layout v0.010 1Feb2010 by Cluso99**
 
-![attach.aspx?a=39063](http://forums.parallax.com/forums/attach.aspx?a=39063)
+![attach.aspx?a=39063](files/http://forums.parallax.com/forums/attach.aspx?a=39063)

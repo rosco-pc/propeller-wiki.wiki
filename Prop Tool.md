@@ -12,7 +12,7 @@ Close down other programs, especially ones that may be doing processing at the s
 
 ### No Disk 
 **The Problem:** When Prop Tool starts up, it displays an error message with "No Disk " in the title bar.
-![No_Disk.png](No_Disk.png)
+![No_Disk.png](files/No_Disk.png)
 **The Diagnosis:** This can happen when you have a flashcard reader connected to your PC without a flash card actually inserted.
 **The Work Around:** You can press the Cancel or Continue buttons, and Prop Tool will launch without further problems.
 Place a flash card in the reader and it'll stop doing it.

@@ -18,5 +18,5 @@ Parallax Propeller as boot device and slow text video interface (for testing and
 
 The 5 V MC68040 is interfaced to 5V memory and to a 5V tolerant CPLD. The CPLD runs all the glue logic and decoding needed to map memory and to guaranty fast memory access. The '040 does not have dynamic bus sizer thus a extra FPGA (the video controller) will act as one. Level shifting is only needed for the propeller, connected to the FPGA and the SD cand also connected to the FPGA.
 
-![(Partial) Render of version i2 (sent to manufacturing)](MC68040_revi2.png)
+![(Partial) Render of version i2 (sent to manufacturing)](files/MC68040_revi2.png)
 The design show above has been sent for manufacturing and 4 prototypes have been made. Currently waiting for the 040s to arrive. The glue-logic has been partially written (Verilog) and tested.

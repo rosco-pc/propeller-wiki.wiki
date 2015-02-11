@@ -15,7 +15,7 @@ The EPROM that existed in the pPropQL has been left out, so booting and loading 
 A discussion of this board can be found [here](http://forums.parallax.com/forums/default.aspx?f=25&m=345196).
 
 
-![pPropQL020 Prototype pPropQL020 with 2 MB SRAM soldered](pPropQL020_proto1.jpg)
+![pPropQL020 Prototype pPropQL020 with 2 MB SRAM soldered](files/pPropQL020_proto1.jpg)
 
 ## Hardware description 
 
@@ -39,19 +39,19 @@ In a 32 bit port, like the SRAM here, all byte strobes are used.
 | **NWE0** | D31..D24 | !((SIZ1 & A1 & !RW & !NDS) | (!SIZ1 & !SIZ0 & !RW & !NDS) | (A0 & A1 & !RW & !NDS) | (SIZ1 & SIZ0 & A0 & !RW & !NDS)) |
 
 
-![Control signal's relationship for the '020](EC020_read32.png)
+![Control signal's relationship for the '020](files/EC020_read32.png)
 
 The QL uses only **IPL2** as interrupt input and asserts the **NVMA** input in the MC68008 for autovector interrupts. On the MC68020 this **NVMA** signal does not exist but an **NAVEC** input for auto-vector interrupt recognition is provided. This signal is asserted when the function code outputs (**FC2** to **FC0**) signal an interrupt acknowledge cycle.
 
-![ppropql020_U10.png](ppropql020_U10.png)
+![ppropql020_U10.png](files/ppropql020_U10.png)
 
 The DSACK generator for **DSACK0**..**1** uses a pair of cascaded shift registers. **HL** is asserted three cycles after **NAS** when **NSLOW** is also asserted and thus the BUS cycle is not terminated by a 32-bit port access (i.e. both **DSACK0** and **DSACK1** are asserted before S4). This signal handles the address mux, contained in U14. After one of the IO strobes is asserted at least 50 ns pass before the propeller reads the low address byte so 3 wait states are needed as a minimum. After this read there is place for 2 or 3 more propeller instructions before the high address byte can be read. As the low address byte has to be masked and shifted this does not pose a problem. (See the logic analyzer's traces below).
 
-![ppropql020_dack.png](ppropql020_dack.png)
+![ppropql020_dack.png](files/ppropql020_dack.png)
 
 Memory decoding is done with simple 3-to-8 decoders and some gates
 
-![propql020_memdecode.png](propql020_memdecode.png)
+![propql020_memdecode.png](files/propql020_memdecode.png)
 
 The memory map used here is similar to the QL's except for the fact that the SRAM is mapped to the addresses 0x20_0000 to 0x5F_FFFF, 4 MBytes.
 
@@ -212,11 +212,11 @@ Upon assertion of the strobe signal the propeller decodes the address and perfor
 
 The following logic analyzers' trace show the state of various signals when NIOR is asserted. **PA0**..**7** are the multiplexed addresses and **D24**..**31** are the lowest significant bits of the data bus used for 8 bit transfers.
 
-![propql020_la_nior.png](propql020_la_nior.png)
+![propql020_la_nior.png](files/propql020_la_nior.png)
 
 The assertion of **NVIDEOW** proceeds in a similar manner.
 
-![ppropql020_la_videow.png](ppropql020_la_videow.png)
+![ppropql020_la_videow.png](files/ppropql020_la_videow.png)
 
 As can be seen the data bus changes state some 700 to 800 ns after the assertion of **NIOR**/**NVIDEOW**. As the data is latched on the rising edge of **NDS** (or'd to **NIOx**/**NVIDEO**) there is enough time. All this examples were done @ 8 MHz.
 
@@ -266,7 +266,7 @@ c2_c_MSKADDR            long    $00000f00   ' only 4 kbytes !!!!
 
 The reset is handled by one COG and one PIN as output. As the video propeller acts as boot ROM, it answers the **NPROMCS** signal. After reset the stack pointer and the reset vector are fetched and execution starts at that address (0x0000_0010 in this case).
 
-![ppropql020_la_reset.png](ppropql020_la_reset.png)
+![ppropql020_la_reset.png](files/ppropql020_la_reset.png)
 
 The following code fragment shows the (wasted) cog. Any COG would do in principle, so it can be devoted to something else afterwards.
 
