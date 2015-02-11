@@ -1,7 +1,7 @@
 # Playable Games 
 These are mostly games for the Hydra. Many are adaptable for other Propeller boards.
 
-| ===Game=== | ===Picture=== (Use external image where possible to save space) | ===Description=== | ===By=== | ===Location=== |
+| Game| Picture | Description| By| Location|
 | --- | --- | --- | --- | ---- |
 | Aliens Invaders | ![Hydra_a_invader.gif](files/http://upload.wikimedia.org/wikipedia/en/2/21/Hydra_a_invader.gif) | A vertically scrolling shoot 'em up | Remi Veilleux | On [Hydra Book](Game Programming for the Propeller Powered Hydra) CD 
 | Ball Buster | ![ballbuster.gif](files/ballbuster.gif) | A [Breakout](http://en.wikipedia.org/wiki/Breakout) clone | JT Cook | On [Hydra Book](Game Programming for the Propeller Powered Hydra) CD 
