@@ -1,9 +1,0 @@
-=Where in the World...= 
-==...are Propeller Users?== 
-The Propeller Wiki [http://propeller.wikispaces.com/space/stats/overview stats] give an indication of where visitors to this site are from are from.
-There is a [http://www.frappr.com/?a=constellation_map&mapid=137440632850 Propeller Head Map] where lots of people from the [[@http://forums.parallax.com/forumdisplay.php/65-Propeller-1-Multicore-Microcontroller|Propeller Chip Forum]] have marked their location. You can add your own pin if you like.
-
-==...is Parallax Inc?== 
-[[@http://maps.google.com/maps?f=q&hl=en&geocode=&time=&date=&ttype=&q=599+Menlo+Drive&sll=38.829612,-121.28379&sspn=0.092806,0.154495&ie=UTF8&ll=38.822591,-121.289062&spn=145.584249,316.40625&t=h&z=2&iwloc=addr&om=1|599 Menlo Drive]]
-Rocklin, California 95765
-USA

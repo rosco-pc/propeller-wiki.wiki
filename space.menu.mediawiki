@@ -1,7 +1,0 @@
-[[home|Home]]
-[[Software]]
-[[Development Tools]]
-[[Hardware]]
-[[interface|Interfacing]]
-[[Released Projects]]
-[[Editing the Wiki]]
