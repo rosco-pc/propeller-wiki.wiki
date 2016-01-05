@@ -9,7 +9,8 @@ Data is sent to the video hardware using a **WAITVID palette,pixels** instructio
 |----|----|----|----|
 | Don't care | Don't care | Color 1 | Color 0 |
 
-**data** is a long containing 32 single bit pixels. The color displayed is looked up from the palette. The least significant bit is displayed first.
+**data** is a long containing 32 single bit pixels. The color displayed is looked up from the palette.
+The least significant bit is displayed first.
 
 ## 4 Color Mode 
 Using this mode a program can display 4 colors per 16 horizontal pixels.
