@@ -1,7 +1,7 @@
 # Colors 
-For the VGA output the number of colors is simply hardwired to 64 colors, (2 bit per base color red, green and blue, six bits in total).
-But for [composite video](http://en.wikipedia.org/wiki/Composite_video) the situation is much more complex, and depends for a large part on the software driver.
-Not all drivers are available for both [PAL](http://en.wikipedia.org/wiki/PAL) and [NTSC](http://en.wikipedia.org/wiki/NTSC), and at the moment there are no TV drivers available for the French/Russian [SECAM](http://en.wikipedia.org/wiki/SECAM) system.
+For the VGA output the number of colors is simply hardwired to 64 colors (2 bits per base color red, green and blue, six bits in total).
+But for [composite video](http://en.wikipedia.org/wiki/Composite_video) the situation is much more complex and depends on the software driver.
+Not all drivers are available for both [PAL](http://en.wikipedia.org/wiki/PAL) and [NTSC](http://en.wikipedia.org/wiki/NTSC) and at the moment there are no TV drivers available for the French/Russian [SECAM](http://en.wikipedia.org/wiki/SECAM) system.
 
 In the standard propeller video configuration (e.g. The Hydra), for NTSC:
 * The hydra can produce 16 hues. Each hue can have 4 levels of brightness. = 64 colors.
@@ -49,9 +49,9 @@ The NTSC safe area has an effective resolution of 160 pixels horizontally. (Safe
 
 ![08_25_2007_10_03_02.jpg](files/08_25_2007_10_03_02.jpg)
 
-The standard (non artifacted) colors, in the table above, are are in line, at the bottom of the image to the left, and in the strip to the right.
+The standard (non artifacted) colors in the table above are in line at the bottom of the image to the left, and in the strip to the right.
 This artifacting technique does deliver 12 grey scales as well, if a monochrome display is desired. For this to work, the color burst signal must not be present.
-For resolutions above 160 pixels, stable color can be achieved by placing two pixels together that have the same standard Propeller color. This allows for movement and positioning at resolutions above the 160 pixel limit, without having to worry about heavy artifacting having an impact on the display.
+For resolutions above 160 pixels, stable color can be achieved by placing two pixels together that have the same standard Propeller color. This allows for movement and positioning at resolutions above the 160 pixel limit without having to worry about heavy artifacting having an impact on the display.
 It is important that the left over scan be a multiple of the pixel clock for the above techniques to work.
 ##  
 ## **Color Timing** 
