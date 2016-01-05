@@ -1,7 +1,7 @@
 ## Various Examples
 
 
-#### Simple "BLINK" code on `P0` -- assumes a `5 MHz` crystal and `80 MHz` operation
+##### Simple "BLINK" code on `P0` -- assumes a `5 MHz` crystal and `80 MHz` operation
 
     CON
         _CLKMODE = xtal2 + pll16x
