@@ -46,6 +46,8 @@ With processor architectures which include a hardware or software stack it is po
 
 Any arbitrary return from a subroutine must be implemented as a `**JMP**` to the `**RET**` instruction. Simply inserting `**RET**` instructions within a subroutine will not have the desired effect and will cause incorrect operation of the Cog program if executed.
 
+Note, an indirect jump (e.g. **jmp label_ret**) can be used to avoid having to jump to the end of the subroutine.
+
 ## Shared Subroutine Return Points 
 It is fairly common to have subroutines which call another before returning themselves -
 ```
