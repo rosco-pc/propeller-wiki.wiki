@@ -12,9 +12,7 @@
 
         dira[0] := 1
 
-        repeat                          ' could be optimized more but we're going for simplicity
-            outa[0] := 1
-            waitcnt(cnt + 40_000_000)
-            outa[0] := 0
+        repeat
+            !outa[0]
             waitcnt(cnt + 40_000_000)
 
