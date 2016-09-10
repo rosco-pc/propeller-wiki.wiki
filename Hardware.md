@@ -5,15 +5,15 @@ Here is various information about the Propeller architecture and various boards 
 ## ![Propeller P8X32 die](files/PropDieDiagram.jpg)== 
 ##  
 ## Architecture Information 
-The Propeller P8X32 chip is a multicore microcontroller. It has 8 cores, called Cogs, 32k of shared RAM, 32k of ROM, and 32 I/O pins.
-The Cogs each have their own local memory, and share access to the 32k Hub memory. They also share access to the 32 I/O pins. They, also, each have their own pair of user configurable counters with PLLs and a Video Generator that aids in driving either NTSC/PAL or VGA video outputs.
-[Hub RAM](Hub RAM) - 32K Ram shared by the Cogs
-[Cog RAM](Cog RAM) - 512 Longs local memory per Cog
-[Oscillator](Oscillator) - Options and Over-Clocking
-[Interrupts](Interrupts) - Handling 'external signal events'
-[Video Generator](Video Generator) - Output Video signals
-[Propeller Data Sheet v1.4 PDF](http://www.parallax.com/sites/default/files/downloads/P8X32A-Propeller-Datasheet-v1.4.0_0.pdf)
-[Propeller Application Notes](http://www.parallax.com/downloads?title_1=an0)
+The Propeller P8X32 chip is a multicore microcontroller. It has 8 cores, called Cogs, 32k of shared RAM, 32k of ROM, and 32 I/O pins. 
+The Cogs each have their own local memory, and share access to the 32k Hub memory. They also share access to the 32 I/O pins. They, also, each have their own pair of user configurable counters with PLLs and a Video Generator that aids in driving either NTSC/PAL or VGA video outputs. 
+* [Hub RAM](Hub RAM) - 32K Ram shared by the Cogs
+* [Cog RAM](Cog RAM) - 512 Longs local memory per Cog
+* [Oscillator](Oscillator) - Options and Over-Clocking
+* [Interrupts](Interrupts) - Handling 'external signal events'
+* [Video Generator](Video Generator) - Output Video signals
+* [Propeller Data Sheet v1.4 PDF](http://www.parallax.com/sites/default/files/downloads/P8X32A-Propeller-Datasheet-v1.4.0_0.pdf)
+* [Propeller Application Notes](http://www.parallax.com/downloads?title_1=an0)
 ##  
 
 
