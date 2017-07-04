@@ -15,7 +15,7 @@ A bunch of information about programming the Propeller.
 * [[Programming in Forth|Programming in Forth]]
 * [[Download Protocol|Download Protocol]]
 * [[Converting Text Output Display Type|Converting Text Output Display Type]] from VGA_text to TV_text and vice versa.
-* [[Managing Concurrency|Managing Concurrency) (inter COG communications]]
+* [[Managing Concurrency|Managing Concurrency]] (inter COG communications)
 * [[Large Memory Model|Large Memory Model]]
 
 ## Spin: 
@@ -42,6 +42,6 @@ A bunch of information about programming the Propeller.
 * [[Large Memory Model|Large Memory Model]]
 * [LAS](http://mikronauts.com/software-products/las-largos-lmm-assembler/) - Largos Assembler, supports standard PASM and LMM with assembler extensions for easy LMM programming
 * [[BYTE|BYTE]], [[LONG|LONG]], [[WORD|WORD]]
-* [[MATH|MATH) (binary, BCD, integer, fixed and floating point]] on the propeller
+* [[MATH|MATH]] (binary, BCD, integer, fixed and floating point) on the propeller
 * [2's complement create it calculate with it](http://academic.evergreen.edu/projects/biophysics/technotes/program/2s_comp.htm#calculate)
 * [[FFT|FFT]] in propeller assembler
