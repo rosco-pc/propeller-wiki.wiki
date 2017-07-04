@@ -138,5 +138,5 @@ PUB start
 
 ## See Also 
 
-[Assembler Subroutines](Assembler Subroutines)
-[Common Assembler Bugs](Common Assembler Bugs)
+[[Assembler Subroutines]]
+[[Common Assembler Bugs]]
