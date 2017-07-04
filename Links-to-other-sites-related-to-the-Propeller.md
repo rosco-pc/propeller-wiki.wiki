@@ -20,7 +20,7 @@ A list of useful and interesting sites related to the Propeller (in Alphabetical
 
 [SpinStudio](http://ucontroller.com/) - A plug together construction set for Propeller electronics
 
-[ TinyMicros wiki](http://tinymicros.com/wiki/Parallax_Propeller) - assorted tips and tricks for the Propeller chip
+[TinyMicros wiki](http://tinymicros.com/wiki/Parallax_Propeller) - assorted tips and tricks for the Propeller chip
 
 [TOMIG](http://www.orrtech.net/tomig) - The Orrville Microcontroller Interest Group
 

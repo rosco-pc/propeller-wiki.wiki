@@ -1,9 +1,9 @@
 # Graphics Drivers 
 ## Tiles and Sprites drivers 
-| **Driver name** | **Location** | **Resolution (WxH)** | **Tiles** | **Sprites** | **[Color](Colors) [Palette](Palette Mode)** | **[Cogs](Propeller Lingo#cog)** | **Source files** |
+| **Driver name** | **Location** | **Resolution (WxH)** | **Tiles** | **Sprites** | **[[Color|Colors]] [[Palette|Palette Mode]]** | **[[Cogs|Propeller Lingo#cog]]** | **Source files** |
 |----|----|----|----|----|----|----|----|
-| COP | On [Hydra Book](Game Programming for the Propeller Powered Hydra) CD |   |   |   |   |   | cop_drv_010.spin |
-| [DK](DK Graphics Driver) | As part of latest [Dodgy Kong zip](http://forums.parallax.com/forums/attach.aspx?a=14566) | 256x224 | 32x28 map
+| COP | On [[Hydra Book|Game Programming for the Propeller Powered Hydra]] CD |   |   |   |   |   | cop_drv_010.spin |
+| [[DK|DK Graphics Driver) | As part of latest [Dodgy Kong zip](http://forums.parallax.com/forums/attach.aspx?a=14566]] | 256x224 | 32x28 map
 ----
 8x8 pixels/tile | 34 total
 ----
@@ -13,7 +13,7 @@ Number per line depends on cogs used
 ----
 4 colors per individual sprite | 3+ | sw_dk_gfx_renderer_015.spin
 sw_dk_tv_drv_022.spin |
-| HEL | On [Hydra Book](Game Programming for the Propeller Powered Hydra) CD | 160x192? | 10x12 map
+| HEL | On [[Hydra Book|Game Programming for the Propeller Powered Hydra]] CD | 160x192? | 10x12 map
 ----
 16x16 pixels/tile
 ----
@@ -27,7 +27,7 @@ Sprites share palettes of tiles they overlap with | 1 | HEL_GFX_ENGINE_050.spin 
 | JLC Spectrum | [Parallax Hydra forum](http://forums.parallax.com/forums/default.aspx?f=33&m=190254&g=190268#m190268) | 256x192 | 32x24 map
 ----
 8x8 tiles | No sprites. | 2 colors per individual tile chosen from a palette of 16 plus flashing colors. | 1? | JLC_Spectrum_TV_010.spin |
-| REM | On [Hydra Book](Game Programming for the Propeller Powered Hydra) CD |   |   |   |   |   | rem_gfx_engine_017.spin
+| REM | On [[Hydra Book|Game Programming for the Propeller Powered Hydra]] CD |   |   |   |   |   | rem_gfx_engine_017.spin
 rem_tv_017.spin |
 | VGA Learning Driver | [Propeller forum](http://forums.parallax.com/forums/default.aspx?f=25&m=247936) | 640x480 | N/A | N/A | 64 color (4 color / 16pixel mode) | 1 | VGA Learn.spin |
 | NTSC Tutorial | [Hydra forum](http://forums.parallax.com/forums/default.aspx?f=33&m=277812) | 188x244 | N/A | N/A | N/A | 1 | BAM_50_Line_Driver_01.spin |

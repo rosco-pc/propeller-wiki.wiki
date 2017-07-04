@@ -4,7 +4,7 @@ When programming for the Propeller it's useful to know the output pin and crysta
 
 If you have the details for another board please add it. If the pins are identical to one of the dev boards already listed, then don't use another column, just add the name of the board in the heading of the existing column.
 
-|   | [Hydra](HYDRA Game Console) | [Hybrid](http://www.propgfx.co.uk/Hybrid/Docs/Hybrid_Development_System_Manual.pdf) | **Protoboard** | [Demoboard](Propeller Demo Board) | [SpinStudio](SpinStudio) | [Boss Board](http://www.gadgetgangster.com/bossboard) | [Propeller Prof. Dev. Board ](http://www.parallax.com/Store/Microcontrollers/PropellerDevelopmentBoards/tabid/514/CategoryID/73/List/0/Level/a/ProductID/515/Default.aspx?SortField=ProductName%2cProductName) | [Chameleon](http://www.chameleon-dev.com) |   |
+|   | [[Hydra|HYDRA Game Console]] | [Hybrid](http://www.propgfx.co.uk/Hybrid/Docs/Hybrid_Development_System_Manual.pdf) | **Protoboard** | [[Demoboard|Propeller Demo Board]] | [[SpinStudio|SpinStudio]] | [Boss Board](http://www.gadgetgangster.com/bossboard) | [Propeller Prof. Dev. Board ](http://www.parallax.com/Store/Microcontrollers/PropellerDevelopmentBoards/tabid/514/CategoryID/73/List/0/Level/a/ProductID/515/Default.aspx?SortField=ProductName%2cProductName) | [Chameleon](http://www.chameleon-dev.com) |   |
 |----|----|----|----|----|----|----|----|----|----|
 | **XTAL** | 10 MHz | 6 MHz | 5MHz | 5MHz | 5MHz | G11 - G13 | 5 Mhz (removable) | 5 MHz |   |
 | **P0** | Debug LED | Debug LED | Available | Available | Socket A Pin 0 | M3 | Available | Expansion Port (0) |   |
@@ -35,7 +35,7 @@ If you have the details for another board please add it. If the pins are identic
 | **P25** | Video Out | Video Out | *Mouse Clock I/O | Mouse Clock I/O | Socket D Pin 1 | GHJ9 | Available | Status LED |   |
 | **P26** | Video Out | Video Out | *Keyboard Data I/O | Keyboard Data I/O | Socket D Pin 2 | GHJ8 | Available | Keyboard Data |   |
 | **P27** | Video Out MSB | Video Out MSB | *Keyboard Clock I/O | Keyboard Clock I/O | Socket D Pin 3 | GHJ7 | Available | Keyboard Clk |   |
-|   | [Hydra](HYDRA Game Console) | [Hybrid](http://www.propgfx.co.uk/Hybrid/Docs/Hybrid_Development_System_Manual.pdf) | **Protoboard** | [Demoboard](Propeller Demo Board) | [SpinStudio](SpinStudio) | [Boss Board](http://www.gadgetgangster.com/bossboard) | [Propeller Prof. Dev. Board](http://www.parallax.com/Store/Microcontrollers/PropellerDevelopmentBoards/tabid/514/CategoryID/73/List/0/Level/a/ProductID/515/Default.aspx?SortField=ProductName%2cProductName) |   |   |
+|   | [[Hydra|HYDRA Game Console]] | [Hybrid](http://www.propgfx.co.uk/Hybrid/Docs/Hybrid_Development_System_Manual.pdf) | **Protoboard** | [[Demoboard|Propeller Demo Board]] | [[SpinStudio|SpinStudio]] | [Boss Board](http://www.gadgetgangster.com/bossboard) | [Propeller Prof. Dev. Board](http://www.parallax.com/Store/Microcontrollers/PropellerDevelopmentBoards/tabid/514/CategoryID/73/List/0/Level/a/ProductID/515/Default.aspx?SortField=ProductName%2cProductName) |   |   |
 
 ## Same for all boards: 
 | **P28** | EEPROM Clk |

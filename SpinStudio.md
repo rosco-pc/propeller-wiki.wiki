@@ -1,6 +1,6 @@
 **The SpinStudio Development System**
 
-**![complete.jpg](files/http://ucontroller.com/complete.jpg)
+**![complete.jpg](http://ucontroller.com/complete.jpg)
 
 The SpinStudio theory:**
 The SpinStudio system is the buffet style development system. Start with a Main Board as your plate, and fill it full of good stuff from the robust selection of peripheral modules. Configure your board your way! Decide for yourself which devices you want to interface with your Propeller.
@@ -64,6 +64,6 @@ Modifications to Parallax's ProtoBoard can be made so that SpinStudio modules wi
 SpinStudio can be purchased directly through the [uController.com](http://ucontroller.com/) website. Also find useful Reference material and Tutorials on the [Tutorials](http://ucontroller.com/indextutorials.html) page of the same site.
 
 Or contact Brian Meade directly by any of the following means:
-* Email to - [Brian@uController.com](mailto:Brian@uController.com)
+* Email to - [[Brian@uController.com|mailto:Brian@uController.com]]
 * Private message to parts-man73 on [Ignite Automation's Forums](http://www.igniteautomation.com/forums/index.php)
 * Private message to parts-man73 on [Parallax's Forums](http://forums.parallax.com/forums/default.aspx?f=25)

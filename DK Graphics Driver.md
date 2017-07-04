@@ -1,4 +1,4 @@
-The DK [Graphics Driver](graphics drivers) was written specifically for the game Dodgy Kong. However there is no reason why it may not be extracted and used to power other games.
+The DK [[Graphics Driver|graphics drivers]] was written specifically for the game Dodgy Kong. However there is no reason why it may not be extracted and used to power other games.
 ### Specs 
 | Screen Resolution (WxH) | 256x224 |
 |----|----|

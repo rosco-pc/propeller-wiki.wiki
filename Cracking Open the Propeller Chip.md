@@ -35,4 +35,4 @@ The full source code for INTERPRETER, BOOTER, and RUNNER was released by Chip [h
 
 ### Original Copy of this Page 
 
-This page has been updated to reflect the release of the interprter source code, the original page discussing possible approaches and useful help can be found at the link here : [Original Page](Cracking Open the Propeller - Original Page)
+This page has been updated to reflect the release of the interprter source code, the original page discussing possible approaches and useful help can be found at the link here : [[Original Page|Cracking Open the Propeller - Original Page]]

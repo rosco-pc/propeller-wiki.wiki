@@ -1,5 +1,5 @@
 # Prop Magazine - June 2008 
-last issue: [May 2008](PropMag-2008-05)
+last issue: [[May 2008|PropMag-2008-05]]
 ## Ramblings by the editor 
 
 Welcome to the 5th edition of Prop Magazine. Everyone is welcome to create new sections and add new links.; there is no need to login to or register do so.

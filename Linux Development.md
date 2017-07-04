@@ -1,4 +1,4 @@
-This is a mirror of Spork Frog's excellent instructions, originally published on the [Propeller Forum](http://forums.parallax.com/forums/default.aspx?f=25&m=271263) A new set up updated instructions can be found [here](Mac and Linux native development)
+This is a mirror of Spork Frog's excellent instructions, originally published on the [[Propeller Forum](http://forums.parallax.com/forums/default.aspx?f=25&m=271263) A new set up updated instructions can be found [here|Mac and Linux native development]]
 
 # **Developing with the Parallax Propeller Microcontroller under Linux-­Based Operating Systems** 
 A step-­by­-step guide

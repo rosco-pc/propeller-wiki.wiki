@@ -1,5 +1,5 @@
 # Prop Magazine - March 2008 
-Next issue [April 2008](PropMag-2008-04)
+Next issue [[April 2008|PropMag-2008-04]]
 
 The Prop Magazine, with many thanks to the work put in by Fred Hawkins.
 

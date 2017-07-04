@@ -1,5 +1,5 @@
 # NTSC Palette Mode 
-The propeller's build in video hardware is designed for displaying graphics in [2 color mode](Palette Mode#the 2 color mode) or [4 color mode](Palette Mode#the 4 color mode) NTSC.
+The propeller's build in video hardware is designed for displaying graphics in [[2 color mode](Palette Mode#the 2 color mode) or [4 color mode|Palette Mode#the 4 color mode]] NTSC.
 
 ## 2 Color Mode 
 Using this mode a program can display 2 colors per 32 horizontal pixels.
@@ -23,7 +23,7 @@ Data is sent to the video hardware using a **WAITVID palette,pixels** instructio
 **pixels** is a long containing 16 two-bit pixels. The color displayed is looked up from the palette. The least significant bit-pair is displayed first.
 
 ## Hi-Color Mode 
-This is a trick used for a mode that can display all [86 colors](Colors) on any pixel. The VCFG register is set up for a 4 color mode, but the VSCL register is set up such that it only outputs 4 pixels per WAITVID. Data is then sent to the video hardware using a **WAITVID palette,#%%3210** instruction. So each of the 4 pixels will always display one of the 4 palette colors. This means that we can just set the palette to the 4 colors we want to display in order.
+This is a trick used for a mode that can display all [[86 colors|Colors]] on any pixel. The VCFG register is set up for a 4 color mode, but the VSCL register is set up such that it only outputs 4 pixels per WAITVID. Data is then sent to the video hardware using a **WAITVID palette,#%%3210** instruction. So each of the 4 pixels will always display one of the 4 palette colors. This means that we can just set the palette to the 4 colors we want to display in order.
 
     To display 4 pixels of black ($02), white ($06), yellow ($5D) and blue ($FB):
     WAITVID colors, #%%3210

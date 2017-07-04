@@ -94,7 +94,7 @@ The filesystem described in the headers of OMU closely resembles this, so minimu
 
 ### Drivers 
 
-The most important part for propeller users is probably the interface between the propeller and a third processor. the hardware interface, level shifting and so on has been described in the [pPropQL](pPropQL) and [pPropQL020](pPropQL020) pages. Basically the propellers act as memory mapped devices, with an address space, a data bus and read/write strobe signals that are asserted when the devices needs to be read or written.
+The most important part for propeller users is probably the interface between the propeller and a third processor. the hardware interface, level shifting and so on has been described in the [[pPropQL|pPropQL]] and [[pPropQL020|pPropQL020]] pages. Basically the propellers act as memory mapped devices, with an address space, a data bus and read/write strobe signals that are asserted when the devices needs to be read or written.
 
 On the propeller side and depending on the number of peripherals one or more COGs can listen to this strobe signals and act accordingly.
 

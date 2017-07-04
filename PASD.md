@@ -21,4 +21,4 @@ The total Propeller resource footprint of the PASD suite is:
 All remaining Propeller resources (cogs, RAM, pins) are fully usable.
 PASD presently supports debugging code in only one COG at a time.
 
-![PASD.PNG](files/PASD.PNG)
+![PASD](files/PASD.PNG)

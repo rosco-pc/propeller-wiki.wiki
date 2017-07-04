@@ -1,7 +1,7 @@
 # Hub RAM 
-Hub RAM is the primary memory of the Propeller chip. It is entirely separate from [Cog RAM](Cog RAM).
+Hub RAM is the primary memory of the Propeller chip. It is entirely separate from [[Cog RAM|Cog RAM]].
 
-A program running in a Cog (whether a user program or the Propeller Spin Interpreter) has access to the Hub RAM through the use of `RDLONG`, `RDWORD`, `RDBYTE`, `WRLONG`, `WRWORD` and `WRBYTE` instructions. The design of the Propeller is such that all of these instructions are 'atomic', which means that they will always complete in full, never partially, and if two Cogs do write to the same Hub RAM location, the value placed will be that of the last written. The value placed will never be a mix of what both Cogs attempted to write. Use of [Locks](Locks) can be used to prevent non-atomic access to larger areas of Hub RAM.
+A program running in a Cog (whether a user program or the Propeller Spin Interpreter) has access to the Hub RAM through the use of `RDLONG`, `RDWORD`, `RDBYTE`, `WRLONG`, `WRWORD` and `WRBYTE` instructions. The design of the Propeller is such that all of these instructions are 'atomic', which means that they will always complete in full, never partially, and if two Cogs do write to the same Hub RAM location, the value placed will be that of the last written. The value placed will never be a mix of what both Cogs attempted to write. Use of [[Locks|Locks]] can be used to prevent non-atomic access to larger areas of Hub RAM.
 
 The Hub RAM may be considered to be `32K x 8 bits`, `16K x 16 bits`, `8K x 32 bits` or in any combination as circumstances dictate. To use `RDLONG` and `WRLONG` within a Cog, the address must be on a long boundary (the two `LSB's` must be zero). To use `RDWORD` and `WRWORD` the address must be on a word boundary (the `LSB` must be zero).
 
@@ -12,4 +12,4 @@ The external EEPROM and any downloaded program must always contain a Spin progra
 This can be better understood when you recall that the Hub RAM does not contain primary machine code executed by the real processor as in conventional microcontrollers. The Hub RAM contains just - **data** -. The meaning of the data depends on what the *real* program(s) running in the COG(s) think appropriate. As COG 0 starts with the SPIN interpreter, it is the master to decide.
 
 ## See alse: 
-[Hub Memory Map](Hub Memory Map)
+[[Hub Memory Map|Hub Memory Map]]

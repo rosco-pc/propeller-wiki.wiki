@@ -1,6 +1,6 @@
 # Prop Magazine - May 2008 
-last issue [April 2008](PropMag-2008-04)
-next issue [June 2008](PropMag-2008-06)
+last issue [[April 2008|PropMag-2008-04]]
+next issue [[June 2008|PropMag-2008-06]]
 
 ## Ramblings by the editor 
 

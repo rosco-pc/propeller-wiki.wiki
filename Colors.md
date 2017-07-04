@@ -8,14 +8,14 @@ In the standard propeller video configuration (e.g. The Hydra), for NTSC:
 * Additionally there are 6 monochrome shades from black through white = 6 colors.
 * And then there is a set of 16 super saturated colors which overdrive the TV brightness signal and don't play well with the other colors, but can be useful for special effects. = 16 colors.
 * Total 86 colors maximum. (135, if all possible byte values are used, however some lower quality signal may result)
-* The number of colors you have available in a particular program depends on what [palette mode](Palette Mode) is used by your [graphics driver](graphics drivers).
+* The number of colors you have available in a particular program depends on what [[palette mode](Palette Mode) is used by your [graphics driver|graphics drivers]].
 
 Potatohead describes a way of using dithering to produce nearly [400 colors](http://forums.parallax.com/forums/default.aspx?f=33&p=1&m=195345) in NTSC.
 With custom video hardware, apparently 1.7. million colors are available. But as yet the details are a bit sketchy.
 It is safe to say the number of colors possible on the Propeller / HYDRA really depends on the display being generated, amount of RAM added to the on board 32kb, circuit used to interface with the display, and the driver code written.
 
 ## **Notes on High-Color mode** 
-It is useful to know all the byte values, when passed to a WAITVID in [high-color mode](Palette Mode), that produce colors. There are 126 of these listed in the Color Lookup Table below:
+It is useful to know all the byte values, when passed to a WAITVID in [[high-color mode|Palette Mode]], that produce colors. There are 126 of these listed in the Color Lookup Table below:
 
 ```
 
@@ -58,6 +58,6 @@ It is important that the left over scan be a multiple of the pixel clock for the
 Simple NTSC displays, similar to those of many older 8bit computers have the 160 pixel limit, and will do artifacting in a stable manner. More complex timing schemes involve interlacing the pixels horizontally, resulting in a 320 pixel NTSC display, or using clever color burst timing for a 224 pixel display.
 ##  
 ## **Reference video output circuits -vs- others** 
-The discussion above surrounds the possibilities presented by the reference Parallax video output circuits, and should be considered standard video output. The nature of the Propeller lends itself easily to other video output schemes as none of the 8 [COGs](Propeller Lingo) or I/O pins are dedicated to this task in any way. It's a software driven design that makes other video output solutions a matter of code and appropriate output circuits.
+The discussion above surrounds the possibilities presented by the reference Parallax video output circuits, and should be considered standard video output. The nature of the Propeller lends itself easily to other video output schemes as none of the 8 [[COGs|Propeller Lingo]] or I/O pins are dedicated to this task in any way. It's a software driven design that makes other video output solutions a matter of code and appropriate output circuits.
 An 8 bit R2R ladder can be used to generate a ~160 grey scale display, for example. Because some of the 'colors' actually need to be used for the sync portion of a complete video signal, the actual number of colors, per number of bits applied to the task, will be less than one would otherwise expect from more mainstream graphics systems that perform signal generation in hardware.
 Other examples, some in progress, include driving the Propeller video generators in VGA mode to directly control color generation, produce more grey scales, etc...

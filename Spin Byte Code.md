@@ -53,7 +53,7 @@ X-field: The 5-bit X-field determines the operation to be executed.
 
 ## Spin Byte Code Instruction List 
 
-The following table is extracted from asterick's [GEAR](GEAR) source code, and gives a list of the byte codes.
+The following table is extracted from asterick's [[GEAR|GEAR]] source code, and gives a list of the byte codes.
 |   | Byte Code | Operand Type | **Opcode class** |
 |----|----|----|----|
 | $00 | FRAME_CALL_RETURN | OP_NONE | LOWER |

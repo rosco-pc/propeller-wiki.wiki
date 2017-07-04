@@ -44,7 +44,7 @@ The debugger system consists of a PC program, a spin-object and a short debug th
 
 The debug kernel is only 12 longs large, and allows you to communicate with the PASD spin driver, in a separate Cog runs. This spin-driver communicates via the serial programming interface with the PC and to display current program. Apart from the pins 30 and 31 remain, all IOs of the propeller available during debugging.
 
-More details [PASD](PASD)
+More details [[PASD|PASD]]
 
 
 ## POD Debugger 
@@ -76,10 +76,10 @@ pPropellerSim is a powerful full-featured Propeller Simulator/Assembler and Debu
 
 It is program in the Java programming language which makes it able to run on Solaris, MacOS X, Linux and more.
 
-The manual on-line can be found [here](pPropellerSim) and it can be downloaded from [here](http://sourceforge.net/projects/ppropellersim)
+The manual on-line can be found [[here|pPropellerSim]] and it can be downloaded from [here](http://sourceforge.net/projects/ppropellersim)
 
 ## GEAR 
-![Running GEAR Example.](files/http://forums.parallax.com/attachment.php?attachmentid=109472&d=1404446499)GEAR is a open source C# program the emulates the inner workings of the Propeller chip. It is able to emulate multiple spin and PASM cogs concurrently, with Spin and PASM instruction decode, manual breakpoints and memory viewing (main and Cog RAM). It have complete support for pins input & output, counters and locks.
+![Running GEAR Example](files/http://forums.parallax.com/attachment.php?attachmentid=109472&d=1404446499) GEAR is a open source C# program the emulates the inner workings of the Propeller chip. It is able to emulate multiple spin and PASM cogs concurrently, with Spin and PASM instruction decode, manual breakpoints and memory viewing (main and Cog RAM]]. It have complete support for pins input & output, counters and locks.
 GEAR also has a plug-ins interface that allows external hardware to be emulated. Currents plug-ins include: a VGA display, Television display, serial IO (terminal emulation), and a pin toggling (stimulus) module with breakpoints definitions. Include a plug-ins editor (requires some level of knowing C#), able to edit them, for example to change pins definitions of TV or VGA.
 
 Main version development stopped in 2007 (asterisk user), but others users had made new versions with enhancements and corrections.

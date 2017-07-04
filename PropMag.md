@@ -2,11 +2,11 @@
 
 ## 2008 
 
-* [June 2008](PropMag-2008-06)
+* [[June 2008|PropMag-2008-06]]
 > 
-* [May 2008](PropMag-2008-05)
-* [April 2008](PropMag-2008-04)
-* [March 2008](PropMag-2008-03)
+* [[May 2008|PropMag-2008-05]]
+* [[April 2008|PropMag-2008-04]]
+* [[March 2008|PropMag-2008-03]]
 
 ### Editing the Magazine 
 

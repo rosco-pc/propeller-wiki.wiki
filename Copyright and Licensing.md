@@ -25,8 +25,8 @@ Such a contact can be really simple. Use a forum PM, e-mail, IM, or something an
 
 Once that exchange has happened, then it's just a matter of a credit line, somewhere in your program header, thus:
 
-Super sensor driver V1.x modified with permission from [somebody@somedomain.net](mailto:somebody@somedomain.net) (their real name maybe), 2008
-Keyboard driver V3.0, BSD licensed, contributed by [somebody@somedomain.com](mailto:somebody@somedomain.com), 2007
+Super sensor driver V1.x modified with permission from [[somebody@somedomain.net|mailto:somebody@somedomain.net) (their real name maybe]], 2008
+Keyboard driver V3.0, BSD licensed, contributed by [[somebody@somedomain.com|mailto:somebody@somedomain.com]], 2007
 
 You may find code on an authors web page. If this is the case, generally they will state their terms there, or provide contact info. If the code is in a repository of some kind, code bodies are typically categorized by their functionality and license type. You can consult the repository FAQ, and generally read the licenses directly, as they are normally established ones, such as GPL, BSD, Creative Commons, etc...
 

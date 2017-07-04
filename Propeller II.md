@@ -5,7 +5,7 @@ Early on they had talked about going with 16 COGs, but due to silicon size and o
 
 The primary values that seem to be settled on for now are 8 COGs, 128K Hub RAM (tentatively Beau Schwabe has said 256K is still a possibility), 32K ROM, 92 I/Os, and 160Mhz.
 
-Here is a page with information about proposed: [Propeller 2 Instructions](Propeller 2 Instructions).
+Here is a page with information about proposed: [[Propeller 2 Instructions|Propeller 2 Instructions]].
 
 Here is a link to the Propeller 2 feature list released by Parallax: [Propeller 2 Feature List](http://www.parallax.com/Propeller2FeatureList/tabid/898/Default.aspx)
 
@@ -52,7 +52,7 @@ Pin arrangement Image from Beau: [Image](http://forums.parallax.com/attachment.p
 
 legend: ? = not yet defined by Parallax | v = mentioned by Parallax (Chip, Paul, Beau)
 
-The information on this page and the [Propeller 2 Instructions](Propeller 2 Instructions) page was gathered primarily from the following posts:
+The information on this page and the [[Propeller 2 Instructions|Propeller 2 Instructions]] page was gathered primarily from the following posts:
 
 * [What would you want more of, cogs or RAM? ](http://forums.parallax.com/forums/default.aspx?f=25&m=156993)(started 24Nov06)
 * [More Prop II info..!?!](http://forums.parallax.com/forums/default.aspx?f=25&p=1&m=287081) (started 21Aug08)

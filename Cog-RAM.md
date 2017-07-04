@@ -1,5 +1,5 @@
 # Cog RAM 
-Cog RAM is the memory local to each [Cog](Propeller Lingo#Cog).  It consists of `496 longs` of general purpose RAM for code and data plus another `16 longs` as special purpose registers.  Which gives each COG `512 longs` total.
+Cog RAM is the memory local to each [[Cog|Propeller Lingo#Cog]].  It consists of `496 longs` of general purpose RAM for code and data plus another `16 longs` as special purpose registers.  Which gives each COG `512 longs` total.
 
 The general purpose memory is addressed from `$000` and continuing to `$1EF`.  The 16 special purpose registers are mapped from `$1F0` to `$1FF` (see below).
 
@@ -8,7 +8,7 @@ Most of the instructions will manipulate the entire `32 bits` at the given addre
 * `MOVS` allows the bottom `9 bits [B8 -> B0]` of a Cog memory location to be modified without affecting other bits.
 * `MOVD` allows the next `9 bits [B17 -> B9]` to be modified.
 * `MOVI` allows the most significant `9 bits [B31 -> B23]` to be modified.
-* `CALL` and `JMPRET` instructions will also modify the bottom `9 bits [B8 -> B0]` of the `RET` instruction which relates to the subroutine being called to facilitate a return from [Assembler Subroutines](Assembler Subroutines).
+* `CALL` and `JMPRET` instructions will also modify the bottom `9 bits [[B8 -> B0]` of the `RET` instruction which relates to the subroutine being called to facilitate a return from [Assembler Subroutines|Assembler Subroutines]].
 
 | Bits 31 to 23 | 22 to 18 | 17 to 9 | 8 to 0 |
 |----|----|----|----|

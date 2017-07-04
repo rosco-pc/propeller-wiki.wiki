@@ -52,4 +52,4 @@ Essentially, if you plan on executing the contents of a given COG memory locatio
 
 PropJavelin is a project to implement the functionality of the Parallax [Javelin Stamp](http://www.parallax.com/tabid/255/Default.aspx) on the Propeller Chip. This is the implementation of a JVM which runs on the Propeller to allow Java(TM) programming of the Propeller. Java program development is undertaken using a modified version of the Javelin Stamp IDE.
 
-More information on PropJavelin and programming the Propeller with Java can be found [here](Programming in Java)
+More information on PropJavelin and programming the Propeller with Java can be found [[here|Programming in Java]]

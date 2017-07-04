@@ -26,7 +26,7 @@ crash-only software
 - C objects that can be "run" by any cog in a storm
 ... delayed binding and "thunks"
 
-- [what good is a bad pointer](what good is a bad pointer)?
+- [[what good is a bad pointer|what good is a bad pointer]]?
 
 - how real estate issues relate to Prop connectivity
 ... and how DNS can help point the way to a solution

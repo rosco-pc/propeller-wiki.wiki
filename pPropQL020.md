@@ -1,9 +1,9 @@
 # pPropQL020 by Pacito.Sys 
 
 
-An extended version of [pPropQL](pPropQL). As MC68008 are scarce and I have some, plenty, MC68EC020s I decided to improve pPropQL with a more powerful processor, more memory, programmable logic and loads of fun.
+An extended version of [[pPropQL|pPropQL]]. As MC68008 are scarce and I have some, plenty, MC68EC020s I decided to improve pPropQL with a more powerful processor, more memory, programmable logic and loads of fun.
 
-The glue logic of pPropQL has been incorporated into three small CPLDs, they could be replaced by a bigger, and I mean with more IOs, CPLD. The rationale behind the CPLDs is: this board can be re-targeted. The memory map of the QL is just not that nice to run for instance [OMU](OMU) or even uCLinux (M68K port).
+The glue logic of pPropQL has been incorporated into three small CPLDs, they could be replaced by a bigger, and I mean with more IOs, CPLD. The rationale behind the CPLDs is: this board can be re-targeted. The memory map of the QL is just not that nice to run for instance [[OMU|OMU) or even uCLinux (M68K port]].
 
 The two I/O Propellers have been kept but now the control over the address mux is handled by the memory-decoding logic and a wait-state generator, as well as the generation of the DSACK0/1 (bus termination signals), freeing powerful propeller pins.
 
@@ -43,19 +43,19 @@ In a 32 bit port, like the SRAM here, all byte strobes are used.
 
 The QL uses only **IPL2** as interrupt input and asserts the **NVMA** input in the MC68008 for autovector interrupts. On the MC68020 this **NVMA** signal does not exist but an **NAVEC** input for auto-vector interrupt recognition is provided. This signal is asserted when the function code outputs (**FC2** to **FC0**) signal an interrupt acknowledge cycle.
 
-![ppropql020_U10.png](files/ppropql020_U10.png)
+![ppropql020_U10](files/ppropql020_U10.png)
 
 The DSACK generator for **DSACK0**..**1** uses a pair of cascaded shift registers. **HL** is asserted three cycles after **NAS** when **NSLOW** is also asserted and thus the BUS cycle is not terminated by a 32-bit port access (i.e. both **DSACK0** and **DSACK1** are asserted before S4). This signal handles the address mux, contained in U14. After one of the IO strobes is asserted at least 50 ns pass before the propeller reads the low address byte so 3 wait states are needed as a minimum. After this read there is place for 2 or 3 more propeller instructions before the high address byte can be read. As the low address byte has to be masked and shifted this does not pose a problem. (See the logic analyzer's traces below).
 
-![ppropql020_dack.png](files/ppropql020_dack.png)
+![ppropql020_dack](files/ppropql020_dack.png)
 
 Memory decoding is done with simple 3-to-8 decoders and some gates
 
-![propql020_memdecode.png](files/propql020_memdecode.png)
+![propql020_memdecode](files/propql020_memdecode.png)
 
 The memory map used here is similar to the QL's except for the fact that the SRAM is mapped to the addresses 0x20_0000 to 0x5F_FFFF, 4 MBytes.
 
-As I'm not really interested in using this for QL and more in porting [OMU](OMU) to it, this memory configuration maximizes available memory.
+As I'm not really interested in using this for QL and more in porting [[OMU|OMU]] to it, this memory configuration maximizes available memory.
 
 Video memory is as the built prototypes only writable but that can be changed to read/write with a simple piece of wire and a change to U11 to make VIDEOR available.
 
@@ -212,11 +212,11 @@ Upon assertion of the strobe signal the propeller decodes the address and perfor
 
 The following logic analyzers' trace show the state of various signals when NIOR is asserted. **PA0**..**7** are the multiplexed addresses and **D24**..**31** are the lowest significant bits of the data bus used for 8 bit transfers.
 
-![propql020_la_nior.png](files/propql020_la_nior.png)
+![propql020_la_nior](files/propql020_la_nior.png)
 
 The assertion of **NVIDEOW** proceeds in a similar manner.
 
-![ppropql020_la_videow.png](files/ppropql020_la_videow.png)
+![ppropql020_la_videow](files/ppropql020_la_videow.png)
 
 As can be seen the data bus changes state some 700 to 800 ns after the assertion of **NIOR**/**NVIDEOW**. As the data is latched on the rising edge of **NDS** (or'd to **NIOx**/**NVIDEO**) there is enough time. All this examples were done @ 8 MHz.
 
