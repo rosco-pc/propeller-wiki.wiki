@@ -9,7 +9,7 @@ A bunch of information about programming the Propeller.
 * [[Packaging Propeller Software|Packaging Propeller Software]], about how to distribute the software you have written.
 * [[I've found some Propeller Code|Copyright and Licensing]] and want to use / incorporate it into my project, what do I need to do?
 * [[Programming in C|Programming in C]]
-* [[Programming in C - Catalina|Programming in C - Catalina,md]]
+* [[Programming in C - Catalina|Programming in C - Catalina]]
 * [[Programming in Java|Programming in Java]]
 * [[Programming in Pascal|Programming in Pascal]]
 * [[Programming in Forth|Programming in Forth]]
