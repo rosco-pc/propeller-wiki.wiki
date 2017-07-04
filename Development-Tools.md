@@ -1,5 +1,6 @@
 Tools to help you in developing software for the Propeller chip.
-* <span style="line-height: 1.5;">[Parallax Propeller-C](http://learn.parallax.com/propeller-c) : [PropellerGCC Googlecode](https://code.google.com/p/propgcc/), </span>[PropellerGCC Googlesite](https://sites.google.com/site/propellergcc/)<span style="line-height: 1.5;">, [SimpleIDE](https://code.google.com/p/propside/downloads/list)</span>
+* [Parallax Propeller-C](http://learn.parallax.com/propeller-c) : [PropellerGCC Googlecode](https://code.google.com/p/propgcc/), [PropellerGCC Googlesite](https://sites.google.com/site/propellergcc/), [SimpleIDE](https://code.google.com/p/propside/downloads/list)
+* [PropWare](https://david.zemon.name/PropWare/): C++ objects and CMake build system (includes Simple Library, libpropeller, libarduino, and PropWare's own namespace)
 * [Propeller Tool](Prop-Tool) - [Enhancement Requests](Propeller-Tool---Enhancement-Requests)
 * [Debuggers, Emulators and Disassmblers ](Debuggers-and-Emulators)
 * [Bootloaders](Bootloaders)
