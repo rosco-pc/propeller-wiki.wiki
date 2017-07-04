@@ -2,7 +2,7 @@ A bunch of information about programming the Propeller.
 ----
 ## Developer Info: 
 * [PinDefs.spin](http://mycooldesktop.com) standard (under development)
-* [Propeller Font](Propeller Font.md) [Propeller Font](Propeller Font.md)
+* [Propeller Font](Propeller Font.md)
 * [Development Board Differences](Dev Board Differences.md)- Xtals and pins
 * An answer to the question "[How many colors can the Hydra produce?](Colors)"
 * [Books, References and Tutorials](Books References Tutorials.md)
