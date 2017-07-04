@@ -4,13 +4,13 @@ This site is dedicated to documenting interesting stuff related to the [Parallax
 
 ## [Software](Software) 
 A bunch of information about programming the Propeller.
-## [Development Tools](Development Tools) 
+## [Development Tools](Development-Tools) 
 Tools to help you in developing software for the Propeller chip.
 ## [Hardware](Hardware) 
 Information about the Propeller Chip and several Development Boards.
 ## [Interfacing](interface) 
 Connecting the Propeller to various devices.
-## [Released projects](Released projects) 
+## [Released Projects](Released-Projects) 
 Several software projects available for the Propeller.
 ## [Propeller Magazine](PropMag) 
 Online magazine with lots of links to interesting stuff about the Propeller. (no longer updated)
