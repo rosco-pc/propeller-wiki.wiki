@@ -64,4 +64,10 @@ will yield $0_0014, an unscaled result (should be $14_0000, 20.0)
 
 
 
-((More to come)) 
+((More to come))
+
+----
+
+Two fixpoint mandelbrot set programs in different resolutions:
+* [[https://hive-project.de/board/viewtopic.php?p=12423#p12423]]
+* [[https://hive-project.de/board/viewtopic.php?p=15167#p15167]]
