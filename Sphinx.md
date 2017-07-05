@@ -1,4 +1,4 @@
-## **<span style"color: blue;">SphinxOS - A Parallax Propeller Operating System</span>**== 
+## **<span style="color: blue;">SphinxOS - A Parallax Propeller Operating System</span>**
 
 Original Sphinx web page can be found here: [Sphinx Web Page](http://www.sphinxcompiler.com/)
 Original threat at Parallax' forums can be found here: [Thread](http://forums.parallax.com/showthread.php?114023)
