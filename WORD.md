@@ -50,5 +50,5 @@ In spin will read/write to a word in Hub RAM. Symbol must be a long or a word va
 
 ## See also 
 [[LONG|LONG]]
-[[BYTE|BYTE]]
-[[Symbol Address operator|Symbol Address operator]]
+| [[BYTE|BYTE]]
+| [[Symbol Address operator|Symbol Address operator]]
