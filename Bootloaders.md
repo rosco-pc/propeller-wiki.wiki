@@ -2,11 +2,11 @@
 
 ### Quick LInks 
 
-AiChip Bootloader ( AiLoad32 - VB6 )
-http://forums.parallax.com/showthread.php/96822-serial-boot-loader
+[AiChip Bootloader](http://forums.parallax.com/showthread.php/96822-serial-boot-loader) ( AiLoad32 - VB6 )
 
-Praxis Bootloader ( Dot Net 2.0, VS2008 )
-[http://forums.parallax.com/forums/default.aspx?f=25&m=273872](http://forums.parallax.com/forums/default.aspx?f=25&m=273872)
+
+[Praxis Bootloader](http://forums.parallax.com/discussion/104304/proploader-propeller-firmware-loader) - Dot Net 2.0, VS2008
+
 
 ## AiChip Bootloader 
 
@@ -18,4 +18,4 @@ More details [here](http://forums.parallax.com/showthread.php/96822-serial-boot-
 
 A front-end for the Parallax Propellent.DLL compile/bootloader combo. Source code for the Dot Net 2.0 Framework, VS2008 available.
 
-More details [here](http://forums.parallax.com/forums/default.aspx?f=25&m=273872)
+More details [here](http://forums.parallax.com/discussion/104304/proploader-propeller-firmware-loader)
