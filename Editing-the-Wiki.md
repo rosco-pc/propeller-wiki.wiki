@@ -1,3 +1,7 @@
+Warning & todo: The following text is a relict with descriptions of the old wiki engine and will be adapted to the wiki's new home "soon"... ;-)
+
+----
+
 # Editing the Propeller Wiki 
 
 ## Who can edit this Wiki? 
