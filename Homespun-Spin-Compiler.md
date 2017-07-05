@@ -187,3 +187,7 @@ Homespun is a work in progress. Feel free to contact me to report bugs or to sug
 ## Author 
 Michael Park (mp__-at-hotmail.com)
 Edit Feb 26, 2011 by Jazzed
+
+----
+
+Homesoun sources: [[https://github.com/ZiCog/HomeSpun]]
