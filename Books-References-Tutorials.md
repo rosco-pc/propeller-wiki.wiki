@@ -18,7 +18,3 @@
 ## **Collections** 
 * [uController.com - Tutorials section](http://ucontroller.com/indextutorials.html) - a collection of tutorials and quick reference sheets
 
-## **Books People Organization** 
-* [bookkeeping services](http://www.1300bpo.com.au/) - bookkeeping service by QUALIFIED ACCOUNTANTS removes your anxieties and maintains your accounts at a fraction of what it normally costs
-* [migration services](http://www.freespirit.com.au/services/visa-migration-services/Permanent-Residency-Employee-Nominated-Sponsor-Visas.htm) - Business Sponsorship, [Working Holiday Visa](http://www.freespirit.com.au/services/working-holiday/Australian-Working-Holiday-Visa.htm) & **Permanent Residency** (PR) and Employee Nominated Sponsor (ENS) Visas
-###  
