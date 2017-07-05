@@ -1,7 +1,7 @@
 This is a text video driver which was the combined efforts of several forum members.
 Potatohead, Hippy, Baggers, Oldbitcollector, and a few others. (Add credit if do)
 
-[ AiGeneric](http://forums.parallax.com/forums/default.aspx?f=25&m=246472) supports 40x24, 16 color text with multiple fonts, or .64c fonts.
+AiGeneric ([OBEX](http://obex.parallax.com/object/139), [Forum](http://forums.parallax.com/discussion/100785/aigeneric-video-v2-1-v2-1cf-released)) supports 40x24, 16 color text with multiple fonts, or .64c fonts.
 It was created with the idea of being a drop-in replacement for Parallax's text driver.
 
 Package has been divided into two, one supporting the original font system, the other supports loading of .64c fonts.
