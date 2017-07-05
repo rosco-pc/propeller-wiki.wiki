@@ -31,5 +31,5 @@ In spin will read/write to a byte in Hub RAM. Symbol may be a long, word or byte
 
 ## See also 
 [[LONG|LONG]]
-[[WORD|WORD]]
-[[Symbol Address operator|Symbol Address operator]]
+| [[WORD|WORD]]
+| [[Symbol Address operator|Symbol Address operator]]
