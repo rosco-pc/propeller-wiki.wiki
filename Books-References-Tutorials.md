@@ -12,7 +12,7 @@
 ##  
 ## Tutorials 
 ##  
-* [Propeller Cookbook](http://forums.parallaxinc.com/forums/default.aspx?f=25&m=206357) - Beginners hardware tutorial
+* [Propeller Cookbook](http://forums.parallax.com/discussion/96298/updated-10-9-07-the-propeller-cookbook-v1-4) - Beginners hardware tutorial
 * [Programming the Parallax Propeller using Machine Language](http://forums.parallax.com/showthread.php/96594-Machine-Language-Tutorial!)
 
 ## **Collections** 
