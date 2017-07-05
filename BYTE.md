@@ -20,7 +20,7 @@ To access them from assembler, you'd have to pass the address of one to the asse
  
 ## `BYTE <Size> <Data> <,<Size> Data>...` 
 Declare a byte aligned label. Size [`**BYTE**`|`**WORD**`|`**LONG**`] indicates how much space to allocate for that labelled location. Size defaults to `**BYTE**`. Data will be put into the location modulus the Size field. Layout in memory will reflect the order declared in the source, however differently aligned declarations may result in padding.
-The data exists in [[Hub RAM](Hub RAM), and may be copied to [Cog RAM](Cog RAM) when starting a [Cog|Cog). Spin references will use the original in Hub RAM, Assembler references will use the Cog RAM copy (unless done by reference though `**PAR**` and `**RDBYTE**`/`**WRBYTE**` ]].
+The data exists in [[Hub RAM]], and may be copied to [[Cog RAM]] when starting a [[Cog]]. Spin references will use the original in Hub RAM, Assembler references will use the Cog RAM copy (unless done by reference though `**PAR**` and `**RDBYTE**`/`**WRBYTE**` ]].
  
 ## `BYTE [BaseAddressInBytes]` 
 ## `BYTE [BaseAddressInBytes] [OffsetInBytes]` 
