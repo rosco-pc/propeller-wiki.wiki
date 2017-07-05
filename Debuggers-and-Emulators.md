@@ -96,3 +96,10 @@ PropList from AiChip Industries is a Windows Command Line utility to disassemble
 The utility traverses the code image for objects, methods and PASM code to maximise the amount of usable disassembly that can be determined. The program is written in PowerBasic (PB/CC) with source code included.
 
 More details : [here](http://forums.parallax.com/showthread.php/96211-Spin-Bytecode-Disassembler)
+
+----
+
+Todo:
+
+- Add Spinsim.
+- Mention Verilator experiments to generate a simulator from P1V sources?
