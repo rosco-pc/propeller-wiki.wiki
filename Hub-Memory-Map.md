@@ -25,4 +25,4 @@ Hub memory contains 65536 bytes (or 32768 words, or 16384 longs). [[Hub Ram|Hub 
 
 ## See Also
 [[Hub Ram|Hub Ram]]
-[[Cog Ram|Cog Ram]]
+| [[Cog Ram|Cog Ram]]
