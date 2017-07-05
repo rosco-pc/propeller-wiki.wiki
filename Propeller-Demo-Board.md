@@ -26,7 +26,7 @@ The kit includes the Propeller Manual. You probably also want to download the [S
 * English language [Propeller chip forum](http://forums.parallax.com/forums/default.aspx?f=25)
 * English language [HYDRA Game Development Kit forum](http://forums.parallax.com/forums/default.aspx?f=33)
 * Sprechen Sie Deutsch?
-** [Das deutsche Forum zum Parallax Propeller](http://propellerforum.sps-welt.de/index.php) existiert leider schon eine Weile nicht mehr.
-** Zum auf 3 Propeller-Chips basierenden Hive-Computer-Projekt gibt es eine [Webpräsenz](http://hive-project.de/) mit [Forum](http://hive-project.de/board/) und dort dreht sich die Welt auch mehr um den Hub als um den Hive, so hivespezifisch wie es der Name suggeriert geht es dort nicht zu. Jeder Propeller-Interessierte ist willkommen.
->> An english [sub-forum](http://hive-project.de/board/viewforum.php?f=18) exists aswell.
+  * [[Das deutsche Forum zum Parallax Propeller|http://propellerforum.sps-welt.de/index.php]] existiert leider schon eine Weile nicht mehr.
+  * Zum auf 3 Propeller-Chips basierenden Hive-Computer-Projekt gibt es eine [[Webpräsenz|http://hive-project.de/]] mit [[Forum|http://hive-project.de/board/]] und dort dreht sich die Welt auch mehr um den Hub als um den Hive, so hivespezifisch wie es der Name suggeriert geht es dort nicht zu. Jeder Propeller-Interessierte ist willkommen.
+    * An english [[sub-forum|http://hive-project.de/board/viewforum.php?f=18]] exists aswell.
 * Habla Espanol? Esta lista de discusión está orientada a usuarios [de productos Parallax](http://espanol.groups.yahoo.com/group/ParallaxenEspanol/).
