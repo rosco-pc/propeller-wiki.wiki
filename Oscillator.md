@@ -75,6 +75,7 @@ Similar success has been [reported](http://forums.parallax.com/forums/?f=25&m=26
 Using 15MHz is reported to present difficulties which would fit with hitting the 120MHz system clock speed limit where Parallax report break down in reliable Cog operation. The hard limit will almost certainly be affected by temperature, voltage and particular chip.
 
 While it may be possible to achieve even higher system clock speeds under the right conditions ( running above normal operating voltage, forced cooling or even freezing ), operation under normal circumstances is not guaranteed above 80MHz.
+
 | Crystal Frequency | PLL divided by 2 | PLL divided by 1 |
 |----|----|----|
 | 4MHz | 32MHz | 64MHz |
@@ -122,6 +123,7 @@ The consequences are that the Propeller Chip will not function when not connecte
 ## Standard Configurations 
 
 The following table shows the crystals fitted and maximum system clock speeds attainable for a variety of commercial and third-party Propeller Chip boards ...
+
 | Board | Crystal | Max PLL | Max System Clock | Notes |
 |----|----|----|----|----|
 | Parallax DemoBoard | 5MHz | PLL16x | 80MHz |   |
@@ -143,6 +145,7 @@ The majority of boards use an 80MHz system clock speed ( 5MHz with PLL16x or 10M
 ## Over-Clocking 
 
 The following tables show the performance gains which can be achieved by replacing a fitted crystal with another to increase the execution speed of the Propeller Chip ...
+
 |   | To 80MHz | To 96MHz | To 100MHz | To 104MHz | To 118MHz |
 |----|----|----|----|----|----|
 | From 80MHz |   | +20% | +25% | +30% | +48% |
