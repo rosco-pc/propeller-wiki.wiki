@@ -7,6 +7,7 @@ LOWER opcodes are decoded in the main loop with a jump table. UPPER opcodes are 
 
 ### Structure of LOWER opcodes 
 Following is the structure of opcodes, based on the source code of SPIN interpreter. The names of the fields are not official.
+
 | Bit 7 | Bit 6 | Bit 5 | Bit 4 | Bit 3 | Bit 2 | Bit 1 | Bit 0 |
 |----|----|----|----|----|----|----|----|
 | 0 |< 0 |< L |< L |< B |< B |< C |< NZ |
@@ -54,6 +55,7 @@ X-field: The 5-bit X-field determines the operation to be executed.
 ## Spin Byte Code Instruction List 
 
 The following table is extracted from asterick's [[GEAR|GEAR]] source code, and gives a list of the byte codes.
+
 |   | Byte Code | Operand Type | **Opcode class** |
 |----|----|----|----|
 | $00 | FRAME_CALL_RETURN | OP_NONE | LOWER |
