@@ -1,20 +1,20 @@
 # Catalina - a FREE C Compiler for the Propeller Chip 
 
-Ross Higson has developed Catalina - a free ANSI compliant C compiler for the Propeller Chip. Catalina can be downloaded from [SourceForge](http://catalina-c.sourceforge.net/). The current release is 3.0.
+Ross Higson has developed Catalina - a free ANSI compliant C compiler for the Propeller Chip. Catalina can be downloaded from [SourceForge](http://catalina-c.sourceforge.net/). The current release is 3.13.2.
 
 Catalina is based upon LCC (a robust, widely used and portable C compiler front-end), with a custom back-end that generates Large Memory Model (LMM) PASM code for the Propeller. For general details on LMM, go [[here|Large Memory Model]].
 
 Catalina is now essentially complete. Bugs and maintenance releases will still be issued, but no more functional additions are expected - at least not until the Prop II arrives!
 
-The Parallax forums should be used for contacting the author or interacting with other Catalna users - see [this Parallax forum thread](http://forums.parallax.com/showthread.php?130739-Catalina-3.0)
+The Parallax forums should be used for contacting the author or interacting with other Catalna users - see [this Parallax forum thread](http://forums.parallax.com/discussion/153750/catalina-3-13-2-smaller-and-faster-better-ide/p1)
 
 Major features of Catalina:
 * ANSI C compliant, with C89 library (plus some C99 library functions).
 * Floating point support (32 bit IEEE 754).
 * Debugger support. Several debuggers are now supported:
-** [[POD debugger|Debuggers and Emulators#POD Debugger) and [PropTerminal](http:/*/insonix.ch/propeller/prop_term.html]] for assembly level debugging; or
-** **BlackBox** (Windows or Linux command line) for source level debuggin; or
-** **[BlackCat](http://forums.parallax.com/showthread.php?121407-BlackCat-a-GUI-source-code-debugger-for-Catalina-C)** (Windows GUI) for source level debugging.
+  * [[POD debugger|Debuggers and Emulators#POD Debugger) and [PropTerminal](http:/*/insonix.ch/propeller/prop_term.html]] for assembly level debugging; or
+  * **BlackBox** (Windows or Linux command line) for source level debuggin; or
+  * **[BlackCat](http://forums.parallax.com/showthread.php?121407-BlackCat-a-GUI-source-code-debugger-for-Catalina-C)** (Windows GUI) for source level debugging.
 * Basic support for **all** Propeller platforms, plus extended support for specific platforms - the targets provided support the **Hydra**, **Hybrid**, **TriBladeProp**, **Morpheus**, **DracBlade**, **RamBlade**, **C3** and the **Demo** Board. Others can be easily added.
 * Platform independent - **Win32** and **Linux** binaries provided. Easily ported to other platforms.
 * All source code provided (compiler, libraries and tools).
