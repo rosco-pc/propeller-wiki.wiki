@@ -79,7 +79,7 @@ It is program in the Java programming language which makes it able to run on Sol
 The manual on-line can be found [[here|pPropellerSim]] and it can be downloaded from [here](http://sourceforge.net/projects/ppropellersim)
 
 ## GEAR 
-![Running GEAR Example](files/http://forums.parallax.com/attachment.php?attachmentid=109472&d=1404446499) GEAR is a open source C# program the emulates the inner workings of the Propeller chip. It is able to emulate multiple spin and PASM cogs concurrently, with Spin and PASM instruction decode, manual breakpoints and memory viewing (main and Cog RAM]]. It have complete support for pins input & output, counters and locks.
+![Running GEAR Example](http://forums.parallax.com/attachment.php?attachmentid=109472&d=1404446499) GEAR is a open source C# program the emulates the inner workings of the Propeller chip. It is able to emulate multiple spin and PASM cogs concurrently, with Spin and PASM instruction decode, manual breakpoints and memory viewing (main and Cog RAM]]. It have complete support for pins input & output, counters and locks.
 GEAR also has a plug-ins interface that allows external hardware to be emulated. Currents plug-ins include: a VGA display, Television display, serial IO (terminal emulation), and a pin toggling (stimulus) module with breakpoints definitions. Include a plug-ins editor (requires some level of knowing C#), able to edit them, for example to change pins definitions of TV or VGA.
 
 Main version development stopped in 2007 (asterisk user), but others users had made new versions with enhancements and corrections.
