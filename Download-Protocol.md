@@ -18,10 +18,12 @@ Since the Propeller boots using its internal RC clock (RCFAST), which can vary i
 
 ## 3BP Meets 8N1 
 Assume that 3BP(X) and 8N1(X) map data X into a unique symbol that can be signaled on a serial line, then:
+
 > ===**3BP Symbols**=== 
 > 3BP(idle): 1
 > 3BP(0): Two bit times low which is 001 transmitted least significant bit first.
 > 3BP(1): One bit time low, which is 101 transmitted least significant bit first.
+
 > ===**8N1 Symbols**=== 
 > 8N1(idle): 1
 > 8N1(8 data bits): start bit (0) + 8 data bits, least significant first + stop bit (1)
@@ -33,6 +35,7 @@ Transmitting one 3BP symbol per 8N1 symbol is simplest, but very inefficient:
 It is possible to pack one or more 3BP symbols into a traditional ten bit time 8N1 serial symbol!
 
 Fixed length 3BP-to-8N1 symbol packing looks like this:
+
 | **8N1 Symbol** | **Line State** | **3BP Symbol** |
 |----|----|----|
 | Idle or Stop | 1 | Idle |
@@ -46,7 +49,6 @@ Fixed length 3BP-to-8N1 symbol packing looks like this:
 | Bit 6 | Data Bit 2 | T2 or Idle |
 | Bit 7 | 1 | Idle |
 | Stop | 1 | Idle |
-
 
 It is also possible to do variable length packing to reduce the back-to-back idle bit times, but it is more complex to do as it depends on the symbols being sent.
 
