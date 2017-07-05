@@ -104,3 +104,11 @@ Another interesting extension is the **@@@** operator. It returns the HUB addres
 
 Any comments, questions and suggestions are more than welcome to : proptools at fnarfbargle -dot- com
 **Note**: Do not edit the wiki to post questions, just email me at the above address or use the parallax forum [Thread](http://forums.parallax.com/forums/default.aspx?f=25&m=298620).
+
+----
+
+Hints about running BSTC (not BST) on non-PC systems:
+
+[Run BSTC on Cubietruck, Raspberry PI, ...](http://forums.parallax.com/discussion/166691)
+
+[Zombies, wollt ihr ewig sterben?](https://hive-project.de/board/viewtopic.php?p=15013#p15013)
