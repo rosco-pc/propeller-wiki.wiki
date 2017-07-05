@@ -18,7 +18,7 @@ The core package is enough. Newer versions need and will compile some libraries 
 To compile you will need the normal: make (gnu make), an installed compiler (gnu), autotools, flex, yacc or bison and so on.
 
 Let's say that all happens in a prg directory:
-
+```
 $ cd prg
 
 $ bzip2 -d < ~/download/binutils-2.17.tar.bz2 | tar x
@@ -38,9 +38,9 @@ $ ../../bintutil-2.17/configure –target=m68k-unknown-elf
 $ make [-j 3]
 
 $ sudo make install
-
+```
 ready bintuils, if no errors. Fix the errors and redo. sometimes removing everything and relaunching configure helps if you installed some missing program/library.
-
+```
 $ cd ..
 
 $ mkdir gcc
@@ -52,7 +52,7 @@ $ ../../gcc-4.1.2/configure –target=m68k-unknown-elf –disable-libssp
 $ make [-j 3]
 
 $ sudo make install
-
+```
 * Getting the source of OMU to at least compile with gcc:
 
 Grab it [here](http://omnibus.uni-freiburg.de/%7Erp92/omu.8.05.09.tar.gz)
