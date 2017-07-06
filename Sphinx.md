@@ -41,7 +41,7 @@ The first TODO list as of January 5th 2010:
   * Games - baggers, etc ?
 * **Missing items...**
   * Editor being useable over a serial connection  
-    (Spinix has such editors. — 20170706/yeti)
+    (20170706: Spinix has such editors.)
 
 **Proposed Hub Memory Layout v0.010 1Feb2010 by Cluso99**
 
