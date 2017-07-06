@@ -1,5 +1,3 @@
-# Debuggers and Emulators 
-
 # Spin Debuggers 
 ##  
 ## View Port 
