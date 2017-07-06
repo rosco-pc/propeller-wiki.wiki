@@ -8,39 +8,40 @@ SphinxOS is an operating system for the Propeller based on the pioneering (and q
 The first TODO list as of January 5th 2010:
 
 * **Sphinx OS**
-** Extensions - mpark ?
-** Extensions - Mike Green, OBC, localroger ?
-** Use "-1" instead of "0" for status to allow all 256 character code transfers - cluso (no: add high bit $100)
-** Spin Interpreter to use SRAM - cluso (later)
+  * Extensions - mpark ?
+  * Extensions - Mike Green, OBC, localroger ?
+  * Use "-1" instead of "0" for status to allow all 256 character code transfers - cluso (no: add high bit $100)
+  * Spin Interpreter to use SRAM - cluso (later)
 * **Drivers**
-** SD to use latest fsrw - ?
-** 1-pin video - cluso (wip)
-** 1-pin keyboard - cluso (wip)
-** vga - ?
-** FDX (to substitue for keyboard & video) - cluso (completed)
-** LCD (2x40, 128x64) - Rayman, Peter, Drac?
-** Ethernet - ?
-** USB - ?
-** Others - ?
+  * SD to use latest fsrw - ?
+  * 1-pin video - cluso (wip)
+  * 1-pin keyboard - cluso (wip)
+  * vga - ?
+  * FDX (to substitue for keyboard & video) - cluso (completed)
+  * LCD (2x40, 128x64) - Rayman, Peter, Drac?
+  * Ethernet - ?
+  * USB - ?
+  * Others - ?
 * **Utilities**
-** File transfers (PC to/from FAT16/32) - already done by mpark
-** Xmodem or Y or Z - OBC, Mike Cook, JamesL, Dracula ?
-** Ed - already done by mpark
-** Preditor - CassLan ?
-** Others - ?
+  * File transfers (PC to/from FAT16/32) - already done by mpark
+  * Xmodem or Y or Z - OBC, Mike Cook, JamesL, Dracula ?
+  * Ed - already done by mpark
+  * Preditor - CassLan ?
+  * Others - ?
 * **Languages**
-** Compiler spin/pasm - already done by mpark
-** PropBasic - Bean ?
-** Catalina - Ross ?
-** FemtoBasic - Mike Green, OBC ?
-** Forth ?
-** Others ?
+  * Compiler spin/pasm - already done by mpark
+  * PropBasic - Bean ?
+  * Catalina - Ross ?
+  * FemtoBasic - Mike Green, OBC ?
+  * Forth ?
+  * Others ?
 * **Miscellaneous**
-** ZiCog & CPM - heater, cluso & dracula
-** Sound - Ariba, etc ?
-** Games - baggers, etc ?
+  * ZiCog & CPM - heater, cluso & dracula
+  * Sound - Ariba, etc ?
+  * Games - baggers, etc ?
 * **Missing items...**
-** Editor being useable over a serial connection
+  * Editor being useable over a serial connection  
+    (Spinix has such editors. — 20170706/yeti)
 
 **Proposed Hub Memory Layout v0.010 1Feb2010 by Cluso99**
 
