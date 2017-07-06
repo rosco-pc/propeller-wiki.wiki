@@ -68,6 +68,6 @@ will yield $0_0014, an unscaled result (should be $14_0000, 20.0)
 
 ----
 
-Two fixpoint mandelbrot set programs in different resolutions:
-* [[https://hive-project.de/board/viewtopic.php?p=12423#p12423]]
-* [[https://hive-project.de/board/viewtopic.php?p=15167#p15167]]
+Two fixpoint mandelbrot set programs in different FP math resolutions:
+* [[https://hive-project.de/board/viewtopic.php?p=12423#p12423]] (FP4.12)
+* [[https://hive-project.de/board/viewtopic.php?p=15167#p15167]] (FP8.24)
