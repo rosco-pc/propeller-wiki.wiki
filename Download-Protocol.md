@@ -181,6 +181,7 @@ All communication with the Propeller is done using 3BP sent as 32 bit longs, lea
 ## Implementations 
 * [Spin](http://forums.parallax.com/showthread.php/86311-Propeller-Loader) by Chip Gracey
 * [C](https://code.google.com/p/propgcc/source/browse/loader/src/PLoadLib.c) in the propeller-load tool of [propgcc](https://code.google.com/p/propgcc/)
+* [C++](http://http://forums.parallax.com/discussion/comment/912748/#Comment_912748) by Andrey Demenev
 * [C#](http://forums.parallax.com/showthread.php/89141-Standalone-cross-platform-Propeller-assembler/page3) (Search for Roadster)
 * [Visual Basic](http://forums.parallax.com/showthread.php/89141-Standalone-cross-platform-Propeller-assembler/page3) by Filip S
 * [Visual Basic 6](http://forums.parallax.com/showthread.php/96822-serial-boot-loader?highlight=propeller+download+protocol+c%23) by Hippy
