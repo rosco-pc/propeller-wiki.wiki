@@ -33,7 +33,7 @@ Multiplication is a bit more complicated because the result gets scaled as a con
 
     mull  n1,n2     ' inexistent 32x32 multiplication, returns high 32 bits discards lower 32 bits
 n1  long  $2_0000
-n2  long  §3_0000
+n2  long  $3_0000
 
 yields $6_0000
 
