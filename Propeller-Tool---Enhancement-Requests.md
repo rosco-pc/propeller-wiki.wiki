@@ -1,4 +1,3 @@
-## Propeller Tool Enhancement Requests 
 This is a list of enhancements which Propeller Developers believe could be made to the Propeller Tool to provide more functionality than the latest released version delivers. It is also a useful guide to what a third-party developer of programming tools for the Propeller may wish to consider implementing to satisfy the perceived needs of developers.
 
 This page has been split into three sections -
