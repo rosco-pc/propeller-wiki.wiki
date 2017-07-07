@@ -1,4 +1,3 @@
-# WORD 
 A word is an unsigned integer. Unlike a [[long|LONG]] which is signed.
 
 **`WORD`** is used as a keyword in 4 different ways:
