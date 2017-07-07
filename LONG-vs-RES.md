@@ -1,4 +1,4 @@
-# How is RES different from LONG? 
+## How is RES different from LONG? 
 This is very difficult to explain, but understanding this is one of those Eureka moments that make you into a real Propeller assembly programmer.
 
 ![86d72083ff.jpg](http://www.ukimagehost.com/uploads/86d72083ff.jpg) As PropTool is compiling a spin program, with embedded assembler, it is keeping track of two important pointers.
