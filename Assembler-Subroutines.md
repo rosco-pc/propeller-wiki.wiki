@@ -1,4 +1,3 @@
-# Assembler Subroutines 
 Because [[Cog RAM]] may be modified at run-time, it is not necessary to have a hardware stack to handle subroutine calls within a Cog. A return address for a subroutine call can be placed within a Propeller JMP instruction which will then return execution to after the call. While this simplifies the design of the Cog architecture, it implicitly prevents recursive subroutine calls unless explicit action is taken to prevent return addresses from being overwritten. To use recursive calls will require the user program to implement a software stack for that purpose.
 
 There are two Propeller instructions which are used to implement subroutine calls; **`JMPRET`** and **`JMP`**, usually used in their immediate forms ( where the bottom 9 bits of the instruction represent the address in Cog RAM of where to jump to ).
