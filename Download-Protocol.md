@@ -1,4 +1,3 @@
-# Download Protocol 
 The following is based on the booter.spin file released by Chip Gracey of Parallax as an attachment to his message posting to the Parallax Propeller forum thread: ["Propeller ROM source code HERE"](http://forums.parallax.com/discussion/101483/propeller-rom-source-code-here).
 
 (Note from old page: Though there is no explicit copyright in the message or the attached source code, this Wiki editor believes U.S. copyright law interprets that as copyrighted with all rights reserved. However, this Wiki editor is not a lawyer.)
