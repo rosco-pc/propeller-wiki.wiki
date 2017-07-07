@@ -1,6 +1,4 @@
-## <span style"color: rgb(213, 7, 7);">**This page is still under construction, please use the discussion page for changes/improvement, comments, etc (Ale)**</span>== 
-
-# MATH 
+## **This page is still under construction**
 
 The propeller contains a 32 bit ALU with support for signed and unsigned basic arithmetic, a barrel shifter that makes all the difference and logic operations. Here it is assumed that you are familiar with the mnemonics used by the assembler, and that you know a bit of math. Some of these topics were covered in the "Propeller guts" document.
 (Note: all code was tested using [[pPropellerSim|pPropellerSim) and in the case of BCD math an actual propeller, too!]], but bugs could exist, use at your own risk, and read the terms of the license.
