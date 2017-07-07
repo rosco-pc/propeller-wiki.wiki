@@ -1,5 +1,3 @@
-# Max OS X Experiences 
-
 The intent of this page is to assist those using the various Propeller tools on the Apple Mac OS-X platform.
 
 ## Native tools 
