@@ -1,5 +1,3 @@
-# Converting Text Output Display Type 
-#  
 Frequently text output demos of various objects are written using either VGA_text.spin or TV_text.spin, but what if you only have the other type of display? Don't worry, conversion from one type of display to the other is a simple and straight forward process. VGA_text and TV_text are symmetric objects, meaning the same methods (with the same argument types) are located in both objects. Converting the demo is a 3 step process:
   1. In the the OBJ section, change "VGA_text" to "TV_text" (or "TV_text" to "VGA_text")
   1. Change the basepin argument in the start method for the text display. For the Propeller Demo Board the basepin for VGA is 16 and the basepin for TV is 12. For basepin values of other Propeller development boards, check [[this page|Dev Board Differences]] or the board's documentation. The lowest pin connected to the output is the basepin value.
