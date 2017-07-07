@@ -1,4 +1,3 @@
-# Full Duplex Serial 
 (and other asynchronous serial variations)
 
 | [Full Duplex Serial](http://obex.parallax.com/objects/54/) | Created by: Chip Gracey | The original "Full Duplex Serial" |
