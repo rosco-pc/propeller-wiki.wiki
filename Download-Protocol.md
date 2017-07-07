@@ -7,7 +7,9 @@ In the Parallax Propeller forum thread titled "Standalone, cross-platform Propel
 
 Also posted by Chip Gracey of Parallax is a SPIN object for loading a Propeller from a Propeller, in the thread titled ["Propeller Loader"](http://http://forums.parallax.com/discussion/86311/propeller-loader)
 
-Chip Gracey's ["Minimal Spin bootstrap code for assembly language launch"](http://forums.parallax.com/showpost.php?p=591803&postcount=28) is also a handy reference.
+Chip Gracey's ["Minimal Spin bootstrap code for assembly language launch"](http://http://forums.parallax.com/discussion/comment/591803#Comment_591803) is also a handy reference.
+
+DeSilva has prepared a quite readable article about self-clocking data streams and the "Three-Bit-Protocol" [here (Propeller Forum)](http://forums.parallax.com/showthread.php/97913-The-3-Bit-Protocol) some time ago...
 
 ## Three Bit Protocol (3BP) 
 The Propeller uses an adaptive Three Bit Protocol (3BP) for serial signaling which works at most any bit rate, at the cost of reduced throughput because of signaling overhead. 3BP symbols begin high with an idle line, followed by either one or two bit times low to signal a one or zero bit respectively. These two bit times are referred to as T1 and T2.
@@ -185,5 +187,3 @@ All communication with the Propeller is done using 3BP sent as 32 bit longs, lea
 * [C#](http://forums.parallax.com/showthread.php/89141-Standalone-cross-platform-Propeller-assembler/page3) (Search for Roadster)
 * [Visual Basic](http://forums.parallax.com/showthread.php/89141-Standalone-cross-platform-Propeller-assembler/page3) by Filip S
 * [Visual Basic 6](http://forums.parallax.com/showthread.php/96822-serial-boot-loader?highlight=propeller+download+protocol+c%23) by Hippy
-----
-DeSilva has prepared a quite readable article about self-clocking data streams and the "Three-Bit-Protocol" [here (Propeller Forum)](http://forums.parallax.com/showthread.php/97913-The-3-Bit-Protocol) some time ago...
