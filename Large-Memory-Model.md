@@ -1,4 +1,3 @@
-# Large Memory Model 
 The Propeller comes with two in built programming environments:
 * **[[Assembler|Assembler]]** is the fastest possible code, but because it runs in [[Cog RAM|Cog RAM]] it is limited to an absolute maximum of 496 instructions.
 * **[[Spin|Spin]]** runs from [[Hub RAM|Hub RAM]], and so can use up to 32KB for code. But because it is a virtual machine running a byte code it is many times slower than assembler. Some say 40-100 times slower, depending on the specific code.
