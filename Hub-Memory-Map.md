@@ -1,5 +1,3 @@
-# Hub Memory Map 
-
 Hub memory contains 65536 bytes (or 32768 words, or 16384 longs). [[Hub Ram|Hub Ram) uses half of this space ($0000-$7FFF) and ROM uses the other half ($8000-$FFFF]].
 
 | $0000 | LONG ClkFreq | This value is created by the spin compiler, and is equivalent to the system variable _CLKFREQ that may be set in the Spin [[Top Object](Top Object). If a user program changes the frequency using the [CLKSET](CLKSET) command, it should also update this value. Default is 12,000,000 which is the approximate frequency of [RCFAST|RCFAST]] mode. |
