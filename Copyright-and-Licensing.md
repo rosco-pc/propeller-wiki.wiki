@@ -1,4 +1,4 @@
-# I've Found some Propeller Code, now what? 
+## I've Found some Propeller Code, now what? 
 As annoying as the idea is, the reality is all computer code comes with both a copyright and a license. For those not having any real experience with this, Here's a summary of a recent forum thread on this topic, that should leave you with a fairly good idea of how things work and what you need to do, if you want to use / incorporate other code into your own work.
 
 ## Copyright 
