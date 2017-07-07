@@ -1,4 +1,4 @@
-# My Assembler Routine Is Doing Something Weird! What's Wrong? 
+## My Assembler Routine Is Doing Something Weird! What's Wrong? 
 
 We've all been there. You've got an assembler routine; in an earlier version it worked perfectly, but now it's doing something really weird. You're read it through over and over, and it looks fine. But still it does something weird. And debugging facilities on the Propeller are non-existent. What on earth is wrong?
 
