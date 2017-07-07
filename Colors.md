@@ -1,4 +1,3 @@
-# Colors 
 For the VGA output the number of colors is simply hardwired to 64 colors (2 bits per base color red, green and blue, six bits in total).
 But for [composite video](http://en.wikipedia.org/wiki/Composite_video) the situation is much more complex and depends on the software driver.
 Not all drivers are available for both [PAL](http://en.wikipedia.org/wiki/PAL) and [NTSC](http://en.wikipedia.org/wiki/NTSC) and at the moment there are no TV drivers available for the French/Russian [SECAM](http://en.wikipedia.org/wiki/SECAM) system.
