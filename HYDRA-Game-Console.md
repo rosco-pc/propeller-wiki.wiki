@@ -1,5 +1,3 @@
-# Hydra Game Console 
-
 The [Hydra Game Development Kit](http://www.parallax.com/detail.asp?product_id=32360) includes:
 * The HYDRA Game Console with 128K EEPROM and a plethora of I/O interfaces.
 * 9V DC Power Wall Adapter.
