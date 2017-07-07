@@ -1,5 +1,3 @@
-# DMX 
-
 DMX512-A is an [RS-485](http://en.wikipedia.org/wiki/RS-485) based communications protocol that is most commonly used to control stage lighting and effects. Wikipedia has lots of [background information](http://en.wikipedia.org/wiki/DMX512-A). And there is a web site dedicated to [DMX](http://www.dmx512.com/web/light/dmx512/index.htm), and another that has the [full standard](http://www.usitt.org/standards/DMX512.html)
 
 ## Drivers 
