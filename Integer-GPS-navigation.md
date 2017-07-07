@@ -1,4 +1,3 @@
-## Integer GPS navigation 
 This page will discuss a little bit of GPS navigation, and a possible approach using integers only and cartesian planar projection.
 
 ### A little bit of background 
