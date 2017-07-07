@@ -1,11 +1,11 @@
 # Download Protocol 
-The following is based on the booter.spin file released by Chip Gracey of Parallax as an attachment to his message posting to the Parallax Propeller forum titled: ["Propeller ROM source code HERE"](http://forums.parallax.com/showpost.php?p=711064&postcount=1).
+The following is based on the booter.spin file released by Chip Gracey of Parallax as an attachment to his message posting to the Parallax Propeller forum thread: ["Propeller ROM source code HERE"](http://forums.parallax.com/discussion/101483/propeller-rom-source-code-here).
 
-Though there is no explicit copyright in the message or the attached source code, this Wiki editor believes U.S. copyright law interprets that as copyrighted with all rights reserved. However, this Wiki editor is not a lawyer.
+(Note from old page: Though there is no explicit copyright in the message or the attached source code, this Wiki editor believes U.S. copyright law interprets that as copyrighted with all rights reserved. However, this Wiki editor is not a lawyer.)
 
-In the Parallax Propeller forum thread titled "Standalone, cross-platform Propeller assembler", Chip Gracey of Parallax also [posted a message](http://forums.parallax.com/showpost.php?p=613143&postcount=25) with the attachments: source for a download program written in Delphi Pascal, and a text explanation of the download protocol.
+In the Parallax Propeller forum thread titled "Standalone, cross-platform Propeller assembler", Chip Gracey of Parallax also [posted a message](http://forums.parallax.com/discussion/comment/613143/#Comment_613143) with the attachments: source for a download program written in Delphi Pascal, and a text explanation of the download protocol.
 
-Also posted by Chip Gracey of Parallax is a SPIN object for loading a Propeller from a Propeller, in the thread titled ["Propeller Loader"](http://forums.parallax.com/showpost.php?p=591445&postcount=1)
+Also posted by Chip Gracey of Parallax is a SPIN object for loading a Propeller from a Propeller, in the thread titled ["Propeller Loader"](http://http://forums.parallax.com/discussion/86311/propeller-loader)
 
 Chip Gracey's ["Minimal Spin bootstrap code for assembly language launch"](http://forums.parallax.com/showpost.php?p=591803&postcount=28) is also a handy reference.
 
