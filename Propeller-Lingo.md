@@ -1,4 +1,3 @@
-# Propeller Lingo 
 This page is dedicated to the growing number of Propeller specific terms, used elsewhere in this WikiSpace. Unlike most all other CPUs, the Propeller is a multi-processor design, featuring deterministic timing, no interrupts and highly flexible on board hardware and I/O capability.
 
 ## ** What is a COG?** 
