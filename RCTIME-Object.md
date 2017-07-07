@@ -1,4 +1,3 @@
-# RCTIME Object 
 by Beau Schwabe
 
 This object measures the time constant of an RC circuit. You can use RCTIME to read a variable resistance such as a potentiometer (e.g., volume knob or joystick), photosensor (CdS cell), thermistor (temperature), etc.
