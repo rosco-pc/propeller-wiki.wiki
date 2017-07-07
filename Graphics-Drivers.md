@@ -1,4 +1,3 @@
-# Graphics Drivers 
 ## Tiles and Sprites drivers 
 | **Driver name** | **Location** | **Resolution (WxH)** | **Tiles** | **Sprites** | **[[Color|Colors]] [[Palette|Palette Mode]]** | **[[Cogs|Propeller Lingo#cog]]** | **Source files** |
 |----|----|----|----|----|----|----|----|
