@@ -1,5 +1,3 @@
-# Bootloaders 
-
 ### Quick LInks 
 
 [AiChip Bootloader](http://forums.parallax.com/showthread.php/96822-serial-boot-loader) ( AiLoad32 - VB6 )
