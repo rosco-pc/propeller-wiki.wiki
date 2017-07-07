@@ -1,4 +1,3 @@
-# Propeller Demo Board 
 I'm going to assume you have the entire [Propeller Starter Kit](http://www.parallax.com/Store/Microcontrollers/PropellerProgrammingKits/tabid/144/CategoryID/20/List/0/SortField/0/Level/a/ProductID/382/Default.aspx) which includes the propeller demo board.
 (It's possible to get the [Propeller Demo Board by itself](http://www.parallax.com/Store/Microcontrollers/PropellerDevelopmentBoards/tabid/514/CategoryID/73/List/0/Level/a/ProductID/340/Default.aspx?SortField=ProductName%2cProductName)).
 
