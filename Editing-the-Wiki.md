@@ -17,15 +17,13 @@ Think of the Wiki as an encyclopedia of topics related to the Propeller. Try to 
 Don't worry about being comprehensive. If you omit things and they're important, someone else can add them later.
 
 ## Editing 
-Just hit the "Edit This Page" button at the top of the page you want to change. You start with a Visual Editor, but you can change to a Text Editor which accepts standard wikitext markup if you prefer. If ever you get strange things happening in the Visual Editor, it's often a good idea to switch to the Text Editor to see what's wrong.
+Just hit the "Edit" button at the top of the page you want to change. You start with a Visual Editor, but you can change to a Text Editor which accepts standard wikitext markup if you prefer. If ever you get strange things happening in the Visual Editor, it's often a good idea to switch to the Text Editor to see what's wrong.
 
 ## Creating a new page 
-Click "New Page" in the list of actions at the top of the column on the left. You'll have to be logged in to see it. You then get to choose the page name. Try to make this brief but descriptive of the content. It appears in lists elsewhere in the system and needs to be obvious.
+Click the "New Page" button at the top of the page. You'll have to be logged in to see it. You then get to choose the page name. Try to make this brief but descriptive of the content. It appears in lists elsewhere in the system and needs to be obvious. Use '_' instead of spaces.
+Make sure that you add a link to the new page in one of the existing pages.
 
 ## Formatting 
-### Title 
-At the top of every new page, place a title. Often this is the same as the page name, but here you can be more verbose. For example the name of this page is "Editing the Wiki", but the title is "Editing the Propeller Wiki". Format this as **Heading 1**, either using the drop down menu or by placing **=** before and after the title.
-### Section Title 
-Then for each section of the page, give a section title. Format this as **Heading 2** (use ` ```==``}} before and after the title) and subsections as **Heading 3** which is marked with {{ }}{{``===``
-### Code 
-For multiline snippets of code, create a code section with place `**`[[code]]``**}} at the start and end. For the odd keyword that you want to display in-line, make the font monospaced bold, by putting {{**``{{**``**}} at the start and {{**``**}}`**` at the end.
+Please see the [github help](https://help.github.com/categories/writing-on-github/) for how to format a wiki page. We try to use markdown wherever possible.
+
+ 
