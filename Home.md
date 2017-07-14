@@ -2,7 +2,7 @@
 
 This site is dedicated to documenting interesting stuff related to the [Parallax](http://www.parallax.com/propeller/) [Propeller](http://en.wikipedia.org/wiki/Parallax_Propeller) microcontroller.
 
-This will only grow into something worthwhile if people contribute to it. Please feel free to add new material, or edit and improve what's here. If you don't feel confident enough to [edit a page](https://help.github.com/categories/writing-on-github/), or if you have a question or suggestions for improving a page, add an issue
+This will only grow into something worthwhile if people contribute to it. Please feel free to add new material, or edit and improve what's here. If you don't feel confident enough to [[edit a page|Editing-the-Wiki]], or if you have a question or suggestions for improving a page, add an issue
 
 ## [Software](Software) 
 A bunch of information about programming the Propeller.
