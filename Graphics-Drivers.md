@@ -1,17 +1,8 @@
 ## Tiles and Sprites drivers 
-| **Driver name** | **Location** | **Resolution (WxH)** | **Tiles** | **Sprites** | **[[Color|Colors]] [[Palette|Palette Mode]]** | **[[Cogs|Propeller Lingo#cog]]** | **Source files** |
+| Driver name | Location | Resolution (WxH) | Tiles | Sprites | [[Color|Colors]] [[Palette|Palette Mode]] | [[Cogs|Propeller Lingo#cog]] | Source files |
 |----|----|----|----|----|----|----|----|
 | COP | On [[Hydra Book|Game Programming for the Propeller Powered Hydra]] CD |   |   |   |   |   | cop_drv_010.spin |
-| [[DK|DK Graphics Driver) | As part of latest [Dodgy Kong zip](http://forums.parallax.com/forums/attach.aspx?a=14566]] | 256x224 | 32x28 map
-----
-8x8 pixels/tile | 34 total
-----
-Number per line depends on cogs used
-----
-16x16 pixels | 4 colors per individual tile
-----
-4 colors per individual sprite | 3+ | sw_dk_gfx_renderer_015.spin
-sw_dk_tv_drv_022.spin |
+| [[DK|DK Graphics Driver]] | As part of latest [Dodgy Kong zip](http://forums.parallax.com/discussion/94733/donkey-kong-now-playable) | 256x224 | 32x28 map <br> 8x8 pixels/tile | 34 total <br> Number per line depends on cogs used <br> 16x16 pixels | 4 colors per individual tile 4 colors per individual sprite | 3+ | sw_dk_gfx_renderer_015.spin, sw_dk_tv_drv_022.spin 
 | HEL | On [[Hydra Book|Game Programming for the Propeller Powered Hydra]] CD | 160x192? | 10x12 map
 ----
 16x16 pixels/tile
