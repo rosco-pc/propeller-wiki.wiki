@@ -1,4 +1,3 @@
-# Propeller Manual 
 ## *by Jeff Martin* 
 ### ISBN 1-928982-38-7 
 A 438 page book which comes included in the box with the Propeller Starter Kit.

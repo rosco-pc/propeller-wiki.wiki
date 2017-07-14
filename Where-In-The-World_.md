@@ -1,4 +1,3 @@
-# Where in the World... 
 ## ...are Propeller Users? 
 The Propeller Wiki [stats](http://propeller.wikispaces.com/space/stats/overview) give an indication of where visitors to this site are from are from.
 There is a [Propeller Head Map](http://www.frappr.com/?a=constellation_map&mapid=137440632850) where lots of people from the [Propeller Chip Forum](http://forums.parallax.com/forumdisplay.php/65-Propeller-1-Multicore-Microcontroller) have marked their location. You can add your own pin if you like.

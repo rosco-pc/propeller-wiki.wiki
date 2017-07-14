@@ -1,5 +1,3 @@
-# Books, References and Tutorials 
-##  
 ## Books 
 * [[Game Programming for the Propeller Powered Hydra|Game Programming for the Propeller Powered Hydra]]
 * [[Programming and Customizing the Multicore Propeller Microcontroller|Programming and Customizing the Multicore Propeller Microcontroller]]

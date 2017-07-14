@@ -1,5 +1,3 @@
-# **pProp040** 
-
 pProp040 is a new design in the pPropQL series, based around a MC68(LC)040 and a Parallax Propeller. (While it is not intended to run any QL software per-se nothing impedes it either. A reconfiguration of the memory map may be needed.)
 This system builds on the experience gained through the other systems but using a even more powerful processor.
 

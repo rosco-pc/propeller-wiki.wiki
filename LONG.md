@@ -1,4 +1,3 @@
-# LONG 
 In Spin a long is a signed integer. Unlike [[words|WORD]] and [[bytes|BYTE]] which are unsigned. In assembler it's your choice whether it's signed or not, depending on what operand variants you use.
 
 **`LONG`** is used as a keyword in 4 different ways:

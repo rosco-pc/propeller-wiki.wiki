@@ -1,5 +1,3 @@
-# Packaging Propeller Software 
-#  
 Generally speaking, it is a good idea to publish complete packages for others to learn from. This page is about sharing tips and tricks for doing this. If you are into the prop (and that's a safe bet if you are here reading now), adding this value will grow the community of Propeller enthusiasts. The more the merrier**.**
 ##  
 ## **Identify target Propeller Setup(s) and Clock speed(s)** 

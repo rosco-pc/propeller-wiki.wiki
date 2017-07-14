@@ -1,4 +1,3 @@
-# pPropQL 
 A hardware emulator of the SinclairQL using the propeller. For a MC68020 based one see [[pPropQL020|pPropQL020]]
 
 **Note**: The original thread at [Parallax' forums is here](http://forums.parallax.com/forums/default.aspx?f=25&m=345196)

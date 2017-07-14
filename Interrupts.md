@@ -1,5 +1,3 @@
-## Interrupts 
-
 The Propeller does not use interrupts as most other microcontrollers do; all external signalling events must be detected by `polling` or waiting for an incoming line to go `HIGH` or `LOW`. With the Propeller's multi-Cog architecture this is not as much of a problem as it would be for a single core processor.  The Propeller can designate one or more Cogs to 'interrupt handling'...idling until the appropriate signal conditions are met.  Other Cogs can continue processing unaffected.
 
 Multiple interrupts where response latency is not critical can be handled by a single Cog polling each 'interrupt line' in a cyclic manner and responding as appropriate. Where low latency is required a single Cog can wait for the interrupt to occur and respond within just a few clock cycles. Such a Cog can only handle a single interrupt, but with multiple Cogs that again is not so much of a problem.

@@ -1,4 +1,3 @@
-# Cog RAM 
 Cog RAM is the memory local to each [[Cog|Propeller Lingo#Cog]].  It consists of `496 longs` of general purpose RAM for code and data plus another `16 longs` as special purpose registers.  Which gives each COG `512 longs` total.
 
 The general purpose memory is addressed from `$000` and continuing to `$1EF`.  The 16 special purpose registers are mapped from `$1F0` to `$1FF` (see below).

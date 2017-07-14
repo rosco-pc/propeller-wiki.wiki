@@ -1,5 +1,3 @@
-# Assembly Programming 
-
 Cog assembler programs are embedded within Spin source code by including them in a DAT section.
 
 While compilation and assembly is underway there are two separate addressing concepts in play; the address of where the assembly code is in Hub memory ( and Eeprom and download image ) and the address in Cog memory when the assembly code is loaded for execution at runtime. These are very distinct addresses but both are important.

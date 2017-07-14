@@ -1,4 +1,3 @@
-# Object Reference 
 These objects are organized in the same format as [OBEX](http://obex.parallax.com), but are not limited to those found in the Object Exchange.
 ## Data Storage 
 * Basic I2C Driver

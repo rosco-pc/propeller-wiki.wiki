@@ -1,4 +1,3 @@
-# Hub RAM 
 Hub RAM is the primary memory of the Propeller chip. It is entirely separate from [[Cog RAM|Cog RAM]].
 
 A program running in a Cog (whether a user program or the Propeller Spin Interpreter) has access to the Hub RAM through the use of `RDLONG`, `RDWORD`, `RDBYTE`, `WRLONG`, `WRWORD` and `WRBYTE` instructions. The design of the Propeller is such that all of these instructions are 'atomic', which means that they will always complete in full, never partially, and if two Cogs do write to the same Hub RAM location, the value placed will be that of the last written. The value placed will never be a mix of what both Cogs attempted to write. Use of [[Locks|Locks]] can be used to prevent non-atomic access to larger areas of Hub RAM.

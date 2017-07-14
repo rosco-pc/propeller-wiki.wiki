@@ -9,18 +9,21 @@ In linux you replace the font in two places, wine and Xwindows.
 Wine will keep it in ~/.wine/drive_c/windows/fonts/
 Gnome/Xwindows location used to be able to use the Gnome file manager to access 'fonts:*/', but that no longer works for me (Ubuntu 8.1).
 
-What worked for me was:
+What worked for me(?) was:
 ```
-
 cd /tmp
 wget --content-disposition http://forums.parallax.com/attachment.php?attachmentid=53903&d=1212437073
 sudo mkdir /usr/share/fonts/truetype/myfonts/
 cd /usr/share/fonts/truetype/myfonts/
 sudo unzip /tmp/Parallax.ttf.zip
 sudo fc-cache -f -v .
-
 ```
 
+You can keep the font in your user's home:
+```
+~$ ls -l .fonts/Parallax.ttf
+-rw-r--r-- 1 yeti yeti 50572 Mär 14 22:08 .fonts/Parallax.ttf
+```
 
 ## Windows 
 
@@ -33,8 +36,7 @@ The instructions are:
   1. copy/backup the original Parallax.ttf file that get puts in the windows font directory.
   1. open the Parallax.ttf file with fontforge.
   1. When prompted import none of the bitmap fonts.
-  1. Select Element->Font Info
-  1. Update the version name and comments. (ONLY!)
+  1. Select Element->Font Info  1. Update the version name and comments. (ONLY!)
   1. Choose File->Generate Fonts
   1. Overwrite your Parallax.ttf
 

@@ -1,4 +1,3 @@
-# Game Programming for the Propeller Powered Hydra 
 ## *by André LaMothe* 
 ### ISBN 1-928982-40-9 
 An 812 page book which comes included in the box with the Hydra Console. It is also for sale separately.

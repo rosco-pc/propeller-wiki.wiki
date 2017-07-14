@@ -1,5 +1,3 @@
-# Strings 
-
 ## Introduction 
 
 A string is just a sequence of characters, one after another, but first; what is a character ?

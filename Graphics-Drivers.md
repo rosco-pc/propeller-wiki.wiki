@@ -1,4 +1,3 @@
-# Graphics Drivers 
 ## Tiles and Sprites drivers 
  Driver name | Location | Resolution (WxH) | Tiles | Sprites | [[Color|Colors]] [[Palette|Palette Mode]] | [[Cogs|Propeller Lingo#cog]] | Source files 
 ----|----|----|----|----|----|----|----
@@ -11,8 +10,6 @@ VGA Learning Driver | [Propeller forum](http://forums.parallax.com/forums/defaul
 NTSC Tutorial | [Hydra forum](http://forums.parallax.com/forums/default.aspx?f=33&m=277812) | 188x244 | N/A | N/A | N/A | 1 | BAM_50_Line_Driver_01.spin
 8x8 Tile Driver Tutorial | [Hydra forum](http://forums.parallax.com/forums/default.aspx?f=33&m=288732) | 376x240 | 30x64 tile map, 8x8 tiles, smooth scroll in X and Y, rows can be added but need to be at least 30. | Any height, width can be 4, 8, 16, 32, 64, etc. pixels. Add sprites until the driver chokes, then add more cogs... ;-) | One byte per pixel, use the Hydra palette. | 5+ | See post in forum.
 
-
-
 ## Character mode driver 
 
 TV_Text is in the standard library. PAL/NTSC support, 40 columns, 12 lines. or 16 lines for NTSC and PAL respectively.
@@ -21,7 +18,6 @@ TV_Text is in the standard library. PAL/NTSC support, 40 columns, 12 lines. or 1
 This driver was further developed in this [thread](http://forums.parallax.com/forums/default.aspx?f=25&p=2&m=220192), into 2 versions plus some derived works to make it compatable with TV_Text. Look for the downloads from Hippy for the merged versions that have added easy to use Pin and mode selection.
 
 Note that there is a improved graphics driver [SDM_graphics_XOR](http://obex.parallax.com/objects/310/), that is an extension to the standard graphics.spin to support XOR mode that can replace double buffering, and uses the internal fonts. This reduced memory usage might mean you do not need a text mode driver.
-
 
 ## raster-based, non-tiled graphics system(s) 
 

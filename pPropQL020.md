@@ -1,5 +1,4 @@
-# pPropQL020 by Pacito.Sys 
-
+## ... by Pacito.Sys 
 
 An extended version of [[pPropQL|pPropQL]]. As MC68008 are scarce and I have some, plenty, MC68EC020s I decided to improve pPropQL with a more powerful processor, more memory, programmable logic and loads of fun.
 

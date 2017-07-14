@@ -1,5 +1,3 @@
-## pPropellerSim 
-
 It is a Parallax Propeller Simulator with a twist it allows you to edit, compile and debug your assembler code. In that sense it is not a complete simulator, but has enough to let you program comfortably.
 
 Note: This program requires java v1.5 or better to run. If you want to make it run

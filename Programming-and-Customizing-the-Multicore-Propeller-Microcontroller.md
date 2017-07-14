@@ -1,4 +1,3 @@
-# Programming and Customizing the Multicore Propeller Microcontroller 
 ## *by Jeff Martin, Andy Lindsay, Martin Hebel, Hanno Sander, Shane Avery, Joshua Hintze, Andre’ LaMothe, Vern Graner, Chip Gracey* 
 ### ISBN 978-0071664509 
 

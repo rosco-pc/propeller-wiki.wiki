@@ -1,5 +1,3 @@
-### **Fixed Point Math** 
-
 Fixed point Math makes reference to a way of number representation that allows fast calculations without all the burden of a full floating point implementation with some floating point advantages, i.e decimal places. This article will be focused in 16.16 Fixed point numbers (aka FP16.16).
 
 This representation has important properties:

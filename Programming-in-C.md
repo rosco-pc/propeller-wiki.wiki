@@ -1,5 +1,3 @@
-# Programming in C 
-
 ## Propeller-GCC 
 ANSI C/C++ GCC Compiler and tools funded by Parallax.
 Actively developed and supported.

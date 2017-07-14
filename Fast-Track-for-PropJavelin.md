@@ -1,5 +1,3 @@
-# Fast-Track for the PropJavelin 
-
 This document is a fast-track guide to getting the PropJavelin up and running for those who have no experience with Parallax's [Javelin Stamp](http://www.parallax.com/tabid/255/Default.aspx) Product.
 
 PropJavelin is a project to implement the functionality of the Javelin Stamp on the Propeller Chip. This is the implementation of a JVM which runs on the Propeller to allow Java(TM) programming of the Propeller. Java program development is undertaken using a modified version of the Javelin Stamp IDE.

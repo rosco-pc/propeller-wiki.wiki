@@ -1,5 +1,3 @@
-What good is a *bad pointer*?
-
 **what defines *bad* ?**
 
 In the bad old days [of C], a bad pointer was one which did not point to

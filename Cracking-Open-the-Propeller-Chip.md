@@ -1,5 +1,3 @@
-# Cracking Open the Propeller Chip 
-
 ### Decoding the Spin Interpreter 
 
 Chip Gracey (Parallax) : Can anyone out there figure out how to get the proper binary image of the current Spin interpreter from ROM?

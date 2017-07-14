@@ -1,5 +1,3 @@
-# Development Board Differences 
-
 When programming for the Propeller it's useful to know the output pin and crystal differences between the various development boards.
 
 If you have the details for another board please add it. If the pins are identical to one of the dev boards already listed, then don't use another column, just add the name of the board in the heading of the existing column.
