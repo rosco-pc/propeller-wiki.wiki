@@ -32,11 +32,22 @@ Additionally note that the instruction executed could call a routine that lies e
 
 ```
 
-==Implementations== 
-At the time of writing, a few people have experimented with the scheme and written some small LMM programs which do work. However there is as yet no definitive version of the scheme, and various tools implement slightly different versions of LMM code.
-Bill Henning is working on an LMM Macro Assembler/Linker.
-ImageCraft have implemented LMM in their [[C compiler|Programming in C]].
-Ross Higson has implemented LMM in his [[Catalina C compiler|Programming in C - Catalina]]
+Note that FJMP could be implemented by `rdlong pc,pc`, so it does not have to be a subroutine. Also note that short branches can be implemented with `add pc,#N` and `sub pc,#N`.
+
+PropGCC and fastspin implement FCACHE by having a count of longs to read rather than by using a NULL terminated code block. This allows 0's (NOPs) to be embedded in the code, although in practice this probably isn't a real advantage. PropGCC automatically uses FCACHE for small loops and for small recursive functions. fastspin does so for small loops only.
+
+Implementations
+----------------
+
+At the original time of writing, a few people have experimented with the scheme and written some small LMM programs which do work. However there is as yet no definitive version of the scheme, and various tools implement slightly different versions of LMM code.
+
+- Bill Henning is working on an LMM Macro Assembler/Linker.
+- PropGCC implements LMM in its [[C compiler|Programming in C]].
+- PropBasic supports LMM for Basic programming.
+- fastspin allows conversion of Spin source code to LMM binaries.
+- ImageCraft have implemented LMM in their [[C compiler|Programming in C]].
+- Ross Higson has implemented LMM in his [[Catalina C compiler|Programming in C - Catalina]]
+
 More details and much discussion can be found in the [original thread](http://forums.parallax.com/showthread.php?89640) [(old forum)](http://forums.parallax.com/forums/default.aspx?f=25&m=154421).
 
 ### LMM Kernel Specification - Pacito version 
@@ -62,6 +73,10 @@ Details of the Reversed Large Memory Model can be found [[here|LMM Phil Pilgrim 
 ## Thumb-style Code 
 An extension to the Large Memory Model scheme is a Thumb-style ( similar to that developed by ARM(R) ) representation where 16-bit ( word ) codes are used to represent a subset of the native 32-bit Propeller instructions. Word instructions are fetched from hub memory, decoded, expanded and then executed.
 While consequently slower in execution than the Large Memory Model, up to 16K instructions can be held in hub memory. Execution should also be faster than when interpreting any arbitrary bytecode such as that used by Spin.
+
+Ross Higson implemented something similar to this as the Compressed Memory Model (CMM) in his [[Catalina C Compiler|Programming in C - Catalina]].
+
+PropGCC also implements a (different) CMM. The PropGCC assembler (gas) supports switching between compressed and uncompressed modes on the fly, allowing FCACHE to be used with CMM.
 
 AiChip Industries has proposed a Thumb VM implementation and produced proof of concept code. Without appropriate development tools the use of Thumb VM is not practical at the current time.
 
