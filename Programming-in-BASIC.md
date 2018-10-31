@@ -1,4 +1,4 @@
-# Programming In BASIC 
+# Programming in BASIC 
 
 ## FastSpin-BASIC
 
