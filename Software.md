@@ -8,12 +8,15 @@ A bunch of information about programming the Propeller.
 * [[Books, References and Tutorials|Books References Tutorials]]
 * [[Packaging Propeller Software|Packaging Propeller Software]], about how to distribute the software you have written.
 * [[I've found some Propeller Code|Copyright and Licensing]] and want to use / incorporate it into my project, what do I need to do?
+
 * [[Programming in BASIC|Programming in BASIC]]
 * [[Programming in C|Programming in C]]
 * [[Programming in C - Catalina|Programming in C - Catalina]]
+* [[Programming in Forth|Programming in Forth]]
 * [[Programming in Java|Programming in Java]]
 * [[Programming in Pascal|Programming in Pascal]]
-* [[Programming in Forth|Programming in Forth]]
+* [[Programming in Spin|Programming in Spin]]
+
 * [[Download Protocol|Download Protocol]]
 * [[Converting Text Output Display Type|Converting Text Output Display Type]] from VGA_text to TV_text and vice versa.
 * [[Managing Concurrency|Managing Concurrency]] (inter COG communications)
