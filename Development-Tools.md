@@ -11,6 +11,9 @@ Tools to help you in developing software for the Propeller chip.
 * [PropWare](https://david.zemon.name/PropWare/): C++ objects and CMake build system (includes Simple Library, libpropeller, libarduino, and PropWare's own namespace)
 * [Programming in C - Catalina](Programming-in-C---Catalina)
 # BASIC
+* [PropBasic](https://github.com/parallaxinc/PropBASIC) is probably the most popular BASIC for Prop1. It compiles a version of BASIC derived from SX Basic to Propeller assembly language.
+* [fastspin](https://github.com/totalspectrum/spin2cpp/releases) compiles not only Spin, but also a BASIC dialect that is derived from FreeBasic/QBasic. BASIC programs can call Spin objects and vice-versa. It also supports Prop2.
+
 # FORTH
 # Miscellaneous
 * [Debuggers, Emulators and Disassemblers ](Debuggers-and-Emulators)
