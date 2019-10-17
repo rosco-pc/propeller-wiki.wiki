@@ -19,6 +19,6 @@ Hub memory contains 65536 bytes (or 32768 words, or 16384 longs). [[Hub Ram]] us
 | $F800-$FFBF | Boot Loader | On reset, the hardware copies 496 long words from this address range into cog 0's [[Cog Ram]]. $FBB4-$FFBF (cog $0ED-$1EF) are copied but the boot loader doesn't use them in any way. $FF00-$FF5F (cog $1C0-$1D7) contain a copyright notice. |
 | $FFC0-$FFFF | Unused | These long words are part of the space allocated for the boot loader but are not copied. |
 
-## See Also
+** See Also
 
 [[Hub Ram]] | [[Cog Ram]]
