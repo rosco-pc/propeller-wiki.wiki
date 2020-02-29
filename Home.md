@@ -22,5 +22,5 @@ Online magazine with lots of links to interesting stuff about the Propeller. (no
 * <span style="display: block; text-align: left;">[[Links|Links to other sites related to the Propeller]] to other sites related to the Propeller. </span>
 * <span style="display: block; text-align: left;">[[#Propeller on IRC|Join us on IRC!]] - Chat with other Propeller users in real time </span>
 
-## [Propeller 2](Propeller II)
+## [[Propeller II]]
 Rumored information about the next generation [[Propeller II]] <span style="font-size: 60%;">(Updated as new information is revealed)</span>
