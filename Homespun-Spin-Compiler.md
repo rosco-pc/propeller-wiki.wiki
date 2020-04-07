@@ -2,7 +2,8 @@ Homespun is a command-line Spin compiler that reads .spin files and outputs .eep
 
 Homespun is a personal project and not a professional product. Use Homespun at your own risk.
 
-Download the executable here:[Propeller forum thread](http://forums.parallax.com/showthread.php?106401).
+Download the executable here: [Propeller forum thread](https://forums.parallax.com/discussion/106401).  
+_(Check the thread's end too for smashed old bugs and not yet merged PRs and resulting updated binaries. — 20200407, yeti)_
 
 In my testing, Homespun generates output that is identical to Proptool's (except the occasional least-significant bit in floating-point constants), which was my original goal. Now I'm using Homespun as a testbed to try out extensions to the compiler and the language. All information here is subject to change as Homespun continues to evolve.
 
