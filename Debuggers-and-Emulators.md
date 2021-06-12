@@ -82,9 +82,9 @@ GEAR also has a plug-ins interface that allows external hardware to be emulated.
 
 Main version development stopped in 2007 (asterisk user), but others users had made new versions with enhancements and corrections.
 
-Original asterik's version of GEAR can be found at the [project page](http://sourceforge.net/projects/gear-emu/) or on the [forums](http://forums.parallax.com/showthread.php?91084-GEAR-Propeller-Debugging-Environment&p=624986#post624986).
-Version up to 2009 on the [forum ("More GEAR" thread)](http://forums.parallax.com/showthread.php/100380-More-GEAR-Improved-Emulation-of-the-Propeller).
-From 2014, latest version on the forum [Improved GEAR Emulator](http://forums.parallax.com/showthread.php/156347-Improved-GEAR-Emulator).
+Original asterik's version of GEAR can be found at the [project page](https://github.com/davispuh/gear-emu) or on the [forums](https://forums.parallax.com/discussion/91084/gear-propeller-debugging-environment/p1).
+Version up to 2009 on the [forum ("More GEAR" thread)](https://forums.parallax.com/discussion/100380/more-gear-improved-emulation-of-the-propeller/p1).
+From 2014, latest version on the forum [Improved GEAR Emulator](https://forums.parallax.com/discussion/156347/improved-gear-emulator/p1).
 
 
 ## PropList 
