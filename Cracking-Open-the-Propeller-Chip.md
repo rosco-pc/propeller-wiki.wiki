@@ -28,7 +28,7 @@ Even knowing the mechanism used it wasn't a simple and straight forward process 
 
 ## Further Developments 
 
-The full source code for INTERPRETER, BOOTER, and RUNNER was released by Chip [here](http://forums.parallax.com/showthread.php/101483-Propeller-ROM-source-code-HERE?highlight=INTERPRETER+spin+booter)
+The full source code for INTERPRETER, BOOTER, and RUNNER was released by Chip [here](https://forums.parallax.com/discussion/101483/propeller-rom-source-code-here)
 
 
 ### Original Copy of this Page 
