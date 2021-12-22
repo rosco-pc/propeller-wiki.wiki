@@ -6,7 +6,7 @@ Harley Shanko : Did I just hear a challenge?
 
 Chip : Yep! Maybe it hasn't been pursued, out of consideration to Parallax, but if someone posts the correct binary, I'll post the original source code.
 
-Original thread : [here](http://forums.parallax.com/showthread.php/101336-Code-protect)
+Original thread : [here](https://forums.parallax.com/discussion/101336/code-protect)
 
 ## Overview 
 
