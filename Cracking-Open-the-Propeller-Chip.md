@@ -14,7 +14,7 @@ The Spin Interpreter along with the bootloader is stored in ROM, according to th
 
 "The booter is at $F800 and the interpreter is at $F004. You will not be able to disassemble these programs, though, since the data is scrambled and only gets unscrambled by the HUB during launching. This is the only 'code protection' that the chip has and it's designed to slow down others from making me-too Propeller-like chip products".
 
-Original thread : [here](http://forums.parallax.com/showthread.php/86555-COG-internals)
+Original thread : [here](https://forums.parallax.com/discussion/comment/594906)
 
 ## Cracked Open 
 
