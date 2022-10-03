@@ -5,7 +5,7 @@ Tools to help you in developing software for the Propeller chip.
 * [OpenSpin](https://github.com/parallaxinc/OpenSpin) a cross platform Spin compiler with enhancements
 * [Homespun Spin Compiler](Homespun-Spin-Compiler)
 * [BST, Brads Spin Tool: Mac, Linux and Windows native development](Mac-and-Linux-native-development)
-* [fastspin](https://github.com/totalspectrum/spin2cpp/releases) takes a very different approach from the other Spin compilers, as it produces LMM code instead of bytecode; binaries it makes are much faster but also much larger
+* [fastspin](https://github.com/totalspectrum/spin2cpp/releases) takes a very different approach from the other Spin compilers, as it produces LMM code instead of bytecode; binaries it makes are much faster but also much larger.  Compiling Propeller2 and Propeller1-Bytecode meanwhile is supported too.
 * [LAS](http://mikronauts.com/software-products/las-largos-lmm-assembler/) - Largos Assembler, supports standard PASM and LMM with assembler extensions for easy LMM programming
 * (new) [OpenSpin](https://github.com/ThiloA/OpenSpin) refactored to a more modern C++ dialect.  [Additionally some limits of the originals were dropped.](https://github.com/ThiloA/OpenSpin#improvements)
 
