@@ -1,14 +1,14 @@
-The following is based on the booter.spin file released by Chip Gracey of Parallax as an attachment to his message posting to the Parallax Propeller forum thread: ["Propeller ROM source code HERE"](http://forums.parallax.com/discussion/101483/propeller-rom-source-code-here).
+The following is based on the booter.spin file released by Chip Gracey of Parallax as an attachment to his message posting to the Parallax Propeller forum thread: ["Propeller ROM source code HERE"](https://forums.parallax.com/discussion/101483/propeller-rom-source-code-here).
 
 (Note from old page: Though there is no explicit copyright in the message or the attached source code, this Wiki editor believes U.S. copyright law interprets that as copyrighted with all rights reserved. However, this Wiki editor is not a lawyer.)
 
 In the Parallax Propeller forum thread titled "Standalone, cross-platform Propeller assembler", Chip Gracey of Parallax also [posted a message](http://forums.parallax.com/discussion/comment/613143/#Comment_613143) with the attachments: source for a download program written in Delphi Pascal, and a text explanation of the download protocol.
 
-Also posted by Chip Gracey of Parallax is a SPIN object for loading a Propeller from a Propeller, in the thread titled ["Propeller Loader"](http://http://forums.parallax.com/discussion/86311/propeller-loader)
+Also posted by Chip Gracey of Parallax is a SPIN object for loading a Propeller from a Propeller, in the thread titled ["Propeller Loader"](https://forums.parallax.com/discussion/86311/propeller-loader)
 
-Chip Gracey's ["Minimal Spin bootstrap code for assembly language launch"](http://http://forums.parallax.com/discussion/comment/591803#Comment_591803) is also a handy reference.
+Chip Gracey's ["Minimal Spin bootstrap code for assembly language launch"](https://forums.parallax.com/discussion/comment/591803#Comment_591803) is also a handy reference.
 
-DeSilva has prepared a quite readable article about self-clocking data streams and the "Three-Bit-Protocol" [here (Propeller Forum)](http://forums.parallax.com/showthread.php/97913-The-3-Bit-Protocol) some time ago...
+DeSilva has prepared a quite readable article about self-clocking data streams and the "Three-Bit-Protocol" [here (Propeller Forum)](https://forums.parallax.com/showthread.php/97913-The-3-Bit-Protocol) some time ago...
 
 ## Three Bit Protocol (3BP) 
 The Propeller uses an adaptive Three Bit Protocol (3BP) for serial signaling which works at most any bit rate, at the cost of reduced throughput because of signaling overhead. 3BP symbols begin high with an idle line, followed by either one or two bit times low to signal a one or zero bit respectively. These two bit times are referred to as T1 and T2.
