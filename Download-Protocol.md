@@ -180,8 +180,8 @@ All communication with the Propeller is done using 3BP sent as 32 bit longs, lea
 * Windows computers may have a problem accessing high COM port values. Remove unused COM ports from the device manager to fix this.
 * The same code may work correctly on one machine but not another despite having identical operating systems. Sending multiple 3BP bits per byte during the handshake sequence may fix this problem. One way to diagnose this on Windows is to compare BST vs. BSTL: If BST works correctly but BSTL fails, then you need to send multiple bits per byte.
 ## Implementations 
-* [Spin](https://forums.parallax.com/showthread.php/86311-Propeller-Loader) by Chip Gracey
-* [C](https://code.google.com/p/propgcc/source/browse/loader/src/PLoadLib.c) in the propeller-load tool of [propgcc](https://code.google.com/p/propgcc/)
+* [Spin](https://forums.parallax.com/discussion/86311/propeller-loader) by Chip Gracey
+* [C](https://github.com/parallaxinc/propgcc/tree/master/loader) in the propeller-load tool of [propgcc](https://github.com/parallaxinc/propgcc/tree/master)
 * [C++](https://forums.parallax.com/discussion/comment/912748/#Comment_912748) by Andrey Demenev
 * [C#](https://forums.parallax.com/discussion/comment/665390/#Comment_665390) by Roadster
 * [Visual Basic](https://forums.parallax.com/discussion/comment/669107/#Comment_669107) by Filip S
